@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-01.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-04.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W49",
   "validFrom": "2026-11-30",
   "validUntil": "2026-12-05",
-  "extractedAt": "2026-12-01",
+  "extractedAt": "2026-12-04",
   "stores": [
     {
       "id": "prechtl",
@@ -2739,6 +2739,11 @@
           "amount": ""
         },
         {
+          "name": "Barista Pinotage Western Cape trocken, Rotwein 2024",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
           "name": "CAVE ST. PIERRE Fendant du Valais AOC trocken, Weißwein 2025",
           "price": "11.99",
           "amount": ""
@@ -2805,11 +2810,6 @@
         },
         {
           "name": "SILVERCREST Premium-Gusseisenbräter, Ø 29 cm",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Premium-Gusseisenservierpfanne, Ø 30 cm",
           "price": "29.99",
           "amount": ""
         },
@@ -2894,7 +2894,7 @@
           "amount": ""
         },
         {
-          "name": "GENIUS Nicer Dicer »Fusion Smart«, 17-teilig",
+          "name": "GENIUS »Fusion Smart«, 17-teilig",
           "price": "34.99",
           "amount": ""
         },
@@ -2931,6 +2931,11 @@
         {
           "name": "SILVERCREST Premium-Gusseisenbrottopf / Premium-Gusseisenbrotbackform",
           "price": "19.99",
+          "amount": ""
+        },
+        {
+          "name": "TEFAL OptiGrill »GC7P08«, 2000 W",
+          "price": "79.99",
           "amount": ""
         },
         {
@@ -3435,7 +3440,7 @@
         },
         {
           "name": "BAUFIX Maler-Raumweiß, perfekte Deckkraft",
-          "price": "17.99",
+          "price": "18.99",
           "amount": ""
         },
         {
