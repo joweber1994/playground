@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-07.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-08.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W50",
   "validFrom": "2026-12-07",
   "validUntil": "2026-12-12",
-  "extractedAt": "2026-12-07",
+  "extractedAt": "2026-12-08",
   "stores": [
     {
       "id": "prechtl",
@@ -1834,6 +1834,96 @@
           "amount": "je Stück"
         },
         {
+          "name": "ORTO MIO Natives Olivenöl extra*",
+          "price": "3.99",
+          "amount": "je 500 ml"
+        },
+        {
+          "name": "ORTO MIO Bratöl Olive*",
+          "price": "3.99",
+          "amount": "je 500 ml"
+        },
+        {
+          "name": "MITAKOS Natives Olivenöl extra*",
+          "price": "4.99",
+          "amount": "je 500 ml"
+        },
+        {
+          "name": "ORTO MIO Olivenöl*",
+          "price": "5.49",
+          "amount": "je 750 ml"
+        },
+        {
+          "name": "NATURGUT Bio-Olivenöl*",
+          "price": "6.45",
+          "amount": "je 750 ml"
+        },
+        {
+          "name": "SAN FABIO Crema Balsamico*",
+          "price": "0.99",
+          "amount": "je 250 ml"
+        },
+        {
+          "name": "SAN FABIO Crema Himbeer*",
+          "price": "0.99",
+          "amount": "je 250 ml"
+        },
+        {
+          "name": "SAN FABIO Aceto Balsamico di Modena IGP*",
+          "price": "1.49",
+          "amount": "je 500 ml"
+        },
+        {
+          "name": "SAN FABIO Condimento Italiano Bianco*",
+          "price": "1.49",
+          "amount": "je 500 ml"
+        },
+        {
+          "name": "SAN FABIO Fusilli*",
+          "price": "0.59",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "SAN FABIO Penne*",
+          "price": "0.59",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "SAN FABIO Spaghetti*",
+          "price": "0.59",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "SAN FABIO Lasagne al Bronzo*",
+          "price": "0.99",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "WÜRZ & CO Tafelmeerrettich*",
+          "price": "0.99",
+          "amount": "je 190 g"
+        },
+        {
+          "name": "WÜRZ & CO Sahnemeerrettich*",
+          "price": "0.99",
+          "amount": "je 185 g"
+        },
+        {
+          "name": "WÜRZ & CO Senf*",
+          "price": "0.59",
+          "amount": "je 200 ml"
+        },
+        {
+          "name": "WÜRZ & CO Delikatess Senf*",
+          "price": "0.49",
+          "amount": "je 250 ml"
+        },
+        {
+          "name": "MITAKOS Tzatziki*",
+          "price": "1.49",
+          "amount": "je 500 g"
+        },
+        {
           "name": "PENNY READY Direktsaft Orange*",
           "price": "2.49",
           "amount": "je 1 l"
@@ -2344,7 +2434,7 @@
     {
       "id": "lidl",
       "name": "Lidl",
-      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2d571c/ar/0?_ab=1&lf=HHZ",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-0a7ed8/ar/0?_ab=1&lf=HHZ",
       "note": "Aktionsprospekt 7.12.–12.12.2026, automatisch gelesen.",
       "otherCount": 0,
       "offers": [
@@ -2521,17 +2611,17 @@
         {
           "name": "METAXA 12 Stars 40% Vol",
           "price": "24.99",
-          "amount": ""
+          "amount": "w&uuml;rzig & kr&auml;utrig Weinbrand Griechenland"
         },
         {
           "name": "JACK DANIEL'S Tennessee Whiskey Gentleman Jack mit Eiskugelformen 40% Vol",
           "price": "19.99",
-          "amount": ""
+          "amount": "weich & intensiv Tennessee Whiskey United States, Tennessee"
         },
         {
           "name": "BOTUCAL Mantuano Rum 40% Vol",
           "price": "19.99",
-          "amount": ""
+          "amount": "komplex & fruchtig Rum Venezuela"
         },
         {
           "name": "DELUXE Alter Pflaumenbrand 1 Jahr Holzfassreifung 40% Vol",
@@ -2546,7 +2636,7 @@
         {
           "name": "DELUXE Alter Mirabellenbrand 1 Jahr 40% Vol",
           "price": "12.99",
-          "amount": ""
+          "amount": "vollmundig & fruchtig Mirabellenbrand Deutschland"
         },
         {
           "name": "Schwarzwald Distilled Dry Gin 43% Vol",
@@ -2561,17 +2651,12 @@
         {
           "name": "Schwarzwald Winter Gin 40% Vol",
           "price": "8.49",
-          "amount": ""
+          "amount": "harmonisch & w&uuml;rzig Distilled Winter GIn Deutschland"
         },
         {
           "name": "Gin Collection Ginpaket 4 x 0,05 l, 37,5-40% Vol",
           "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "5 x 0,25-l-Flasche Weinpaket Weinprobe Weinreise durch Deutschland",
-          "price": "9.99",
-          "amount": ""
+          "amount": "4 x 0,05 l"
         },
         {
           "name": "BISSINGER Rosé brut, Champagner",
@@ -2621,12 +2706,12 @@
         {
           "name": "DESPERADOS Original 5 Liter Bierfass mit Zapfhahn, 5,9% Vol",
           "price": "15.99",
-          "amount": ""
+          "amount": "Aromatisiertes Bier Zapfhahn am Deckel f&uuml;r mehr Flexibilit&auml;t"
         },
         {
           "name": "PAMEPELLE Ruby L'Apéro 15% Vol mit Geschenkbox und Glas",
           "price": "16.99",
-          "amount": ""
+          "amount": "frisch & fruchtig Lik&ouml;r Frankreich"
         },
         {
           "name": "DALWHINNIE Winter's Gold Highland Single Malt Scotch Whisky 43% Vol",
@@ -2636,17 +2721,17 @@
         {
           "name": "DALWHINNIE Highland Single Malt Scotch Whisky 15 Jahre mit Geschenkbox 43% Vol",
           "price": "32.99",
-          "amount": ""
+          "amount": "komplex & w&uuml;rzig Single Malt Scotch Whisky Schottland, Highlands"
         },
         {
           "name": "DIPLOMÁTICO Reserva Exclusiva Rum 40% Vol",
           "price": "29.99",
-          "amount": ""
+          "amount": "weich & komplex Rum Venezuela"
         },
         {
           "name": "GREY GOOSE Vodka 40% Vol",
           "price": "29.99",
-          "amount": ""
+          "amount": "Vodka Frankreich"
         },
         {
           "name": "ARMILAR Tawny Port 10 Jahre 20% Vol",
@@ -2666,12 +2751,12 @@
         {
           "name": "SANSIBAR DELUXE Grappa Prosecco Riserva 6 Jahre 40% Vol",
           "price": "16.99",
-          "amount": ""
+          "amount": "weich & elegant Grappa Italien"
         },
         {
           "name": "RON ZACAPA Ron Zacapa Centenario XO Solera Gran Reserva Especial Rum mit",
           "price": "99.99",
-          "amount": ""
+          "amount": "komplex & fein Rum Extra Old (XO) Guatemala"
         },
         {
           "name": "GLENALBA Blended Scotch Whisky Sherry Cask Finish 20 Jahre 40% Vol",
@@ -2719,16 +2804,6 @@
           "amount": "frisch & saftig Argentinien Chardonnay, trocken"
         },
         {
-          "name": "6 x 0,75-l-Flasche Weinpaket Barón del Cega Valdepenas DO Reserva trocken,",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "PFAFFL Selection Zweigelt Niederösterreich trocken, Rotwein 2024",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
           "name": "SCAVI & RAY Ice Prestige Spumante halbtrocken, Schaumwein",
           "price": "8.99",
           "amount": "fruchtig & frisch Italien Cuv&eacute;e, halbtrocken"
@@ -2746,17 +2821,17 @@
         {
           "name": "LAGAVULIN Islay Single Malt Scotch Whisky 8 Jahre mit Geschenkbox 48% Vol",
           "price": "39.99",
-          "amount": ""
+          "amount": "elegant & rauchig Single Malt Scotch Whisky Schottland, Islay"
         },
         {
           "name": "JÄGERMEISTER Manifest mit Geschenkbox und Glas 38% Vol",
           "price": "19.99",
-          "amount": ""
+          "amount": "frisch & w&uuml;rzig Kr&auml;uterlik&ouml;r Deutschland"
         },
         {
           "name": "PASTIS 51 Anisée 45% Vol",
           "price": "14.99",
-          "amount": ""
+          "amount": "w&uuml;rzig & anisbetont Pastis Frankreich"
         },
         {
           "name": "SANSIBAR DELUXE Defontaine Premium Champagner Brut 0,375-l-Flasche, Champagner",
@@ -2766,7 +2841,7 @@
         {
           "name": "SANSIBAR DELUXE Eierlikör 17% Vol",
           "price": "7.99",
-          "amount": ""
+          "amount": "Feiner Eierlik&ouml;r mit Vanille aus Tahiti 17 % Vol"
         },
         {
           "name": "SANSIBAR DELUXE Geschenkbox Strandkorb",
@@ -3419,7 +3494,7 @@
           "amount": ""
         }
       ],
-      "revision": "aktionsprospekt-07-12-2026-12-12-2026-2d571c"
+      "revision": "aktionsprospekt-07-12-2026-12-12-2026-0a7ed8"
     },
     {
       "id": "dm",
