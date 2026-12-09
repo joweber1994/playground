@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-08.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-09.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W50",
   "validFrom": "2026-12-07",
   "validUntil": "2026-12-12",
-  "extractedAt": "2026-12-08",
+  "extractedAt": "2026-12-09",
   "stores": [
     {
       "id": "prechtl",
@@ -2444,16 +2444,6 @@
           "amount": ""
         },
         {
-          "name": "SANSIBAR Herren Lammfell-Hausschuhe",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "SANSIBAR Lammfell-Hausschuhe",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
           "name": "DIE MILLIONENIDEE Happy Hotty Wärmflasche mit Aroma-Stein",
           "price": "7.99",
           "amount": ""
@@ -2657,6 +2647,11 @@
           "name": "Gin Collection Ginpaket 4 x 0,05 l, 37,5-40% Vol",
           "price": "6.99",
           "amount": "4 x 0,05 l"
+        },
+        {
+          "name": "5 x 0,25-l-Flasche Weinpaket Weinprobe Weinreise durch Deutschland",
+          "price": "9.99",
+          "amount": ""
         },
         {
           "name": "BISSINGER Rosé brut, Champagner",
@@ -2949,6 +2944,11 @@
           "amount": ""
         },
         {
+          "name": "SANSIBAR Lammfell-Hausschuhe",
+          "price": "19.99",
+          "amount": ""
+        },
+        {
           "name": "SANSIBAR Damen Lammfell Boots",
           "price": "24.99",
           "amount": ""
@@ -2956,6 +2956,11 @@
         {
           "name": "Frottier-Duschtuch, 70 x 140 cm",
           "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "SANSIBAR Herren Lammfell-Hausschuhe",
+          "price": "19.99",
           "amount": ""
         },
         {
@@ -3275,7 +3280,7 @@
         },
         {
           "name": "BALETTE deLuxe Gänsefeder/Daunen Kopfkissen Gold-Edition",
-          "price": "27.99",
+          "price": "39.99",
           "amount": ""
         },
         {
