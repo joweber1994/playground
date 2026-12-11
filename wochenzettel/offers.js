@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-09.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-11.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W50",
   "validFrom": "2026-12-07",
   "validUntil": "2026-12-12",
-  "extractedAt": "2026-12-09",
+  "extractedAt": "2026-12-11",
   "stores": [
     {
       "id": "prechtl",
@@ -2799,6 +2799,11 @@
           "amount": "frisch & saftig Argentinien Chardonnay, trocken"
         },
         {
+          "name": "6 x 0,75-l-Flasche Weinpaket Barón del Cega Valdepenas DO Reserva trocken,",
+          "price": "29.99",
+          "amount": ""
+        },
+        {
           "name": "SCAVI & RAY Ice Prestige Spumante halbtrocken, Schaumwein",
           "price": "8.99",
           "amount": "fruchtig & frisch Italien Cuv&eacute;e, halbtrocken"
@@ -3280,7 +3285,7 @@
         },
         {
           "name": "BALETTE deLuxe Gänsefeder/Daunen Kopfkissen Gold-Edition",
-          "price": "39.99",
+          "price": "27.99",
           "amount": ""
         },
         {
@@ -3300,7 +3305,7 @@
         },
         {
           "name": "DUNLOPILLO Premium Ganzjahres- Bettdecke Life",
-          "price": "43.99",
+          "price": "34.99",
           "amount": ""
         },
         {
