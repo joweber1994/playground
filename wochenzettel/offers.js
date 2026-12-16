@@ -3164,13 +3164,18 @@
       "otherCount": 0,
       "offers": [
         {
-          "name": "folia Reflexionskarten-Set, blau/braun/creme/gelb (14x9,6x2,4 cm)",
-          "price": "3.95",
+          "name": "Dekorieren & Einrichten Tischleuchte aus Glas, marmoriert rosa (20x20x15 cm)",
+          "price": "12.95",
           "amount": ""
         },
         {
-          "name": "Fascino Crew Socken \"Me Time\", weiss, onesize",
-          "price": "3.65",
+          "name": "Soapland Schmuckständer mit Ablage aus Dolomit, rosa (16,4x14,1x9,0 cm)",
+          "price": "6.95",
+          "amount": ""
+        },
+        {
+          "name": "dm home Schmuckaufbewahrungsdose mit Deckel aus Porzellan, beige (10,8x10,8x9,8",
+          "price": "5.95",
           "amount": ""
         },
         {
@@ -3179,8 +3184,18 @@
           "amount": ""
         },
         {
-          "name": "Dekorieren & Einrichten Tischleuchte aus Glas, marmoriert rosa (20x20x15 cm)",
-          "price": "12.95",
+          "name": "Jean&Len Duftkerze im Glas \"Calm\" 195g, offwhite/gold (8x8x9 cm)",
+          "price": "9.95",
+          "amount": ""
+        },
+        {
+          "name": "Fascino Crew Socken \"Me Time\", weiss, onesize",
+          "price": "3.65",
+          "amount": ""
+        },
+        {
+          "name": "folia Reflexionskarten-Set, blau/braun/creme/gelb (14x9,6x2,4 cm)",
+          "price": "3.95",
           "amount": ""
         },
         {
@@ -3194,11 +3209,6 @@
           "amount": ""
         },
         {
-          "name": "dm home Schmuckaufbewahrungsdose mit Deckel aus Porzellan, beige (10,8x10,8x9,8",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
           "name": "Dekorieren & Einrichten Ablageschale Mond aus Porzellan, gewellt/flach",
           "price": "4.95",
           "amount": ""
@@ -3209,68 +3219,8 @@
           "amount": ""
         },
         {
-          "name": "Jean&Len Duftkerze im Glas \"Calm\" 195g, offwhite/gold (8x8x9 cm)",
-          "price": "9.95",
-          "amount": ""
-        },
-        {
-          "name": "Soapland Schmuckständer mit Ablage aus Dolomit, rosa (16,4x14,1x9,0 cm)",
-          "price": "6.95",
-          "amount": ""
-        },
-        {
-          "name": "LEBENSBAUM Kräutertee, Thymian (20 Beutel)",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Mandeln, gehobelt",
-          "price": "2.25",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Vegane Burger Patties",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "BESH Wiener im Glas, 6 Stück",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Proteinaufstrich Tomate Pizzakräuter",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Curry",
+          "name": "share Nussriegel, weiße Himbeere",
           "price": "1.85",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Puderzucker",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Kokosmakronen",
-          "price": "2.75",
-          "amount": ""
-        },
-        {
-          "name": "More Nutrition Proteinpulver, Clear Protein Iced Tea Style Peach Flavour",
-          "price": "23.95",
-          "amount": ""
-        },
-        {
-          "name": "Cupper Geschenkset Tee Selection Box 9 Sorten (45 Beutel)",
-          "price": "14.95",
-          "amount": ""
-        },
-        {
-          "name": "Ivorell Erfrischungsgetränk, Fruity Water Mandarine",
-          "price": "0.60",
           "amount": ""
         },
         {
@@ -3279,28 +3229,13 @@
           "amount": ""
         },
         {
-          "name": "TRESSBRÜDER High Protein Mango Chicken Curry",
+          "name": "dmBio Vegane Burger Patties",
           "price": "2.95",
           "amount": ""
         },
         {
-          "name": "Nabio Proteinaufstrich Gegrilltes Gemüse",
-          "price": "2.55",
-          "amount": ""
-        },
-        {
-          "name": "TRESSBRÜDER Ramen Coconut Chicken",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Brotaufstrich, Streichcreme Senf & Dill",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "LEBENSBAUM Kräutertee, Morgengruß (20 Beutel)",
-          "price": "2.75",
+          "name": "ALLOS Müsli, Ungesüßtes Crunchy Kakao",
+          "price": "4.75",
           "amount": ""
         },
         {
@@ -3309,23 +3244,18 @@
           "amount": ""
         },
         {
-          "name": "More Nutrition Proteinpulver, Milkshake Style Strawberry Flavour",
-          "price": "21.45",
+          "name": "dmBio Schoko Peanut Butter Riegel",
+          "price": "1.15",
           "amount": ""
         },
         {
-          "name": "TRESSBRÜDER Ramen Creamy Peanut",
-          "price": "2.95",
+          "name": "dmBio Brotaufstrich, Streichcreme Senf & Dill",
+          "price": "1.25",
           "amount": ""
         },
         {
-          "name": "ALLOS Müsli, Ungesüßtes Crunchy Frucht Edelnuss",
-          "price": "4.75",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Veganes No-Chicken Curry",
-          "price": "2.75",
+          "name": "HEJ Fiber Bites Caramel Peanut",
+          "price": "2.15",
           "amount": ""
         },
         {
@@ -3334,33 +3264,118 @@
           "amount": ""
         },
         {
-          "name": "Barebells Proteinpulver, Cinnamon Bun Geschmack",
-          "price": "3.95",
+          "name": "dmBio Schokolade, Berries & Creme",
+          "price": "2.25",
           "amount": ""
         },
         {
-          "name": "dmBio Gewürztee, Drei Ingwer mit Ingwer, Kurkuma & Galgant (20 Beutel)",
+          "name": "PowerX System Proteinriegel 30%, Himbeer Joghurt",
+          "price": "2.25",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Traubenzucker",
+          "price": "1.55",
+          "amount": ""
+        },
+        {
+          "name": "ALLOS Müsli, Ungesüßtes Crunchy Frucht Edelnuss",
+          "price": "4.75",
+          "amount": ""
+        },
+        {
+          "name": "Ivorell Erfrischungsgetränk, Fruity Water Mandarine",
+          "price": "0.60",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Schokolierte Erdbeerstücke",
+          "price": "2.85",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Proteinaufstrich Tomate Pizzakräuter",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "Barebells Proteinriegel Strawberry Sundae",
+          "price": "2.65",
+          "amount": ""
+        },
+        {
+          "name": "FOQUS Erfrischungsgetränk, Brainpower Drink",
           "price": "1.95",
           "amount": ""
         },
         {
-          "name": "dmBio Agavensirup, Vanille",
+          "name": "dmBio Schokoriegel Milch Keks",
+          "price": "0.95",
+          "amount": ""
+        },
+        {
+          "name": "Bad Heilbrunner Kräutertee Menopause Gelassen Sein mit Ashwagandha & Salbei (20",
           "price": "2.95",
           "amount": ""
         },
         {
-          "name": "Sportness Proteinpulver, Protein Shake Vegan, Mango Passionfruit Geschmack",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "bugatti Exclusive Black for him Eau de Toilette",
-          "price": "16.45",
-          "amount": ""
-        },
-        {
-          "name": "Jean&Len Handcreme I love you berry much, Reisegröße",
+          "name": "dmBio Puderzucker",
           "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Gemüsebrühe Nachfüllbeutel",
+          "price": "2.45",
+          "amount": ""
+        },
+        {
+          "name": "TRESSBRÜDER Ramen Coconut Chicken",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Mini Nussecken",
+          "price": "3.35",
+          "amount": ""
+        },
+        {
+          "name": "Nabio Proteinaufstrich Gegrilltes Gemüse",
+          "price": "2.55",
+          "amount": ""
+        },
+        {
+          "name": "HEJ Fiber Bites Ube Tonka",
+          "price": "2.35",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Pistazien, gehackt",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Kokosmakronen",
+          "price": "2.75",
+          "amount": ""
+        },
+        {
+          "name": "LEBENSBAUM Kräutertee, Thymian (20 Beutel)",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Streudekor Weihnachtsmix",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "CD Deo Roll-on Vanilla Bloom",
+          "price": "2.45",
+          "amount": ""
+        },
+        {
+          "name": "Balea Haarentfernungsset Gesicht (Enthaarungscreme 20ml & Balsam 5ml)",
+          "price": "2.95",
           "amount": ""
         },
         {
@@ -3369,118 +3384,8 @@
           "amount": ""
         },
         {
-          "name": "BALI GENTS Rasiergel Sandalwood & Leather",
+          "name": "BALI GENTS Deospray Tonka Oud 77",
           "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "Balea MEN Styling Creme Haar & Bart",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "Biodance Gesichtsmaske Rejuvenating Caviar PDRN Real Deep Mask",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "CD Duschgel Vanilla Bloom",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "SOME BY MI Reinigungsgel Beta Panthenol Repair Gel Cleanser",
-          "price": "19.75",
-          "amount": ""
-        },
-        {
-          "name": "Jessa Intimpflegetücher Ultra Sensitiv",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "bugatti Exclusive Blue Eau de Toilette",
-          "price": "16.45",
-          "amount": ""
-        },
-        {
-          "name": "bugatti Geschenkset Dynamic Move Discovery (4x15 ml plus Travel Case)",
-          "price": "17.95",
-          "amount": ""
-        },
-        {
-          "name": "Hawaiian Tropic Sonnenmilch glowing protection LSF 50, Reisegröße",
-          "price": "6.95",
-          "amount": ""
-        },
-        {
-          "name": "Balea Rasiergel Pure Softness",
-          "price": "1.35",
-          "amount": ""
-        },
-        {
-          "name": "BALI GENTS Augencreme Energizing",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "hautsache Gesichtsmaske Biozellulose Brightening",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "alverde NATURKOSMETIK Duschgel Wohlgefühl",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "ebelin Gesichts-Peelinghandschuhe",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "Jessa Vaginalgel med",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "HOUSE OF THÊOM Countless Roads Eau de Parfum",
-          "price": "18.95",
-          "amount": ""
-        },
-        {
-          "name": "Balea Geschenkset Frosty Fruits 3tlg",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "Hawaiian Tropic Sonnenmilch glowing protection LSF 30, Reisegröße",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "Balea Kaltwachsstreifen Multi-Zonen",
-          "price": "3.45",
-          "amount": ""
-        },
-        {
-          "name": "WILKINSON SWORD Einwegrasierer, Pronto",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "Schaebens Gesichtsmaske Ultra Hydro Icing Maske (2x8 ml)",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "alverde NATURKOSMETIK Pflegedusche Magische Momente",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "Jean&Len Handcreme I love you so Matcha, Reisegröße",
-          "price": "1.45",
           "amount": ""
         },
         {
@@ -3489,8 +3394,118 @@
           "amount": ""
         },
         {
-          "name": "LA RIVE Private Eau de Parfum",
+          "name": "TERAMYDE Gesichtsserum Treatment Derm Peptide Anti Aging",
+          "price": "32.95",
+          "amount": ""
+        },
+        {
+          "name": "CÂLINE Imperial Night Eau de Toilette",
+          "price": "5.75",
+          "amount": ""
+        },
+        {
+          "name": "Jean&Len Handcreme I love you so Matcha, Reisegröße",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "Hawaiian Tropic Sonnenmilch glowing protection LSF 50, Reisegröße",
+          "price": "6.95",
+          "amount": ""
+        },
+        {
+          "name": "CD Deo Zerstäuber Vanilla Bloom",
+          "price": "3.45",
+          "amount": ""
+        },
+        {
+          "name": "alverde NATURKOSMETIK Duschgel Wohlgefühl",
+          "price": "1.25",
+          "amount": ""
+        },
+        {
+          "name": "Jessa Intimpflegetücher Ultra Sensitiv",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "BALI GENTS Antitranspirant Deospray Rosemary Ginger 1",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "S-QUiTO free Insektenschutzspray Lemongrass Basic",
+          "price": "4.45",
+          "amount": ""
+        },
+        {
+          "name": "TERAMYDE Gesichtsserum Treatment Ceramide",
+          "price": "34.95",
+          "amount": ""
+        },
+        {
+          "name": "DAVID BECKHAM Warm Indigo Eau de Parfum",
+          "price": "16.95",
+          "amount": ""
+        },
+        {
+          "name": "Jean&Len Handcreme I love you berry much, Reisegröße",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "Hawaiian Tropic Sonnenmilch glowing protection LSF 30, Reisegröße",
           "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "Rexona Antitranspirant Deocreme Maximum Protection Confidence",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "alverde NATURKOSMETIK Pflegedusche Magische Momente",
+          "price": "1.25",
+          "amount": ""
+        },
+        {
+          "name": "Jessa Vaginalgel med",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "NIVEA Seifenstück Creme Soft Pflegeseife",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "Kneipp Handcreme Winterzauber mit Sheabutter & nordische Beere",
+          "price": "4.35",
+          "amount": ""
+        },
+        {
+          "name": "TERAMYDE Gesichtsserum Treatment ULTRHA Feuchtigkeit",
+          "price": "34.95",
+          "amount": ""
+        },
+        {
+          "name": "CÂLINE Divine Hero Eau de Parfum",
+          "price": "5.75",
+          "amount": ""
+        },
+        {
+          "name": "CD Duschgel Vanilla Bloom",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "S-QUiTO free Insektenschutzspray Lemongrass Emulsion",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "adidas Antitranspirant Deospray Cotton Scent",
+          "price": "2.65",
           "amount": ""
         },
         {
@@ -3499,13 +3514,18 @@
           "amount": ""
         },
         {
-          "name": "fehn Rasselring Bär, braun",
-          "price": "4.90",
+          "name": "SOME BY MI Reinigungsgel Beta Panthenol Repair Gel Cleanser",
+          "price": "19.75",
           "amount": ""
         },
         {
-          "name": "Reer Silikon-Trinkhalme mit Bürste",
-          "price": "6.45",
+          "name": "nanoo kids Kinder Badezusatz Badepfote Sprudelbad PAW Patrol",
+          "price": "0.85",
+          "amount": ""
+        },
+        {
+          "name": "FRUCHTBAR Pausenfreund Kindersnack Knusperkissen Dattel-Cashew-Erdbeere ab 3",
+          "price": "1.45",
           "amount": ""
         },
         {
@@ -3514,7 +3534,17 @@
           "amount": ""
         },
         {
-          "name": "ALANA Stoppersocken mit Weihnachts-Muster, blau, Gr. 25/26",
+          "name": "babylove Windeln Biene Maja Gr. 8 (18+ kg)",
+          "price": "5.75",
+          "amount": ""
+        },
+        {
+          "name": "PHILIPS AVENT Schnuller ultra soft, forest friends Silikon, creme/mint, 0-6",
+          "price": "8.25",
+          "amount": ""
+        },
+        {
+          "name": "fehn Rasselring Bär, braun",
           "price": "4.90",
           "amount": ""
         },
@@ -3524,123 +3554,8 @@
           "amount": ""
         },
         {
-          "name": "babylove Baby Pants Biene Maja Gr. 8 (17+ kg)",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Trinkhalmbecher Edelstahl/Silikon türkis, 300 ml",
-          "price": "8.95",
-          "amount": ""
-        },
-        {
           "name": "babylove Teller Silikon mit Trennschale Regenbogen mint/creme",
           "price": "8.45",
-          "amount": ""
-        },
-        {
-          "name": "babylove Windelbeutel hygienisch mit Himbeerdurft",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Püppchen mit Bärenkopf, braun",
-          "price": "4.90",
-          "amount": ""
-        },
-        {
-          "name": "HiPP Folgemilch 2 Combiotik nach dem 6. Monat",
-          "price": "15.75",
-          "amount": ""
-        },
-        {
-          "name": "Reer Still-Licht Mummy & Me",
-          "price": "9.95",
-          "amount": ""
-        },
-        {
-          "name": "nanoo kids Kinder Badezusatz Badepfote Sprudelbad PAW Patrol",
-          "price": "0.85",
-          "amount": ""
-        },
-        {
-          "name": "HALLOHEBAMME Bauchpflege Mousse Mama",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Baby Pants Biene Maja Gr. 5 junior (12-17 kg)",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Socken mit Bio-Wolle, weiß, Gr. 31/33",
-          "price": "8.90",
-          "amount": ""
-        },
-        {
-          "name": "PURE & FUN Saft & Wasser Bluey Apfel & Heidelbeere mit stillem Wasser ab 3",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "babylove Sicherheits-Wattestäbchen",
-          "price": "0.75",
-          "amount": ""
-        },
-        {
-          "name": "fehn Activity-Spiegel Hase, beige",
-          "price": "4.90",
-          "amount": ""
-        },
-        {
-          "name": "PHILIPS AVENT Schnuller ultra soft, forest friends Silikon, creme/mint, 0-6",
-          "price": "8.25",
-          "amount": ""
-        },
-        {
-          "name": "Pampers Feuchttücher 99 % Wasser (9x60 St)",
-          "price": "15.95",
-          "amount": ""
-        },
-        {
-          "name": "CRAZE Kinder Badezusatz Surprise Blade",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Milchpulver-Portionierer",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Baby Pants Biene Maja Gr. 4 maxi (9-15 kg)",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Stoppersocken mit Weihnachts-Muster, blau, Gr. 23/24",
-          "price": "4.90",
-          "amount": ""
-        },
-        {
-          "name": "HiPP Kindertee Hagebutten, Apfel & Traube Trinkspaß ab 3 Jahren",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "Penaten Baby-Sonnenhut \"hello sunshine\" Gr. 48 (ca. 12-24 Monate)",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "fehn Wärmetier Bär, braun",
-          "price": "8.90",
-          "amount": ""
-        },
-        {
-          "name": "babylove Trinkhalmflasche mintgrün, 330ml",
-          "price": "4.15",
           "amount": ""
         },
         {
@@ -3649,23 +3564,113 @@
           "amount": ""
         },
         {
-          "name": "Madaus & Lauscher Zleep vegan KSM-66 Ashwagandha Tabletten 30 St",
+          "name": "CRAZE Schaumbad Cavally",
+          "price": "0.95",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Mais-Reis-Couscous-Bällchen Tomate, ab 3 Jahren",
+          "price": "1.65",
+          "amount": ""
+        },
+        {
+          "name": "HALLOHEBAMME Bauchpflege Mousse Mama",
           "price": "4.95",
           "amount": ""
         },
         {
-          "name": "taxofit Vitamin D 3 1600 I.E. Weichpastillen 20 St",
+          "name": "ALANA Langarmshirt mit Wolf-Motiv, beige, Gr. 92",
+          "price": "7.90",
+          "amount": ""
+        },
+        {
+          "name": "Reer Still-Licht Mummy & Me",
+          "price": "9.95",
+          "amount": ""
+        },
+        {
+          "name": "fehn Wärmetier Bär, braun",
+          "price": "8.90",
+          "amount": ""
+        },
+        {
+          "name": "babylove Schwimmwindeln Disney Gr. Medium (7-11 kg)",
+          "price": "3.75",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Hafer-Saaten Brötchen Karotte ab 3 Jahren",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Trinkhalmflasche mintgrün, 330ml",
+          "price": "4.15",
+          "amount": ""
+        },
+        {
+          "name": "CRAZE Kinder Badezusatz Badebombe Golden PAW Patrol",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Sicherheits-Wattestäbchen",
+          "price": "0.75",
+          "amount": ""
+        },
+        {
+          "name": "Pampers Feuchttücher 99 % Wasser (9x60 St)",
+          "price": "15.95",
+          "amount": ""
+        },
+        {
+          "name": "ALANA Strickpullover mit Struktur, beige, Gr. 122",
+          "price": "15.90",
+          "amount": ""
+        },
+        {
+          "name": "babylove Milchpulver-Portionierer",
           "price": "2.95",
           "amount": ""
         },
         {
-          "name": "Abtei Magnesium Bisglycinat Tabletten 60 St",
-          "price": "7.95",
+          "name": "fehn Softbilderbuch Bär, braun",
+          "price": "6.90",
           "amount": ""
         },
         {
-          "name": "Perlweiss Whitening Strips Intensiv Kur",
-          "price": "19.95",
+          "name": "babylove Schwimmwindeln Disney Gr. Extralarge (13+ kg)",
+          "price": "3.75",
+          "amount": ""
+        },
+        {
+          "name": "FRUCHTBAR Pausenfreund Kindersnack Waffel-Schnitte Milchcreme-Kakao ab 3 Jahren",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "babylove Trinkhalmbecher Edelstahl/Silikon türkis, 300 ml",
+          "price": "8.95",
+          "amount": ""
+        },
+        {
+          "name": "CRAZE Kinder Badezusatz Badebombe Golden Sponge Bob",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "Penaten Baby-Sonnenhut \"hello sunshine\" Gr. 48 (ca. 12-24 Monate)",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Windelbeutel hygienisch mit Himbeerdurft",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "Doppelherz Omega-3 vegan liquid 1500",
+          "price": "9.95",
           "amount": ""
         },
         {
@@ -3674,13 +3679,43 @@
           "amount": ""
         },
         {
-          "name": "Sanhelios Propolis Nasenspray",
-          "price": "4.95",
+          "name": "Mivolis Aktivkost Pulver Schoko",
+          "price": "6.95",
           "amount": ""
         },
         {
-          "name": "INNONATURE Period Support Kapseln 15 St",
-          "price": "10.95",
+          "name": "Mivolis Aqua-Pflasterstrips",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "Perlweiss Whitening Strips Intensiv Kur",
+          "price": "19.95",
+          "amount": ""
+        },
+        {
+          "name": "INNONATURE Omega 3 Kapseln 30 St",
+          "price": "11.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Medizinische Zinksalbe",
+          "price": "2.65",
+          "amount": ""
+        },
+        {
+          "name": "taxofit Vitamin D 3 1600 I.E. Weichpastillen 20 St",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "Dontodent Munddusche Aquafloss",
+          "price": "24.95",
+          "amount": ""
+        },
+        {
+          "name": "sanostol Omega-3 Bärchen 60 St",
+          "price": "7.45",
           "amount": ""
         },
         {
@@ -3689,23 +3724,13 @@
           "amount": ""
         },
         {
-          "name": "Mivolis Schnellverband 3in1",
-          "price": "1.65",
+          "name": "Thermopad Wärmepflaster Rücken",
+          "price": "7.95",
           "amount": ""
         },
         {
-          "name": "KLOSTERFRAU Gute Nacht Balsam",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "Mivolis Aktivkost Pulver Schoko",
-          "price": "6.95",
-          "amount": ""
-        },
-        {
-          "name": "taxofit Magnesium Nacht 500 + Melatonin Tabletten 30 St",
-          "price": "4.45",
+          "name": "Mivolis Steriler Wundverband Wasserdicht 8 cm x 10 cm",
+          "price": "1.45",
           "amount": ""
         },
         {
@@ -3714,23 +3739,53 @@
           "amount": ""
         },
         {
-          "name": "Mivolis Wundspray",
-          "price": "3.15",
-          "amount": ""
-        },
-        {
           "name": "Mivolis Melatonin Intense 1,8 mg Tabletten 30 St",
           "price": "3.45",
           "amount": ""
         },
         {
-          "name": "Dontodent Zahnband gewachst",
-          "price": "0.85",
+          "name": "Mivolis Wundspray",
+          "price": "3.15",
           "amount": ""
         },
         {
           "name": "tetesept Vitamin D 2000 I.E. Mini-Tabletten 60 St",
           "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "Dontodent PRO+ Elektrische Zahnbürste Trionic Sense",
+          "price": "49.95",
+          "amount": ""
+        },
+        {
+          "name": "Madaus & Lauscher Zleep vegan KSM-66 Ashwagandha Tabletten 30 St",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "taxofit Vitamin C 1600 Tabletten 30 St",
+          "price": "5.45",
+          "amount": ""
+        },
+        {
+          "name": "SOS Wärmepflaster PRO XXL",
+          "price": "6.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Wundpflaster Classic 1 m x 6 cm",
+          "price": "0.65",
+          "amount": ""
+        },
+        {
+          "name": "Dontodent Elektrische Zahnbürste Active Infinity",
+          "price": "11.95",
+          "amount": ""
+        },
+        {
+          "name": "KLOSTERFRAU Gute Nacht Balsam",
+          "price": "4.95",
           "amount": ""
         },
         {
@@ -3744,53 +3799,23 @@
           "amount": ""
         },
         {
+          "name": "Mivolis Wärmepflaster",
+          "price": "2.55",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Kamillenkonzentrat",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
           "name": "natural elements Magnesium Komplex Kapseln 90 St",
           "price": "11.95",
           "amount": ""
         },
         {
-          "name": "anginetten Lutschtabletten Heiserkeit zuckerfrei Kirsche",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "Fashy Wärmeflasche mit Flauschbezug 2l",
-          "price": "6.75",
-          "amount": ""
-        },
-        {
-          "name": "Doppelherz Omega-3 vegan liquid 1500",
-          "price": "9.95",
-          "amount": ""
-        },
-        {
-          "name": "Paperdent Zahnseide Eukalyptus & Minze, schwarz",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "taxofit Vitamin C 1600 Tabletten 30 St",
-          "price": "5.45",
-          "amount": ""
-        },
-        {
-          "name": "Mivolis Aqua-Pflasterstrips",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "INNONATURE Omega 3 Kapseln 30 St",
-          "price": "11.95",
-          "amount": ""
-        },
-        {
-          "name": "tetesept Femi Baby Tabletten 30 St + Weichkapseln 30 St",
-          "price": "8.95",
-          "amount": ""
-        },
-        {
-          "name": "Mivolis Wundnahtstreifen",
-          "price": "2.95",
+          "name": "Dontodent Elektrische Zahnbürste Active Professional",
+          "price": "19.95",
           "amount": ""
         }
       ],
