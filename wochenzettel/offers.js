@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-14.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-16.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W51",
   "validFrom": "2026-12-14",
   "validUntil": "2026-12-19",
-  "extractedAt": "2026-12-14",
+  "extractedAt": "2026-12-16",
   "stores": [
     {
       "id": "prechtl",
@@ -394,6 +394,11 @@
           "amount": ""
         },
         {
+          "name": "NATUR LIEBLINGE Trauben dunkel kernlos 500 g",
+          "price": "2.19",
+          "amount": ""
+        },
+        {
           "name": "NATUR LIEBLINGE Knoblauch 200 g",
           "price": "0.69",
           "amount": ""
@@ -406,6 +411,11 @@
         {
           "name": "Zespri Kiwi Sungold, Stück",
           "price": "0.59",
+          "amount": ""
+        },
+        {
+          "name": "NATUR LIEBLINGE Orangen 2 kg",
+          "price": "1.99",
           "amount": ""
         },
         {
@@ -426,6 +436,11 @@
         {
           "name": "CHOCEUR Nussknacker Vollmilch 100 g",
           "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "Avocado, Stück",
+          "price": "0.75",
           "amount": ""
         },
         {
@@ -491,6 +506,11 @@
         {
           "name": "Bio Naturland Pastinaken 400 g",
           "price": "1.69",
+          "amount": ""
+        },
+        {
+          "name": "APERINI Aperitivo Spritz 0,6 l",
+          "price": "1.89",
           "amount": ""
         },
         {
@@ -634,6 +654,16 @@
           "amount": ""
         },
         {
+          "name": "CHOCEUR Star Rice 250 g, Schokolade-Puffreis Dunkel Choviva",
+          "price": "1.69",
+          "amount": ""
+        },
+        {
+          "name": "CHOCEUR Star Rice 250 g, Schokolade-Puffreis Milch Choviva",
+          "price": "1.69",
+          "amount": ""
+        },
+        {
           "name": "LE GUSTO Pasta Sauce Basis Sugo 500 g, Bolognese",
           "price": "1.69",
           "amount": ""
@@ -646,6 +676,21 @@
         {
           "name": "LE GUSTO Pasta Sauce Basis Sugo 500 g, Arrabbiata",
           "price": "1.69",
+          "amount": ""
+        },
+        {
+          "name": "· FAIR&GUT · Frischkäse-Fass 200 g, Kräuter",
+          "price": "1.49",
+          "amount": ""
+        },
+        {
+          "name": "· FAIR&GUT · Frischkäse-Fass 200 g, Natur",
+          "price": "1.49",
+          "amount": ""
+        },
+        {
+          "name": "· FAIR&GUT · Frischkäse-Fass 200 g, Meerrettich",
+          "price": "1.49",
           "amount": ""
         },
         {
@@ -1879,6 +1924,21 @@
           "amount": "je 200 g"
         },
         {
+          "name": "Rote Paprika*",
+          "price": "1.99",
+          "amount": "je 500-g-Packung"
+        },
+        {
+          "name": "Mango*",
+          "price": "0.75",
+          "amount": "je Stück"
+        },
+        {
+          "name": "Clementinen*",
+          "price": "1.29",
+          "amount": "je 1-kg-Netz"
+        },
+        {
           "name": "DALLMAYR Home Barista*",
           "price": "11.99",
           "amount": "je 1.000 g"
@@ -2184,7 +2244,7 @@
     {
       "id": "lidl",
       "name": "Lidl",
-      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-c6980b/ar/0?_ab=1&lf=HHZ",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
       "note": "Aktionsprospekt 14.12.–19.12.2026, automatisch gelesen.",
       "otherCount": 0,
       "offers": [
@@ -2197,66 +2257,6 @@
           "name": "JOHNNIE WALKER Gold Label Reserve Blended Scotch Whisky 40% Vol",
           "price": "35.99",
           "amount": "fruchtig & w&uuml;rzig Blended Scotch Whisky Schottland"
-        },
-        {
-          "name": "DIE MILLIONENIDEE Happy Hotty Wärmflasche mit Aroma-Stein",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE Rollfix Farbrolle mit Wechselbezügen",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE Bottle Stack Flaschen- Organizer, 2er Set",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE EVOLOXX Wandfarbe, 4,5l, weiß",
-          "price": "89.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE Kalkbuster Wasserhahn-Entkalker",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE STAR-BOX Kühlschrankfrischebox, 7-teilig",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE Verschlussfix Bohrlochfüller",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE TurboTwister Shaker",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE Smellshield Geruchsstopp, für Mülleimer",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "DIE MILLIONENIDEE FLEXXGRIP Hundehalsband",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "IceQ Silikon-Eiswürfelform-Set",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "MEHLMASTER Mehldose, mit Öffnungsfunktion",
-          "price": "5.99",
-          "amount": ""
         },
         {
           "name": "PARKSIDE Kapp- und Gehrungssäge »PKS 1500 C4«",
@@ -3139,503 +3139,93 @@
           "amount": ""
         },
         {
+          "name": "IceQ Silikon-Eiswürfelform-Set",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "MEHLMASTER Mehldose, mit Öffnungsfunktion",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
           "name": "Buch Shappulus (von Mark Keller & Elmar Schäfer)",
           "price": "9.99",
           "amount": "Anzahl Seiten: 160 Seiten Altersempfehlung: 8+"
         }
       ],
-      "revision": "aktionsprospekt-14-12-2026-19-12-2026-c6980b"
+      "revision": "aktionsprospekt-14-12-2026-19-12-2026-9921bf"
     },
     {
       "id": "dm",
       "name": "dm",
-      "source": "https://www.meinprospekt.de/contentViewer/dynamic/be9da68c-823e-4596-807d-1a7b289af95c",
-      "note": "Aktuelle Angebote 1.12.–15.12.2026, automatisch gelesen.",
+      "source": "https://www.meinprospekt.de/contentViewer/dynamic/8b5b8a99-d66e-4584-a252-0f1de857d590",
+      "note": "Aktuelle Angebote 16.12.–31.12.2026, automatisch gelesen.",
       "otherCount": 0,
       "offers": [
         {
-          "name": "Profissimo Geschenkband mit Goldrand, grün",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "Paradies Gästebuch Rahmen 42 x 30 cm",
-          "price": "9.95",
-          "amount": ""
-        },
-        {
-          "name": "Dekorieren & Einrichten LED Metallstern warmweiß, schwarz (30 cm)",
-          "price": "6.95",
-          "amount": ""
-        },
-        {
-          "name": "Dekorieren & Einrichten Plüschfigur, Schweinchen mit Kleeblatt (12 cm)",
-          "price": "3.55",
-          "amount": ""
-        },
-        {
-          "name": "dm home Magnetwand Sonnensystem (48x35x1,5 cm)",
-          "price": "7.95",
-          "amount": ""
-        },
-        {
-          "name": "ebelin Creolen Gold-Optik",
+          "name": "folia Reflexionskarten-Set, blau/braun/creme/gelb (14x9,6x2,4 cm)",
           "price": "3.95",
           "amount": ""
         },
         {
-          "name": "Dekorieren & Einrichten Kerzenhalter aus Glas, rosa metallic (11 cm)",
-          "price": "3.95",
+          "name": "Fascino Crew Socken \"Me Time\", weiss, onesize",
+          "price": "3.65",
           "amount": ""
         },
         {
-          "name": "CACTUS Grußkarte Geburtstag, Mehrstückpackung",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Speiseserviette Bordeaux (33x33 cm)",
-          "price": "0.85",
-          "amount": ""
-        },
-        {
-          "name": "CACTUS Grußkarte Weihnachten Weihnachtsbaum mit Sterne",
-          "price": "2.45",
-          "amount": ""
-        },
-        {
-          "name": "Dekorieren & Einrichten Holzaufsteller Elchreihe \"XMAS\"",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "Dekorieren & Einrichten LED Laternenstab elektrisch, warmweißes Licht,",
-          "price": "1.85",
-          "amount": ""
-        },
-        {
-          "name": "Die Stadtgärtner Glücksbringer Kleeblatt",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "Dekorieren & Einrichten Spielball Ratatam aus recyceltem Gummi, grün (⌀ 10 cm)",
-          "price": "17.95",
-          "amount": ""
-        },
-        {
-          "name": "ebelin Handykette mit Herzen, beige",
-          "price": "4.45",
-          "amount": ""
-        },
-        {
-          "name": "BRAUNS-HEITMANN Stabkerzenhalter zum Stecken",
-          "price": "4.25",
-          "amount": ""
-        },
-        {
-          "name": "CACTUS Grußkarte Pop Up Geburtstag Geschenke",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Trichterset 4tlg",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Ringelband-Set, rot (10 mm)",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo 2in1-Organizer mit Sieb",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "Jofrika Halloween Sticker-Set Bat",
-          "price": "3.45",
-          "amount": ""
-        },
-        {
-          "name": "BOLTZE Filzgirlande \"HAPPY NEW YEAR\" mit Sternen & Schleife, gold beglittert",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "Loewe Verlag Kinderbuch Sternenstaub",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "ebelin Creolen, Gold-Optik",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "Dekorieren & Einrichten Kerzenhalter aus Glas, schwarz-gold (12 cm)",
-          "price": "4.45",
-          "amount": ""
-        },
-        {
-          "name": "CACTUS Grußkarte Pop Up Geburtstag Konfetti",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Minireibe Zylinder (13x6,7x5,5 cm)",
-          "price": "2.45",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Geschenktasche Streifen, Sterne, Nussknacker & Häuser, midi hoch",
-          "price": "1.45",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Kühlschrankbehälter klein",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "Dekorieren & Einrichten LED Laternenlicht, warmweiß",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "Doonails Künstliche Nägel, Press Ons Nude Glitter Short Square",
-          "price": "15.95",
-          "amount": ""
-        },
-        {
-          "name": "ARTDECO Lippenöl Glam Kiss Lip Oil 2 Gold Kiss",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "Jean&Len Pinsel The Perfect Pair Duo Brush",
-          "price": "8.95",
-          "amount": ""
-        },
-        {
-          "name": "e.l.f. Cosmetics Setting Puder Set it bright Light-Medium",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "alverde NATURKOSMETIK Lidschatten Palette 10 Smokey Eyes",
-          "price": "4.45",
-          "amount": ""
-        },
-        {
-          "name": "Doonails Künstliche Nägel, Press Ons Wrapped in Gold Short Square",
-          "price": "15.95",
-          "amount": ""
-        },
-        {
-          "name": "Jean&Len Duo-Stick The Perfect Pair 01 Vintage Peony",
+          "name": "dm home Taschentuchbox aus Keramik, gewellt rosa (20,5x15,3x7,3 cm)",
           "price": "9.95",
           "amount": ""
         },
         {
-          "name": "alverde NATURKOSMETIK Lidschatten Mono Pearly 29 Hazel Glow",
-          "price": "2.25",
+          "name": "Dekorieren & Einrichten Tischleuchte aus Glas, marmoriert rosa (20x20x15 cm)",
+          "price": "12.95",
           "amount": ""
         },
         {
-          "name": "REAL TECHNIQUES Pinsel-Set Everyday Essentials",
-          "price": "21.95",
+          "name": "Vito & Joe Tagesdecke aus Polyester gesteppt, altrosa (180x250 cm)",
+          "price": "29.95",
           "amount": ""
         },
         {
-          "name": "trend !t up Künstliche Nägel, French Chrome Look In My Pink Era",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "Jean&Len Lippenöl The Tinted Glow Lip Oil 020 Soft Burgundy",
+          "name": "folia Journal \"Zwischen gestern & morgen\", blau/creme/braun (A5)",
           "price": "8.95",
           "amount": ""
         },
         {
-          "name": "ebelin Pinselreinigungstool",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "e.l.f. Cosmetics Setting Puder Set it bright Lilac Haze",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "ARTDECO Lidschatten High Performance Stylo 02 Shadow Chrome",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "Doonails Künstliche Nägel, Press Ons Cafe Noir Extra Short Square",
-          "price": "15.95",
-          "amount": ""
-        },
-        {
-          "name": "Jean&Len Duo-Stick The Perfect Pair 02 Papaya Sunset",
-          "price": "9.95",
-          "amount": ""
-        },
-        {
-          "name": "alverde NATURKOSMETIK Lip Primer Peptide Cream Well Being",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "M. Asam Eyeliner Miracle Pen Mysterious Black",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "Maniko Künstliche Nägel, Soft Gel Press Ons Bordeaux Extra Short Square",
-          "price": "15.95",
-          "amount": ""
-        },
-        {
-          "name": "Jean&Len Lippenöl The Tinted Glow Lip Oil 010 Poppy Red",
-          "price": "8.95",
-          "amount": ""
-        },
-        {
-          "name": "essence Eyeliner Lash Princess Party 01 Deep Black Waterproof",
-          "price": "2.75",
-          "amount": ""
-        },
-        {
-          "name": "REVOLUTION Puder Loose Baking Powder Banana Light",
+          "name": "dm home Schmuckaufbewahrungsdose mit Deckel aus Porzellan, beige (10,8x10,8x9,8",
           "price": "5.95",
           "amount": ""
         },
         {
-          "name": "alverde NATURKOSMETIK Lidschatten Mono Matte 01 All In One",
-          "price": "2.25",
+          "name": "Dekorieren & Einrichten Ablageschale Mond aus Porzellan, gewellt/flach",
+          "price": "4.95",
           "amount": ""
         },
         {
-          "name": "KISS Nagelkleber Brush On",
+          "name": "dm home Schmuckaufbewahrungsdose mit Deckel aus Porzellan, beige (8x8x7,5 cm)",
           "price": "3.95",
           "amount": ""
         },
         {
-          "name": "ARTDECO Loses Puder Fixing",
-          "price": "15.95",
+          "name": "Jean&Len Duftkerze im Glas \"Calm\" 195g, offwhite/gold (8x8x9 cm)",
+          "price": "9.95",
           "amount": ""
         },
         {
-          "name": "alverde NATURKOSMETIK Lippenmaske Overnight",
-          "price": "2.45",
-          "amount": ""
-        },
-        {
-          "name": "SHEGLAM Eyeliner Eye Affinity Waterproof Now Streaming",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "Doonails Künstliche Nägel, Press Ons Bittersweet Medium Almond",
-          "price": "15.95",
-          "amount": ""
-        },
-        {
-          "name": "Balea Lippenöl Glow Pumpkin Spice",
-          "price": "2.75",
-          "amount": ""
-        },
-        {
-          "name": "ARTDECO Eyeliner Liquid Precise Control 27 Blue",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Set mit Langarmshirt & Hose mit Mitwachsfunktion, blau + beige, Gr. 68",
-          "price": "14.90",
-          "amount": ""
-        },
-        {
-          "name": "BALI CURLS Lockenspray Kinder & Teenager No More Knots Locken",
+          "name": "Soapland Schmuckständer mit Ablage aus Dolomit, rosa (16,4x14,1x9,0 cm)",
           "price": "6.95",
           "amount": ""
         },
         {
-          "name": "ALANA Decke aus Bio-Merinowolle mit Waffel-Struktur, braun, 80 x 100 cm",
-          "price": "39.90",
+          "name": "LEBENSBAUM Kräutertee, Thymian (20 Beutel)",
+          "price": "1.95",
           "amount": ""
         },
         {
-          "name": "ALANA Kuscheltuch aus Musselin mit Fuchs-Muster, beige",
-          "price": "4.50",
-          "amount": ""
-        },
-        {
-          "name": "keine Marke Achtsamkeits-Journal",
-          "price": "12.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Reinigungs Wattepads",
+          "name": "dmBio Mandeln, gehobelt",
           "price": "2.25",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Lätzchen mit Tier-Applikation, grün",
-          "price": "5.90",
-          "amount": ""
-        },
-        {
-          "name": "BALI CURLS Shampoo Kinder & Teenager Dream Wash Locken",
-          "price": "6.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Baby Pants Biene Maja Gr. 8 (17+ kg)",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Cordhose mit geradem Schnitt, braun, Gr. 110",
-          "price": "14.90",
-          "amount": ""
-        },
-        {
-          "name": "FRUCHTBAR Quetschie Mango, Pfirsich, Apfel & Hafer ab 6 Monaten",
-          "price": "0.85",
-          "amount": ""
-        },
-        {
-          "name": "Reer Still-Licht Mummy & Me",
-          "price": "9.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Püppchen mit Teddykopf-Muster, beige",
-          "price": "4.90",
-          "amount": ""
-        },
-        {
-          "name": "nanoo kids Schaumseife PAW Patrol",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Sicherheits-Wattestäbchen",
-          "price": "0.75",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Lätzchen mit Ärmel & Raketen-Muster, blau",
-          "price": "7.90",
-          "amount": ""
-        },
-        {
-          "name": "FRUCHTBAR Quetschie Apfel, Birne, Traube & Hafer ab 6 Monaten",
-          "price": "0.85",
-          "amount": ""
-        },
-        {
-          "name": "Pampers Harmonie Feuchttücher aqua soft touch",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Hose aus Cord mit Futter & weitem Schnitt, braun, Gr. 122",
-          "price": "15.90",
-          "amount": ""
-        },
-        {
-          "name": "PHILIPS AVENT Schnuller ultra soft, forest friends Silikon, creme/mint, 0-6",
-          "price": "7.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Baby Pants Biene Maja Gr. 4 maxi (9-15 kg)",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Kuscheltuch mit Holzring & Sterne-Muster, mint",
-          "price": "4.50",
-          "amount": ""
-        },
-        {
-          "name": "BALI CURLS Haarmilch Kinder & Teenager Dream Curl Cream Locken",
-          "price": "6.95",
-          "amount": ""
-        },
-        {
-          "name": "Penaten Baby-Sonnenhut \"hello sunshine\" Gr. 48 (ca. 12-24 Monate)",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Lätzchen mit Ärmel & Tier-Motiv, rosa",
-          "price": "7.90",
-          "amount": ""
-        },
-        {
-          "name": "FRUCHTBAR Quetschie Kirsche & Banane ab 6 Monaten",
-          "price": "0.85",
-          "amount": ""
-        },
-        {
-          "name": "Pampers Feuchttücher 99 % Wasser (9x60 St)",
-          "price": "15.95",
-          "amount": ""
-        },
-        {
-          "name": "ALANA Set mit Sweatshirt und Hose mit Herz-Muster, rot, Gr. 80",
-          "price": "14.90",
-          "amount": ""
-        },
-        {
-          "name": "NUK Trinklernbecher First Choice Magic lila, ab 8. Monat, 230 ml",
-          "price": "9.95",
-          "amount": ""
-        },
-        {
-          "name": "babylove Baby Pants Biene Maja Gr. 5 junior (12-17 kg)",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "N.A! Fruchtgummi, Fruchtbären Pfirsich",
-          "price": "1.65",
-          "amount": ""
-        },
-        {
-          "name": "More Nutrition Proteinpulver, Clear Protein Iced Tea Style Peach Flavour",
-          "price": "23.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Sushireis",
-          "price": "2.15",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Veganes No-Chicken Curry",
-          "price": "2.75",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Mandel Tonka Creme",
-          "price": "4.85",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Streudekor Weihnachtsmix",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "Teekanne Kräutertee, Magenfein (18 Beutel)",
-          "price": "2.95",
           "amount": ""
         },
         {
@@ -3644,28 +3234,53 @@
           "amount": ""
         },
         {
+          "name": "BESH Wiener im Glas, 6 Stück",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Proteinaufstrich Tomate Pizzakräuter",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Curry",
+          "price": "1.85",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Puderzucker",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Kokosmakronen",
+          "price": "2.75",
+          "amount": ""
+        },
+        {
+          "name": "More Nutrition Proteinpulver, Clear Protein Iced Tea Style Peach Flavour",
+          "price": "23.95",
+          "amount": ""
+        },
+        {
+          "name": "Cupper Geschenkset Tee Selection Box 9 Sorten (45 Beutel)",
+          "price": "14.95",
+          "amount": ""
+        },
+        {
           "name": "Ivorell Erfrischungsgetränk, Fruity Water Mandarine",
           "price": "0.60",
           "amount": ""
         },
         {
-          "name": "ZOHI Fruchtgummi, Kollagen Gummies Mango",
-          "price": "1.95",
+          "name": "dmBio Sushireis",
+          "price": "2.15",
           "amount": ""
         },
         {
-          "name": "dmBio Miso-Paste",
-          "price": "4.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Nudeln, Winter",
-          "price": "0.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Erdnuss Saté Sauce",
-          "price": "2.25",
+          "name": "TRESSBRÜDER High Protein Mango Chicken Curry",
+          "price": "2.95",
           "amount": ""
         },
         {
@@ -3674,18 +3289,8 @@
           "amount": ""
         },
         {
-          "name": "dmBio Winterschokolade, gebrannte Mandeln",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "TRESSBRÜDER Ramen Creamy Peanut",
+          "name": "TRESSBRÜDER Ramen Coconut Chicken",
           "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Spicy Chili",
-          "price": "1.95",
           "amount": ""
         },
         {
@@ -3694,13 +3299,33 @@
           "amount": ""
         },
         {
-          "name": "Ricola Bonbon, Dual Sense Orange Minze Zimt",
+          "name": "LEBENSBAUM Kräutertee, Morgengruß (20 Beutel)",
+          "price": "2.75",
+          "amount": ""
+        },
+        {
+          "name": "Voelkel Eisen Shot",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "More Nutrition Proteinpulver, Milkshake Style Strawberry Flavour",
+          "price": "21.45",
+          "amount": ""
+        },
+        {
+          "name": "TRESSBRÜDER Ramen Creamy Peanut",
           "price": "2.95",
           "amount": ""
         },
         {
-          "name": "dmBio Bratapfelgewürz",
-          "price": "2.45",
+          "name": "ALLOS Müsli, Ungesüßtes Crunchy Frucht Edelnuss",
+          "price": "4.75",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Veganes No-Chicken Curry",
+          "price": "2.75",
           "amount": ""
         },
         {
@@ -3709,8 +3334,18 @@
           "amount": ""
         },
         {
-          "name": "dmBio Kokos, geraspelt",
-          "price": "1.85",
+          "name": "Barebells Proteinpulver, Cinnamon Bun Geschmack",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Gewürztee, Drei Ingwer mit Ingwer, Kurkuma & Galgant (20 Beutel)",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "dmBio Agavensirup, Vanille",
+          "price": "2.95",
           "amount": ""
         },
         {
@@ -3719,192 +3354,447 @@
           "amount": ""
         },
         {
-          "name": "dmBio Schoko Peanut Butter Riegel",
-          "price": "1.15",
+          "name": "bugatti Exclusive Black for him Eau de Toilette",
+          "price": "16.45",
           "amount": ""
         },
         {
-          "name": "TRESSBRÜDER Ramen Coconut Chicken",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Gewürzmischung, Backgewürz mit Zimt",
-          "price": "0.85",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Deutscher Akazienhonig",
-          "price": "4.45",
-          "amount": ""
-        },
-        {
-          "name": "Mivolis Mints Sauerkirsche",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "dmBio Gemüsebrühe Nachfüllbeutel",
-          "price": "2.45",
-          "amount": ""
-        },
-        {
-          "name": "ALLOS Müsli, Ungesüßtes Crunchy Kakao",
-          "price": "4.75",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Duftlichter Blueberry Pistachio 6h",
-          "price": "2.25",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Keksausstecher mit Silikonrand, Tiere",
-          "price": "5.25",
-          "amount": ""
-        },
-        {
-          "name": "share Buntstifte Set 12tlg.",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Buffetserviette Recycling Baum 33x33cm",
-          "price": "1.15",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Mückenabwehr-Stecker Nachfüller",
-          "price": "3.45",
-          "amount": ""
-        },
-        {
-          "name": "Lenor Weichspüler Light Frische Baumwollblüte 87WL",
-          "price": "5.25",
-          "amount": ""
-        },
-        {
-          "name": "Denkmit WC Duftstein Aqua Splash",
-          "price": "0.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Schneidebrett mit Auffangschale",
-          "price": "8.95",
-          "amount": ""
-        },
-        {
-          "name": "Paradies Batterien Power Alkaline Mignon AAA",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "glade Duftkerze Twinkling Apple & Cinnamon",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "Denkmit Spülmaschinen-Tabs Classic Power XXL",
-          "price": "3.75",
-          "amount": ""
-        },
-        {
-          "name": "BOLTZE Metallaufsteller geschwungener Baum, schwarz (21,5 cm)",
-          "price": "2.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Speiseserviette-Recycling Kranz 33x33cm",
-          "price": "1.15",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Mückenabwehr-Stecker",
-          "price": "4.75",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Duftkerze im Glas Holzdocht Cozy Fire",
-          "price": "3.45",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Cocktailserviette Baum/Geschenke 25x25cm",
-          "price": "0.95",
-          "amount": ""
-        },
-        {
-          "name": "FAIRY Spülmittel Zitrone",
-          "price": "2.35",
-          "amount": ""
-        },
-        {
-          "name": "Paradies Batterien Power Alkaline Mignon AA",
-          "price": "1.25",
-          "amount": ""
-        },
-        {
-          "name": "glade Duftkerze Little Notes Bubbly Berry Splash 112 g",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "Denkmit Kalkreiniger Power-Formel",
-          "price": "0.85",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Multifunktions-Einsatz Silikon für Heißluftfritteuse und Backofen",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "Lenor Weichspüler Sensitiv 47 WL",
-          "price": "3.25",
-          "amount": ""
-        },
-        {
-          "name": "Denkmit Spülmittel Midnight Bloom",
-          "price": "0.75",
-          "amount": ""
-        },
-        {
-          "name": "glade Duftkerze Winter Fireside Nights 204 g",
-          "price": "5.95",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Buffetserviette Punkte&Herz 33x33cm",
-          "price": "1.05",
-          "amount": ""
-        },
-        {
-          "name": "Denkmit Feuchte Allzwecktücher Grapefruit & Minze",
-          "price": "0.75",
-          "amount": ""
-        },
-        {
-          "name": "Profissimo Mini-Reibe schwarz Sommerliebe",
-          "price": "1.95",
-          "amount": ""
-        },
-        {
-          "name": "glade Duftkerze Festive Mulled Wine 112 g",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "Denkmit Feuchte Allzwecktücher Orange Blossom",
+          "name": "Jean&Len Handcreme I love you berry much, Reisegröße",
           "price": "1.45",
           "amount": ""
         },
         {
-          "name": "Profissimo Messerhalter magnetisch",
+          "name": "Sanhelios Nagelpilz Entferner Nagelkur Gel-Stift",
+          "price": "9.45",
+          "amount": ""
+        },
+        {
+          "name": "BALI GENTS Rasiergel Sandalwood & Leather",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "Balea MEN Styling Creme Haar & Bart",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "Biodance Gesichtsmaske Rejuvenating Caviar PDRN Real Deep Mask",
           "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "CD Duschgel Vanilla Bloom",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "SOME BY MI Reinigungsgel Beta Panthenol Repair Gel Cleanser",
+          "price": "19.75",
+          "amount": ""
+        },
+        {
+          "name": "Jessa Intimpflegetücher Ultra Sensitiv",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "bugatti Exclusive Blue Eau de Toilette",
+          "price": "16.45",
+          "amount": ""
+        },
+        {
+          "name": "bugatti Geschenkset Dynamic Move Discovery (4x15 ml plus Travel Case)",
+          "price": "17.95",
+          "amount": ""
+        },
+        {
+          "name": "Hawaiian Tropic Sonnenmilch glowing protection LSF 50, Reisegröße",
+          "price": "6.95",
+          "amount": ""
+        },
+        {
+          "name": "Balea Rasiergel Pure Softness",
+          "price": "1.35",
+          "amount": ""
+        },
+        {
+          "name": "BALI GENTS Augencreme Energizing",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "hautsache Gesichtsmaske Biozellulose Brightening",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "alverde NATURKOSMETIK Duschgel Wohlgefühl",
+          "price": "1.25",
+          "amount": ""
+        },
+        {
+          "name": "ebelin Gesichts-Peelinghandschuhe",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "Jessa Vaginalgel med",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "HOUSE OF THÊOM Countless Roads Eau de Parfum",
+          "price": "18.95",
+          "amount": ""
+        },
+        {
+          "name": "Balea Geschenkset Frosty Fruits 3tlg",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "Hawaiian Tropic Sonnenmilch glowing protection LSF 30, Reisegröße",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "Balea Kaltwachsstreifen Multi-Zonen",
+          "price": "3.45",
+          "amount": ""
+        },
+        {
+          "name": "WILKINSON SWORD Einwegrasierer, Pronto",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "Schaebens Gesichtsmaske Ultra Hydro Icing Maske (2x8 ml)",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "alverde NATURKOSMETIK Pflegedusche Magische Momente",
+          "price": "1.25",
+          "amount": ""
+        },
+        {
+          "name": "Jean&Len Handcreme I love you so Matcha, Reisegröße",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "S-QUiTO free Insektenschutzspray Lemongrass Comfort",
+          "price": "5.25",
+          "amount": ""
+        },
+        {
+          "name": "LA RIVE Private Eau de Parfum",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "Balea MEN Geschenkset Highland Journey 3tlg",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "fehn Rasselring Bär, braun",
+          "price": "4.90",
+          "amount": ""
+        },
+        {
+          "name": "Reer Silikon-Trinkhalme mit Bürste",
+          "price": "6.45",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Arzneitee, Husten & Bronchial Tee für Kinder (12 Beutel)",
+          "price": "1.15",
+          "amount": ""
+        },
+        {
+          "name": "ALANA Stoppersocken mit Weihnachts-Muster, blau, Gr. 25/26",
+          "price": "4.90",
+          "amount": ""
+        },
+        {
+          "name": "keine Marke Achtsamkeits-Journal",
+          "price": "12.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Baby Pants Biene Maja Gr. 8 (17+ kg)",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Trinkhalmbecher Edelstahl/Silikon türkis, 300 ml",
+          "price": "8.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Teller Silikon mit Trennschale Regenbogen mint/creme",
+          "price": "8.45",
+          "amount": ""
+        },
+        {
+          "name": "babylove Windelbeutel hygienisch mit Himbeerdurft",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "ALANA Püppchen mit Bärenkopf, braun",
+          "price": "4.90",
+          "amount": ""
+        },
+        {
+          "name": "HiPP Folgemilch 2 Combiotik nach dem 6. Monat",
+          "price": "15.75",
+          "amount": ""
+        },
+        {
+          "name": "Reer Still-Licht Mummy & Me",
+          "price": "9.95",
+          "amount": ""
+        },
+        {
+          "name": "nanoo kids Kinder Badezusatz Badepfote Sprudelbad PAW Patrol",
+          "price": "0.85",
+          "amount": ""
+        },
+        {
+          "name": "HALLOHEBAMME Bauchpflege Mousse Mama",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Baby Pants Biene Maja Gr. 5 junior (12-17 kg)",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "ALANA Socken mit Bio-Wolle, weiß, Gr. 31/33",
+          "price": "8.90",
+          "amount": ""
+        },
+        {
+          "name": "PURE & FUN Saft & Wasser Bluey Apfel & Heidelbeere mit stillem Wasser ab 3",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "babylove Sicherheits-Wattestäbchen",
+          "price": "0.75",
+          "amount": ""
+        },
+        {
+          "name": "fehn Activity-Spiegel Hase, beige",
+          "price": "4.90",
+          "amount": ""
+        },
+        {
+          "name": "PHILIPS AVENT Schnuller ultra soft, forest friends Silikon, creme/mint, 0-6",
+          "price": "8.25",
+          "amount": ""
+        },
+        {
+          "name": "Pampers Feuchttücher 99 % Wasser (9x60 St)",
+          "price": "15.95",
+          "amount": ""
+        },
+        {
+          "name": "CRAZE Kinder Badezusatz Surprise Blade",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Milchpulver-Portionierer",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "babylove Baby Pants Biene Maja Gr. 4 maxi (9-15 kg)",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "ALANA Stoppersocken mit Weihnachts-Muster, blau, Gr. 23/24",
+          "price": "4.90",
+          "amount": ""
+        },
+        {
+          "name": "HiPP Kindertee Hagebutten, Apfel & Traube Trinkspaß ab 3 Jahren",
+          "price": "1.25",
+          "amount": ""
+        },
+        {
+          "name": "Penaten Baby-Sonnenhut \"hello sunshine\" Gr. 48 (ca. 12-24 Monate)",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "fehn Wärmetier Bär, braun",
+          "price": "8.90",
+          "amount": ""
+        },
+        {
+          "name": "babylove Trinkhalmflasche mintgrün, 330ml",
+          "price": "4.15",
+          "amount": ""
+        },
+        {
+          "name": "Pampers Harmonie Feuchttücher aqua soft touch",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "Madaus & Lauscher Zleep vegan KSM-66 Ashwagandha Tabletten 30 St",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "taxofit Vitamin D 3 1600 I.E. Weichpastillen 20 St",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "Abtei Magnesium Bisglycinat Tabletten 60 St",
+          "price": "7.95",
+          "amount": ""
+        },
+        {
+          "name": "Perlweiss Whitening Strips Intensiv Kur",
+          "price": "19.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Selbsttest mit Laboranalyse Menopause",
+          "price": "39.95",
+          "amount": ""
+        },
+        {
+          "name": "Sanhelios Propolis Nasenspray",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "INNONATURE Period Support Kapseln 15 St",
+          "price": "10.95",
+          "amount": ""
+        },
+        {
+          "name": "Doppelherz Vitamin D3 2000 I.E. + B12 direct Sticks 20 St",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Schnellverband 3in1",
+          "price": "1.65",
+          "amount": ""
+        },
+        {
+          "name": "KLOSTERFRAU Gute Nacht Balsam",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Aktivkost Pulver Schoko",
+          "price": "6.95",
+          "amount": ""
+        },
+        {
+          "name": "taxofit Magnesium Nacht 500 + Melatonin Tabletten 30 St",
+          "price": "4.45",
+          "amount": ""
+        },
+        {
+          "name": "Dontodent Aufsteckbürsten Active Young weiß",
+          "price": "5.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Wundspray",
+          "price": "3.15",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Melatonin Intense 1,8 mg Tabletten 30 St",
+          "price": "3.45",
+          "amount": ""
+        },
+        {
+          "name": "Dontodent Zahnband gewachst",
+          "price": "0.85",
+          "amount": ""
+        },
+        {
+          "name": "tetesept Vitamin D 2000 I.E. Mini-Tabletten 60 St",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Kühlgel",
+          "price": "1.95",
+          "amount": ""
+        },
+        {
+          "name": "ipalat Die Vitaminpastille Orange-Ingwer Geschmack 40 St",
+          "price": "4.95",
+          "amount": ""
+        },
+        {
+          "name": "natural elements Magnesium Komplex Kapseln 90 St",
+          "price": "11.95",
+          "amount": ""
+        },
+        {
+          "name": "anginetten Lutschtabletten Heiserkeit zuckerfrei Kirsche",
+          "price": "3.95",
+          "amount": ""
+        },
+        {
+          "name": "Fashy Wärmeflasche mit Flauschbezug 2l",
+          "price": "6.75",
+          "amount": ""
+        },
+        {
+          "name": "Doppelherz Omega-3 vegan liquid 1500",
+          "price": "9.95",
+          "amount": ""
+        },
+        {
+          "name": "Paperdent Zahnseide Eukalyptus & Minze, schwarz",
+          "price": "2.95",
+          "amount": ""
+        },
+        {
+          "name": "taxofit Vitamin C 1600 Tabletten 30 St",
+          "price": "5.45",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Aqua-Pflasterstrips",
+          "price": "1.45",
+          "amount": ""
+        },
+        {
+          "name": "INNONATURE Omega 3 Kapseln 30 St",
+          "price": "11.95",
+          "amount": ""
+        },
+        {
+          "name": "tetesept Femi Baby Tabletten 30 St + Weichkapseln 30 St",
+          "price": "8.95",
+          "amount": ""
+        },
+        {
+          "name": "Mivolis Wundnahtstreifen",
+          "price": "2.95",
           "amount": ""
         }
       ],
-      "revision": "be9da68c-823e-4596-807d-1a7b289af95c"
+      "revision": "8b5b8a99-d66e-4584-a252-0f1de857d590"
     },
     {
       "id": "rossmann",
