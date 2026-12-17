@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-16.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-17.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W51",
   "validFrom": "2026-12-14",
   "validUntil": "2026-12-19",
-  "extractedAt": "2026-12-16",
+  "extractedAt": "2026-12-17",
   "stores": [
     {
       "id": "prechtl",
@@ -374,6 +374,11 @@
           "amount": ""
         },
         {
+          "name": "VOLVIC Natürliches Mineralwasser 1,5 l",
+          "price": "0.55",
+          "amount": ""
+        },
+        {
           "name": "MEINE METZGEREI Hähnchen-Schenkel mit Rückenstück XXL 2 kg",
           "price": "6.79",
           "amount": ""
@@ -415,7 +420,7 @@
         },
         {
           "name": "NATUR LIEBLINGE Orangen 2 kg",
-          "price": "1.99",
+          "price": "1.88",
           "amount": ""
         },
         {
@@ -561,6 +566,31 @@
         {
           "name": "SWEET LAND Vegetarisches Fruchtgummi 350 g, Girlpower",
           "price": "1.00",
+          "amount": ""
+        },
+        {
+          "name": "STORCK Merci, Mousse au Chocolat 165 g",
+          "price": "2.79",
+          "amount": ""
+        },
+        {
+          "name": "STORCK Merci, Große Vielfalt 200 g",
+          "price": "2.79",
+          "amount": ""
+        },
+        {
+          "name": "STORCK Merci, Helle Vielfalt 200 g",
+          "price": "2.79",
+          "amount": ""
+        },
+        {
+          "name": "STORCK Merci, Herbe Vielfalt 200 g",
+          "price": "2.79",
+          "amount": ""
+        },
+        {
+          "name": "STORCK Merci, Knusper Vielfalt 200 g",
+          "price": "2.79",
           "amount": ""
         },
         {
