@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-17.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-19.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W51",
   "validFrom": "2026-12-14",
   "validUntil": "2026-12-19",
-  "extractedAt": "2026-12-17",
+  "extractedAt": "2026-12-19",
   "stores": [
     {
       "id": "prechtl",
@@ -3864,6 +3864,11 @@
           "amount": ""
         },
         {
+          "name": "Topps Flagship Bundesliga 2026–27 Eco Pack",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
           "name": "Nici Glubschis",
           "price": "4.99",
           "amount": ""
@@ -3884,8 +3889,8 @@
           "amount": ""
         },
         {
-          "name": "Topps Flagship Bundesliga 2026–27 Eco Pack",
-          "price": "7.99",
+          "name": "Miniverse Make It Mini Plush Burger",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -3899,22 +3904,22 @@
           "amount": ""
         },
         {
-          "name": "Miniverse Make It Mini Plush Burger",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
           "name": "Gui Gui Single Pack KPop Demon Hunters",
           "price": "11.99",
           "amount": ""
         },
         {
-          "name": "LEGO Der Mandalorianer und Grogu auf ihrem Speed-Bike",
-          "price": "6.99",
+          "name": "LEGO Parfümflasche mit Blumen",
+          "price": "21.99",
           "amount": ""
         },
         {
-          "name": "LEGO Magisches Einhorn",
+          "name": "LEGO Klonsoldaten des 327. Sternenkorps Battle Pack",
+          "price": "29.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Kais Drachen-Mech Battle Set",
           "price": "6.99",
           "amount": ""
         },
@@ -3929,31 +3934,6 @@
           "amount": ""
         },
         {
-          "name": "LEGO Mächtige Maschinen",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Klonsoldaten des 327. Sternenkorps Battle Pack",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Kais Drachen-Mech Battle Set",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO 75449 Belagerung von Mandalore Battle Pack",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Parfümflasche mit Blumen",
-          "price": "21.99",
-          "amount": ""
-        },
-        {
           "name": "LEGO Wildtier-Familien: Pinguine & Löwen",
           "price": "6.99",
           "amount": ""
@@ -3964,32 +3944,27 @@
           "amount": ""
         },
         {
+          "name": "LEGO 75449 Belagerung von Mandalore Battle Pack",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Der Mandalorianer und Grogu auf ihrem Speed-Bike",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Magisches Einhorn",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Mächtige Maschinen",
+          "price": "2.99",
+          "amount": ""
+        },
+        {
           "name": "LEGO Hagrids und Harrys Flucht aus dem Ligusterweg",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Smart Play: Drohnensuche nach einem Mysteriösen Mew",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Pokémon Smart Play: Pummeluff-Konzert",
-          "price": "10.99",
-          "amount": ""
-        },
-        {
-          "name": "Beerenfete mit Bisasam und Bidiza oder Smart Play: Glumandas und Kleinsteins",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Pommes-Truck",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Hühnerfarm",
           "price": "14.99",
           "amount": ""
         },
@@ -3999,8 +3974,8 @@
           "amount": ""
         },
         {
-          "name": "LEGO Smart Play: Trainer-Buggyabenteuer mit Schiggy",
-          "price": "21.99",
+          "name": "LEGO Smart Play: Drohnensuche nach einem Mysteriösen Mew",
+          "price": "39.99",
           "amount": ""
         },
         {
@@ -4024,13 +3999,18 @@
           "amount": ""
         },
         {
+          "name": "LEGO Pokémon Smart Play: Pummeluff-Konzert",
+          "price": "10.99",
+          "amount": ""
+        },
+        {
           "name": "LEGO Das Lava-Duell im Nether",
           "price": "6.99",
           "amount": ""
         },
         {
-          "name": "LEGO McLaren W1",
-          "price": "19.99",
+          "name": "LEGO Hühnerfarm",
+          "price": "14.99",
           "amount": ""
         },
         {
@@ -4054,8 +4034,23 @@
           "amount": ""
         },
         {
-          "name": "Jada Fahrzeug",
-          "price": "12.99",
+          "name": "LEGO Smart Play: Trainer-Buggyabenteuer mit Schiggy",
+          "price": "21.99",
+          "amount": ""
+        },
+        {
+          "name": "Beerenfete mit Bisasam und Bidiza oder Smart Play: Glumandas und Kleinsteins",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Pommes-Truck",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO McLaren W1",
+          "price": "19.99",
           "amount": ""
         },
         {
@@ -4074,38 +4069,13 @@
           "amount": ""
         },
         {
+          "name": "Jada Fahrzeug",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
           "name": "Automotive Sortiment",
           "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "siku Fahrzeuge 3er-Set",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Hot Wheels Monster Truck Big Rigs",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "SOS Station",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "Hot Wheels Rückzucgauto",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Hot Wheels Modellfahrzeug",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Hot Wheels Premium Car Boulevard",
-          "price": "9.99",
           "amount": ""
         },
         {
@@ -4119,8 +4089,33 @@
           "amount": ""
         },
         {
+          "name": "Hot Wheels Modellfahrzeug",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Hot Wheels Monster Truck Big Rigs",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Hot Wheels Rückzucgauto",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Hot Wheels Premium Car Boulevard",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
           "name": "RC Fire 'n Frost Flippy",
           "price": "13.99",
+          "amount": ""
+        },
+        {
+          "name": "siku Fahrzeuge 3er-Set",
+          "price": "7.99",
           "amount": ""
         },
         {
@@ -4134,13 +4129,28 @@
           "amount": ""
         },
         {
-          "name": "POP! Mystery Mini One Piece",
-          "price": "5.99",
+          "name": "SOS Station",
+          "price": "19.99",
           "amount": ""
         },
         {
           "name": "Fuggler Sammelfigur oder Schlüsselanhänger",
           "price": "3.99",
+          "amount": ""
+        },
+        {
+          "name": "Sammelfigur",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "Play-Doh Mini Klassiker",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Jada Sammelfigur",
+          "price": "2.49",
           "amount": ""
         },
         {
@@ -4159,7 +4169,12 @@
           "amount": ""
         },
         {
-          "name": "J'adore Magnetbau-Set oder Reise-Magnetbau-Set",
+          "name": "POP! Mystery Mini One Piece",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Dickie Toys Walkie Talkie",
           "price": "9.99",
           "amount": ""
         },
@@ -4169,28 +4184,8 @@
           "amount": ""
         },
         {
-          "name": "Dickie Toys Walkie Talkie",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Sammelfigur",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Play-Doh Mini Klassiker",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
           "name": "Play-Doh Knet-Set",
           "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Jada Sammelfigur",
-          "price": "2.49",
           "amount": ""
         },
         {
@@ -4214,23 +4209,8 @@
           "amount": ""
         },
         {
-          "name": "One Piece Sammelkarten",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Stadt Land Vollpfosten Levels",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Ravensburger Puzzle",
+          "name": "J'adore Magnetbau-Set oder Reise-Magnetbau-Set",
           "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Play Hit",
-          "price": "14.99",
           "amount": ""
         },
         {
@@ -4254,18 +4234,43 @@
           "amount": ""
         },
         {
+          "name": "Play Hit",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
           "name": "Rummikub Original",
           "price": "21.99",
           "amount": ""
         },
         {
-          "name": "Impostor",
-          "price": "11.99",
+          "name": "Stadt Land Vollpfosten Levels",
+          "price": "4.99",
           "amount": ""
         },
         {
           "name": "Stadt Land Vollpfosten Classic",
           "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "ANZEN LOL Family Lachen \"verboten\"",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "Ravensburger Puzzle",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "One Piece Sammelkarten",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "Impostor",
+          "price": "11.99",
           "amount": ""
         },
         {
@@ -4279,11 +4284,6 @@
           "amount": ""
         },
         {
-          "name": "ANZEN LOL Family Lachen \"verboten\"",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
           "name": "Mattel Games Phase 10",
           "price": "7.99",
           "amount": ""
@@ -4291,41 +4291,6 @@
         {
           "name": "UEFA Champions League 2026/27 Mini Tin",
           "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Match my Beat",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "ASS Rommé",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Uno Junior",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Uno No Mercy",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Goliath Triominos Tour Edition",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Skip-Bo",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Hitster Celebration",
-          "price": "19.99",
           "amount": ""
         },
         {
@@ -4339,13 +4304,53 @@
           "amount": ""
         },
         {
-          "name": "Block Stories Real Crime oder Sebastian Fitzek oder Shit Happens Edition",
-          "price": "8.99",
+          "name": "Match my Beat",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "Hitster Celebration",
+          "price": "19.99",
+          "amount": ""
+        },
+        {
+          "name": "ASS Rommé",
+          "price": "4.99",
           "amount": ""
         },
         {
           "name": "Dobble",
           "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "Uno Junior",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Goliath Triominos Tour Edition",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Skip-Bo",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Brettspiel",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Block Stories Real Crime oder Sebastian Fitzek oder Shit Happens Edition",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "Uno No Mercy",
+          "price": "11.99",
           "amount": ""
         },
         {
@@ -4369,8 +4374,8 @@
           "amount": ""
         },
         {
-          "name": "Brettspiel",
-          "price": "6.99",
+          "name": "ASS Spiele Stadt Name Land",
+          "price": "3.99",
           "amount": ""
         },
         {
@@ -4379,12 +4384,7 @@
           "amount": ""
         },
         {
-          "name": "Ravensburger LOL – Das Spiel",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "noris Spielsammlung",
+          "name": "Arsch Mallows",
           "price": "7.99",
           "amount": ""
         },
@@ -4394,13 +4394,18 @@
           "amount": ""
         },
         {
-          "name": "ASS Spiele Stadt Name Land",
+          "name": "Casino Poker",
           "price": "3.99",
           "amount": ""
         },
         {
-          "name": "Arsch Mallows",
+          "name": "noris Spielsammlung",
           "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Ravensburger LOL – Das Spiel",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -4409,43 +4414,8 @@
           "amount": ""
         },
         {
-          "name": "Casino Poker",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
           "name": "LOL Surprise Plush Surprise",
           "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Taschenhänger",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Core Bears Taschenanhänger",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Hello Kitty Plüschanhänger",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "O.M.G. Hello Kitty",
-          "price": "21.99",
-          "amount": ""
-        },
-        {
-          "name": "Sammelkarten",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "KPop Demon Hunters",
-          "price": "11.99",
           "amount": ""
         },
         {
@@ -4464,13 +4434,13 @@
           "amount": ""
         },
         {
-          "name": "Funko Bitty Pop!",
-          "price": "2.99",
+          "name": "Mystery Minis Disney Prinzessin",
+          "price": "5.99",
           "amount": ""
         },
         {
-          "name": "Mystery Minis Disney Prinzessin",
-          "price": "5.99",
+          "name": "Core Bears Taschenanhänger",
+          "price": "11.99",
           "amount": ""
         },
         {
@@ -4484,18 +4454,63 @@
           "amount": ""
         },
         {
-          "name": "Bunny Collector",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
           "name": "Netflix Mini-Plüschfigur",
           "price": "8.99",
           "amount": ""
         },
         {
+          "name": "Hello Kitty Plüschanhänger",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "O.M.G. Hello Kitty",
+          "price": "21.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Taschenhänger",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Sammelkarten",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "KPop Demon Hunters",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "Funko Bitty Pop!",
+          "price": "2.99",
+          "amount": ""
+        },
+        {
+          "name": "Bunny Collector",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Mommy Cappy & Baby Surprise",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
           "name": "Pets Alive Smitten Kittens",
           "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "Little Live Pets Vogel",
+          "price": "17.99",
+          "amount": ""
+        },
+        {
+          "name": "Cookeez Makery Yum Yumz Mini-Plüschtier",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -4514,41 +4529,6 @@
           "amount": ""
         },
         {
-          "name": "TATABA Squishy Sammelfigur",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Little Live Pets Vogel",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "Cookeez Makery Yum Yumz Mini-Plüschtier",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Polly der magische Vogel",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Puppycorn Surprise",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Hamster",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Mommy Cappy & Baby Surprise",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
           "name": "Zuru Sparkle Girlz Fee",
           "price": "3.99",
           "amount": ""
@@ -4564,18 +4544,28 @@
           "amount": ""
         },
         {
+          "name": "TATABA Squishy Sammelfigur",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Polly der magische Vogel",
+          "price": "17.99",
+          "amount": ""
+        },
+        {
           "name": "Steffi LOVE Baby Walk",
           "price": "6.99",
           "amount": ""
         },
         {
-          "name": "Bluey Pferd oder Fahrzeug",
+          "name": "ZURU Puppycorn Surprise",
           "price": "7.99",
           "amount": ""
         },
         {
-          "name": "PAW Patrol Walkie Talkies",
-          "price": "9.99",
+          "name": "Hamster",
+          "price": "6.99",
           "amount": ""
         },
         {
@@ -4599,28 +4589,8 @@
           "amount": ""
         },
         {
-          "name": "tonies Hörspielfigur",
-          "price": "13.99",
-          "amount": ""
-        },
-        {
-          "name": "Super Wings Transformations-flugzeug",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
           "name": "Sortierspielbox",
           "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Spielraupe",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Lernspaß-Tablet",
-          "price": "8.99",
           "amount": ""
         },
         {
@@ -4634,8 +4604,33 @@
           "amount": ""
         },
         {
-          "name": "Smartphone mit Sound",
+          "name": "PAW Patrol Walkie Talkies",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "tonies Hörspielfigur",
+          "price": "13.99",
+          "amount": ""
+        },
+        {
+          "name": "Bluey Pferd oder Fahrzeug",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Super Wings Transformations-flugzeug",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "Spielraupe",
           "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Lernspaß-Tablet",
+          "price": "8.99",
           "amount": ""
         },
         {
@@ -4644,23 +4639,8 @@
           "amount": ""
         },
         {
-          "name": "Motorik-Würfel",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Steckpuzzle",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Regenmacher",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Mundharmonika",
-          "price": "3.99",
+          "name": "Smartphone mit Sound",
+          "price": "5.99",
           "amount": ""
         },
         {
@@ -4679,48 +4659,33 @@
           "amount": ""
         },
         {
+          "name": "Regenmacher",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "Mundharmonika",
+          "price": "3.99",
+          "amount": ""
+        },
+        {
           "name": "Lernuhr",
           "price": "6.99",
           "amount": ""
         },
         {
+          "name": "Motorik-Würfel",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Steckpuzzle",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
           "name": "Stitch Figur",
           "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Plüschfigur",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Nachtlicht Stitch oder Angel",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Plüschfigur",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Sammelfigur",
-          "price": "2.49",
-          "amount": ""
-        },
-        {
-          "name": "Disney Pixar Mini Racers Fahrzeug",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Elsa Puppe",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Snackles Disney",
-          "price": "9.99",
           "amount": ""
         },
         {
@@ -4731,6 +4696,11 @@
         {
           "name": "Squishmallows Plüschfigur",
           "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Plüschfigur",
+          "price": "7.99",
           "amount": ""
         },
         {
@@ -4749,8 +4719,28 @@
           "amount": ""
         },
         {
+          "name": "Plüschfigur",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Nachtlicht Stitch oder Angel",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
           "name": "MiniJu Plüschfigur",
           "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Snackles Disney",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Disney Pixar Mini Racers Fahrzeug",
+          "price": "7.99",
           "amount": ""
         },
         {
@@ -4759,13 +4749,28 @@
           "amount": ""
         },
         {
+          "name": "Sammelfigur",
+          "price": "2.49",
+          "amount": ""
+        },
+        {
+          "name": "Elsa Puppe",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
           "name": "FOTOWELT Kindertasse",
           "price": "7.99",
           "amount": ""
         },
         {
-          "name": "ZURU Disney Mini Brands Create",
-          "price": "9.99",
+          "name": "Schneekugel",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Puzzle",
+          "price": "5.99",
           "amount": ""
         },
         {
@@ -4779,13 +4784,8 @@
           "amount": ""
         },
         {
-          "name": "Schneekugel",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Puzzle",
-          "price": "5.99",
+          "name": "ZURU Disney Mini Brands Create",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -4809,13 +4809,13 @@
           "amount": ""
         },
         {
-          "name": "Folia DIY Gieß Set",
-          "price": "6.49",
+          "name": "Totum Stitch Diamond-Painting-Magnete",
+          "price": "4.49",
           "amount": ""
         },
         {
-          "name": "Stabilo Point 88",
-          "price": "5.49",
+          "name": "Folia DIY Gieß Set",
+          "price": "6.49",
           "amount": ""
         },
         {
@@ -4824,1643 +4824,13 @@
           "amount": ""
         },
         {
+          "name": "Stabilo Point 88",
+          "price": "5.49",
+          "amount": ""
+        },
+        {
           "name": "Folia Mini Häkelset",
           "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Totum Stitch Diamond-Painting-Magnete",
-          "price": "4.49",
-          "amount": ""
-        },
-        {
-          "name": "Chenille-Homesneaker",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Aroma-Luftbefeuchter",
-          "price": "16.99",
-          "amount": ""
-        },
-        {
-          "name": "Mikroflausdecke",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "Weißer Riese oder Spee Waschmittel Gel",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "L'Oréal Elvital Shampoo",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "La Rive Woman Eau de Parfum",
-          "price": "4.50",
-          "amount": ""
-        },
-        {
-          "name": "Ferrero Mon Chéri",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Melitta Filterkaffee",
-          "price": "4.50",
-          "amount": ""
-        },
-        {
-          "name": "Lenor Weichspüler",
-          "price": "3.79",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Deospray",
-          "price": "2.39",
-          "amount": ""
-        },
-        {
-          "name": "Bugatti Man Eau de Toilette",
-          "price": "13.50",
-          "amount": ""
-        },
-        {
-          "name": "Grußkarte",
-          "price": "0.50",
-          "amount": ""
-        },
-        {
-          "name": "Old Spice Deospray",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "USB-Heizponcho",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Fuß-Wärmflasche",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Servier-Set",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "Glas mit Figur Lebkuchenmann oder Zuckerstange",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Nachthemd",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Schlauchwärmflasche",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Handwärmer Pinguin oder Rentier",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Damen-Pyjamahose",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Raumspray",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Vogelgesangs-Box",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Damen-Pyjama",
-          "price": "16.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Herren-Sweathose",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Mondleuchte",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Kopfhandtuch",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Teddy-Clogs",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Mikrofaser-Bademantel",
-          "price": "16.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Aromatherapie-Kerze",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Geschenktasse",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt USB-Herz-Heizkissen",
-          "price": "16.99",
-          "amount": ""
-        },
-        {
-          "name": "Kuschelsocke mit Herzbündchen",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Slip mit Spitze",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Stifteset in Schubladenbox",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "EMS Gua Sha",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "Wissensbuch",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Hüftslips",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "NICI Wintereinhorn",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Beschäftigungsbord DJ",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Paladone Fortnite Logo-Leuchte",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "Beurer Wage BF 500 Super Black Edition",
-          "price": "22.99",
-          "amount": ""
-        },
-        {
-          "name": "Shiatsu-Massagegerät",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "Flexible Steckdosenleiste",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "LED-Kosmetikspiegel",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Haartrockner mit bürstenlosem Motor",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "Elektrische Kartenmischmaschine",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Beheizbarer Wimpernformer",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Bustier",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Silvester-Party-Spiel",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Silikon-Nachtlicht",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "siku Winterset",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Montessori-Spiel",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Bustier mit Spitze",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Wimmelbuch",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Play-Doh Knete-Farbenpack",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Balancier-Steine",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Haarschneidemaschine",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "ideenwelt Elektronisches Tic-Tac-Toe-Spiel",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Dekowelt Geschenkband",
-          "price": "1.79",
-          "amount": ""
-        },
-        {
-          "name": "In-Ear-Bluetooth-Kopfhörer",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "Christbaumkugel-Organizer",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Lichterketten-Organizer",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Mallblock",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "PAW Patrol Mini-Tower-Rennstrecke",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Akkusauger",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "Bluetooth-Radio",
-          "price": "13.49",
-          "amount": ""
-        },
-        {
-          "name": "Arcade-Spielekonsole",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "Dekowelt Geschenkpapier",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Homesocks mit Antirutsch-Noppen",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "schleich Disney Mini-Figur",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Dekowelt Geschenktüte",
-          "price": "0.89",
-          "amount": ""
-        },
-        {
-          "name": "Dekowelt Geschenktüte",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "Disney Puzzle Ever After",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Adventsgesteck",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt Trinkbecher mit Strohhalm",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Kuschelsocken",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Ideenwelt 5-in-1 Multistyler",
-          "price": "44.99",
-          "amount": ""
-        },
-        {
-          "name": "Drakkar Intense Eau de Parfum",
-          "price": "22.50",
-          "amount": ""
-        },
-        {
-          "name": "Laura Biagiotti Roma Eau de Toilette",
-          "price": "25.20",
-          "amount": ""
-        },
-        {
-          "name": "Mustang Woman Eau de Parfum",
-          "price": "7.20",
-          "amount": ""
-        },
-        {
-          "name": "Câline Woman Eau de Parfum",
-          "price": "4.00",
-          "amount": ""
-        },
-        {
-          "name": "s.Oliver Woman Eau de Parfum",
-          "price": "9.09",
-          "amount": ""
-        },
-        {
-          "name": "Christina Aguilera Eau de Parfum",
-          "price": "9.00",
-          "amount": ""
-        },
-        {
-          "name": "Zah1de Eau de Parfum",
-          "price": "15.30",
-          "amount": ""
-        },
-        {
-          "name": "Laura Biagiotti Roma Uomo Eau de Toilette",
-          "price": "31.50",
-          "amount": ""
-        },
-        {
-          "name": "Chopard Casmir Eau de Parfum",
-          "price": "22.50",
-          "amount": ""
-        },
-        {
-          "name": "Cerruti 1881 Homme Eau de Toilette",
-          "price": "20.70",
-          "amount": ""
-        },
-        {
-          "name": "Bruno Banani Woman oder Man Eau de Toilette",
-          "price": "11.70",
-          "amount": ""
-        },
-        {
-          "name": "Spirit oder Ulric de Varens Mini Eau de Parfum",
-          "price": "2.70",
-          "amount": ""
-        },
-        {
-          "name": "Nivea oder Nivea Sun Eau de Toilette",
-          "price": "14.40",
-          "amount": ""
-        },
-        {
-          "name": "Joop! Homme Eau de Parfum",
-          "price": "29.70",
-          "amount": ""
-        },
-        {
-          "name": "S.Oliver Woman oder Man Eau de Toilette",
-          "price": "7.20",
-          "amount": ""
-        },
-        {
-          "name": "Bali Gents Man Eau de Parfum",
-          "price": "18.00",
-          "amount": ""
-        },
-        {
-          "name": "Sculpture Homme Eau de Toilette",
-          "price": "24.30",
-          "amount": ""
-        },
-        {
-          "name": "Chopard Wish Eau de Parfum",
-          "price": "18.00",
-          "amount": ""
-        },
-        {
-          "name": "Engelsrufer Love Eau de Parfum",
-          "price": "18.00",
-          "amount": ""
-        },
-        {
-          "name": "Esprit Woman Eau de Parfum",
-          "price": "6.00",
-          "amount": ""
-        },
-        {
-          "name": "Etienne Aigner Début Eau de Parfum",
-          "price": "19.80",
-          "amount": ""
-        },
-        {
-          "name": "Tommy Hilfiger Girl Eau de Toilettte",
-          "price": "20.70",
-          "amount": ""
-        },
-        {
-          "name": "Mexx Man Eau de Parfum",
-          "price": "11.70",
-          "amount": ""
-        },
-        {
-          "name": "Karl Lagerfeld Classic Eau de Toilette oder After Shave",
-          "price": "16.20",
-          "amount": ""
-        },
-        {
-          "name": "Jaguar Classic Black",
-          "price": "12.60",
-          "amount": ""
-        },
-        {
-          "name": "Tom Tailor Man oder Woman Eau de Toilette",
-          "price": "7.20",
-          "amount": ""
-        },
-        {
-          "name": "Harry Potter Magical Essence Woman Eau de Parfum oder Magical Essence Man Eau",
-          "price": "18.00",
-          "amount": ""
-        },
-        {
-          "name": "Lattafa Khamrah Waha Eau de Parfum",
-          "price": "30.00",
-          "amount": ""
-        },
-        {
-          "name": "Tabac Aftershave Lotion",
-          "price": "9.00",
-          "amount": ""
-        },
-        {
-          "name": "Police Man Eau de Toilette",
-          "price": "11.70",
-          "amount": ""
-        },
-        {
-          "name": "Jorge Gonzalez Eau de Parfum",
-          "price": "9.00",
-          "amount": ""
-        },
-        {
-          "name": "Roberto Cavalli Just Cavalli Woman Eau de Toilette",
-          "price": "9.00",
-          "amount": ""
-        },
-        {
-          "name": "Christina Aguilera Eau de Parfum",
-          "price": "6.30",
-          "amount": ""
-        },
-        {
-          "name": "Otto Kern Man Eau De Toilette",
-          "price": "7.20",
-          "amount": ""
-        },
-        {
-          "name": "Adidas Man oder Woman Eau de Toilette",
-          "price": "4.50",
-          "amount": ""
-        },
-        {
-          "name": "Unlabeled Eau de Parfum",
-          "price": "22.50",
-          "amount": ""
-        },
-        {
-          "name": "Etienne Aigner X Limited Eau de Toilette",
-          "price": "13.50",
-          "amount": ""
-        },
-        {
-          "name": "Cacharel oder Lou Lou Noa oder Anais Anais Eau de Toilette oder Eau de Parfum",
-          "price": "19.80",
-          "amount": ""
-        },
-        {
-          "name": "Betty Barclay Woman No 2 Eau de Toilette",
-          "price": "6.30",
-          "amount": ""
-        },
-        {
-          "name": "David Beckham Eau de Parfum",
-          "price": "14.40",
-          "amount": ""
-        },
-        {
-          "name": "Otto Kern Royal Addiction Eau de Parfum",
-          "price": "11.70",
-          "amount": ""
-        },
-        {
-          "name": "Etienne Aigner Explosive Eau de Toilette",
-          "price": "9.00",
-          "amount": ""
-        },
-        {
-          "name": "Aigner Pour Homme After Shave",
-          "price": "12.60",
-          "amount": ""
-        },
-        {
-          "name": "DKNY Women oder Skyline Eau de Parfum",
-          "price": "18.00",
-          "amount": ""
-        },
-        {
-          "name": "Joop! Homme Eau de Toilette",
-          "price": "36.00",
-          "amount": ""
-        },
-        {
-          "name": "Shirin Beauty Bodymist",
-          "price": "8.10",
-          "amount": ""
-        },
-        {
-          "name": "Jaguar Era Eau de Toilette",
-          "price": "12.60",
-          "amount": ""
-        },
-        {
-          "name": "Wacken Eau de Parfum",
-          "price": "20.70",
-          "amount": ""
-        },
-        {
-          "name": "Elizabeth Arden Green Tea Eau Parfumée",
-          "price": "16.20",
-          "amount": ""
-        },
-        {
-          "name": "Marc O Polo Eau de Parfum",
-          "price": "27.00",
-          "amount": ""
-        },
-        {
-          "name": "Joop! Wow! Eau de Toilette",
-          "price": "25.20",
-          "amount": ""
-        },
-        {
-          "name": "Etienne Aigner Private Number Men Eau de Toilette",
-          "price": "16.20",
-          "amount": ""
-        },
-        {
-          "name": "Bruno Banani After Shave",
-          "price": "8.10",
-          "amount": ""
-        },
-        {
-          "name": "Roma Uomo Eau de Toilette",
-          "price": "18.00",
-          "amount": ""
-        },
-        {
-          "name": "Ralph Lauren Big Pony Pink Eau de Toilette",
-          "price": "23.40",
-          "amount": ""
-        },
-        {
-          "name": "LeGer Eau de Parfum",
-          "price": "10.80",
-          "amount": ""
-        },
-        {
-          "name": "4711 Echt Kölnisch Wasser Eau de Cologne",
-          "price": "5.00",
-          "amount": ""
-        },
-        {
-          "name": "Philipp Plein Sport Man Eau de Toilette",
-          "price": "9.00",
-          "amount": ""
-        },
-        {
-          "name": "Bench For Her Eau de Toilette",
-          "price": "6.30",
-          "amount": ""
-        },
-        {
-          "name": "Tosca Eau de Parfum",
-          "price": "7.00",
-          "amount": ""
-        },
-        {
-          "name": "Jette Eau de Parfum",
-          "price": "16.20",
-          "amount": ""
-        },
-        {
-          "name": "Playboy Body Mist",
-          "price": "5.55",
-          "amount": ""
-        },
-        {
-          "name": "Emily In Paris Eau de Parfum",
-          "price": "12.73",
-          "amount": ""
-        },
-        {
-          "name": "Jovan Eau de Parfum",
-          "price": "5.00",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Men Smart & Sensitive Geschenkset",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Spirit Geschenkpackung Eau de Parfum + Duschgel",
-          "price": "4.05",
-          "amount": ""
-        },
-        {
-          "name": "Chopard Wish Geschenkset",
-          "price": "15.30",
-          "amount": ""
-        },
-        {
-          "name": "Old Spice Tomorrowland Geschenkset",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Bruno Banani Geschenkset",
-          "price": "12.60",
-          "amount": ""
-        },
-        {
-          "name": "Bilou Calm Down With Me Geschenkset",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Brooklyn Soap Company Geschenkset",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Lattafa Geschenkverpackung Eau de Parfum Asad",
-          "price": "25.20",
-          "amount": ""
-        },
-        {
-          "name": "Alterra Anti-Age Tagescreme Q10 Bio-Orchidee",
-          "price": "2.89",
-          "amount": ""
-        },
-        {
-          "name": "Hero Mighty Patch The Original Pickel-Pflaster",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Isana Gold Brilliance Tagescreme",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "ISANA Wimpern- und Augenbrauenfarbe Schwarz oder Braun",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Schaebens Gesichtsmaske",
-          "price": "0.49",
-          "amount": ""
-        },
-        {
-          "name": "NIVEA Vital Anti-Falten Nachtpflege",
-          "price": "7.49",
-          "amount": ""
-        },
-        {
-          "name": "Garnier Skin Active 2in1 Vitamin C Glow Booster Serum Crème LSF 25",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Cellular Expert Filler Tagespflege LSF 30",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "Isana Q10 Anti-Falten Power Augen-Pads",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Hormocenta Anti-Age Spezialcreme",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Rival de Loop Natural Lift Make-up oder Allround Miracle Concealer oder",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Diadermine Age Supreme Extra Reichhaltig oder Falten Expert 3D Tagescreme",
-          "price": "4.49",
-          "amount": ""
-        },
-        {
-          "name": "Mellow Noir Xtreme Rich Repair Cream",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "Isana Wattepads",
-          "price": "0.89",
-          "amount": ""
-        },
-        {
-          "name": "bebe Reinigungstücher",
-          "price": "1.99",
-          "amount": ""
-        },
-        {
-          "name": "Neutrogena Hydro Boost Aqua Creme oder Nachtcreme",
-          "price": "8.49",
-          "amount": ""
-        },
-        {
-          "name": "Judith Williams Retinol Science 24 H Creme",
-          "price": "13.99",
-          "amount": ""
-        },
-        {
-          "name": "St. Moritz Selbstbräuner Gesichtslotion Medium",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Cellular Expert Lift Multi-Effekt Anti-Age Tagespflege",
-          "price": "15.99",
-          "amount": ""
-        },
-        {
-          "name": "Garnier Ambre Solaire Ambre Solaire Super UV UV-Water-Fluid Invisible LSF 50",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Sisters & Me Hydrogel Boosting oder Collagen Glass Glow Maske",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "Spilanthox Good Morning Anti Wrinkle Moisturizer oder Extreme Night Repair",
-          "price": "23.99",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Luminous630° Tagespflege",
-          "price": "25.99",
-          "amount": ""
-        },
-        {
-          "name": "Dove Men+Care Geschenkset",
-          "price": "6.49",
-          "amount": ""
-        },
-        {
-          "name": "Alterra Geschenkset Matcha Moment",
-          "price": "3.79",
-          "amount": ""
-        },
-        {
-          "name": "Dove Geschenkset",
-          "price": "9.79",
-          "amount": ""
-        },
-        {
-          "name": "Jean & Len Geschenkset",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "Jean & Len Geschenkset Peony Lychee",
-          "price": "16.99",
-          "amount": ""
-        },
-        {
-          "name": "Jaguar Era Reloaded Geschenkset",
-          "price": "13.50",
-          "amount": ""
-        },
-        {
-          "name": "Ulric de Varens Men Geschenkset",
-          "price": "6.75",
-          "amount": ""
-        },
-        {
-          "name": "ISANA Men Geschenkset Signature Men",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Bruno Banani Man oder Woman Geschenkset",
-          "price": "9.90",
-          "amount": ""
-        },
-        {
-          "name": "Adidas Ice Dive Geschenkset",
-          "price": "10.80",
-          "amount": ""
-        },
-        {
-          "name": "Accentra Wintertime Geschenkset",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "Bugatti Geschenkset",
-          "price": "13.50",
-          "amount": ""
-        },
-        {
-          "name": "Dresdner Essenz Geschenkset Für Dich",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Adidas Ice Dive Geschenkset",
-          "price": "4.79",
-          "amount": ""
-        },
-        {
-          "name": "AXE Geschenkset Alaska",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Bruno Banani Geschenkset",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Old Spice Modern Captain Geschenkset",
-          "price": "4.49",
-          "amount": ""
-        },
-        {
-          "name": "Tesori d'Oriente Lass Dich Verzaubern Geschenkeset",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Bruno Banani Man Geschenkset",
-          "price": "12.60",
-          "amount": ""
-        },
-        {
-          "name": "Cristiano Ronaldo Geschenkset",
-          "price": "17.10",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Rosenzauber Geschenkset",
-          "price": "6.49",
-          "amount": ""
-        },
-        {
-          "name": "L'Oréal Excellence Creme Coloration",
-          "price": "4.80",
-          "amount": ""
-        },
-        {
-          "name": "Garnier Fructis Hair Food Maske",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Schwarzkopf Gliss Express-Repair-Spülung",
-          "price": "4.25",
-          "amount": ""
-        },
-        {
-          "name": "Wellaflex Haarspray oder -lack",
-          "price": "2.00",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Men After Shave Balsam Hydrocare",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Pantene Pro-V Shampoo oder Spülung",
-          "price": "3.29",
-          "amount": ""
-        },
-        {
-          "name": "Taft Haarspray",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "Schauma Shampoo",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "Isana Men Pace 6+ Rasierer",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Taft Gel",
-          "price": "2.66",
-          "amount": ""
-        },
-        {
-          "name": "Clairol Professional Colorstrong Coloration",
-          "price": "6.40",
-          "amount": ""
-        },
-        {
-          "name": "Brillance Coloration",
-          "price": "4.40",
-          "amount": ""
-        },
-        {
-          "name": "Syoss Shampoo",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Isana Professional Intensiv Creme Coloration oder Tönung",
-          "price": "1.60",
-          "amount": ""
-        },
-        {
-          "name": "John Frieda Shampoo oder Spülung",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Philips OneBlade 360",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "Philips Oneblade Rasierklingen",
-          "price": "28.99",
-          "amount": ""
-        },
-        {
-          "name": "DZL Haarparfum Intense",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Isana Professional Haarmaske",
-          "price": "2.79",
-          "amount": ""
-        },
-        {
-          "name": "Batiste Trockenshampoo",
-          "price": "3.29",
-          "amount": ""
-        },
-        {
-          "name": "Garnier Fructis Shampoo",
-          "price": "1.89",
-          "amount": ""
-        },
-        {
-          "name": "Bruno Banani Deospray",
-          "price": "3.29",
-          "amount": ""
-        },
-        {
-          "name": "Axe Dusche",
-          "price": "2.22",
-          "amount": ""
-        },
-        {
-          "name": "Isana Seife im Spender",
-          "price": "0.65",
-          "amount": ""
-        },
-        {
-          "name": "Wilkinson Hydro5 Rasierklingen",
-          "price": "18.75",
-          "amount": ""
-        },
-        {
-          "name": "Kneipp Dusche",
-          "price": "2.49",
-          "amount": ""
-        },
-        {
-          "name": "Mixa Urea Cica Repair+ Body Milk",
-          "price": "2.80",
-          "amount": ""
-        },
-        {
-          "name": "Sagrotan Hygiene Seife No-Touch Seifenspender Starter-Set",
-          "price": "7.49",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Dusche",
-          "price": "1.79",
-          "amount": ""
-        },
-        {
-          "name": "Wilkinson Sword Intuition Quattro Rasierklingen",
-          "price": "10.12",
-          "amount": ""
-        },
-        {
-          "name": "Isana Reichhaltiges Duschgel Argan- oder Mandelöl",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "Dove Dusche Advanced Care",
-          "price": "2.79",
-          "amount": ""
-        },
-        {
-          "name": "Isana Med Seifenfreies Duschgel pH 5,5",
-          "price": "0.89",
-          "amount": ""
-        },
-        {
-          "name": "Kneipp Badeschaum",
-          "price": "0.89",
-          "amount": ""
-        },
-        {
-          "name": "Be Routine Fußbalsamstick",
-          "price": "3.95",
-          "amount": ""
-        },
-        {
-          "name": "Tesori d'Oriente Dusche",
-          "price": "2.59",
-          "amount": ""
-        },
-        {
-          "name": "Nivea Creme",
-          "price": "2.80",
-          "amount": ""
-        },
-        {
-          "name": "Sagrotan Seife No-Touch Nachfüller",
-          "price": "3.19",
-          "amount": ""
-        },
-        {
-          "name": "Estrid Geschenkset",
-          "price": "16.99",
-          "amount": ""
-        },
-        {
-          "name": "Estrid Rasierklingen",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "ISANA Bodylotion",
-          "price": "1.44",
-          "amount": ""
-        },
-        {
-          "name": "Sunozon Selbstbräunungselixier",
-          "price": "4.29",
-          "amount": ""
-        },
-        {
-          "name": "prokudent WHITENING STIFT",
-          "price": "5.49",
-          "amount": ""
-        },
-        {
-          "name": "Oral-B Zahncreme Pro-Expert Professioneller Schutz oder 3D White Luxe Perfection",
-          "price": "3.59",
-          "amount": ""
-        },
-        {
-          "name": "Philips Elektrische Zahnbürste Sonicare 5500",
-          "price": "79.99",
-          "amount": ""
-        },
-        {
-          "name": "Beurer Inhalator IH 47",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "Colgate Zahncreme",
-          "price": "1.79",
-          "amount": ""
-        },
-        {
-          "name": "Philips Sonicare Aufsteckzahnbürste Optimal White",
-          "price": "27.99",
-          "amount": ""
-        },
-        {
-          "name": "Altapharma Kollagen 5000 + Hyaluron 100",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "Prokudent Sonic Elektrische Schallzahnbürste mit LCD-Anzeige",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "Sensodyne Zahncreme Multicare",
-          "price": "4.49",
-          "amount": ""
-        },
-        {
-          "name": "Odol-med 3 Zahncreme 3in1 White",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "Sensodyne Sensitiv Fluorid",
-          "price": "3.79",
-          "amount": ""
-        },
-        {
-          "name": "Sensodyne Zahncreme Pro Schmelz",
-          "price": "4.79",
-          "amount": ""
-        },
-        {
-          "name": "Sanitas Heizkissen SHK 17",
-          "price": "22.49",
-          "amount": ""
-        },
-        {
-          "name": "Prokudent Interdental-Bürstchen ISO 2",
-          "price": "1.65",
-          "amount": ""
-        },
-        {
-          "name": "Sanitas Rücken-& Nackenheizkissen SHK 46",
-          "price": "22.49",
-          "amount": ""
-        },
-        {
-          "name": "Odol-med3 Zahncreme Original oder Extra White",
-          "price": "1.19",
-          "amount": ""
-        },
-        {
-          "name": "Oral-B Aufsteckzahnbürste iO Ultimate Reinigung",
-          "price": "22.40",
-          "amount": ""
-        },
-        {
-          "name": "Aronal & Elmex Zahncreme Doppel-Schutz Zahnpflege & Zähne",
-          "price": "6.79",
-          "amount": ""
-        },
-        {
-          "name": "Oral-B Pro Precision Clean, Sensitive Clean oder Tiefenreinigung",
-          "price": "15.20",
-          "amount": ""
-        },
-        {
-          "name": "Oral-B Zahncreme Professional Zahnschmelzstärkung",
-          "price": "4.49",
-          "amount": ""
-        },
-        {
-          "name": "Sanitas Heizkissen SHK 36",
-          "price": "22.49",
-          "amount": ""
-        },
-        {
-          "name": "King's Crown Beuteltee",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "Babydream Regenmacher oder Activity Spielzeug",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Milka Alles Liebe",
-          "price": "1.29",
-          "amount": ""
-        },
-        {
-          "name": "Extra Professional Mints Pastillen",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "Storck Merci Together",
-          "price": "2.29",
-          "amount": ""
-        },
-        {
-          "name": "funny-frisch Chipsfrisch Ungarisch",
-          "price": "1.11",
-          "amount": ""
-        },
-        {
-          "name": "Hitschies Saure Drachenzungen",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "Genuss Plus Edel-Nuss-Mix oder Mandeln oder Cashewkerne",
-          "price": "5.55",
-          "amount": ""
-        },
-        {
-          "name": "Bebivita Quetschbeutel",
-          "price": "2.65",
-          "amount": ""
-        },
-        {
-          "name": "Milka Tafelschokolade",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "Enerbio Edelnuss Mix",
-          "price": "3.79",
-          "amount": ""
-        },
-        {
-          "name": "Teekanne Ländertee",
-          "price": "1.59",
-          "amount": ""
-        },
-        {
-          "name": "Fruchtbar",
-          "price": "0.79",
-          "amount": ""
-        },
-        {
-          "name": "Kiechlinsberger Vulkanfelsen & Vier Jahreszeiten Wein",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Jacobs Kaffeekapseln",
-          "price": "4.29",
-          "amount": ""
-        },
-        {
-          "name": "Milka Favourites",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "Enerbio Creamy Balls Nuss Nougat",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "Tuc Original oder Sour Cream",
-          "price": "0.89",
-          "amount": ""
-        },
-        {
-          "name": "Marabou Rolle",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "Freche Freunde Snack Bio-Fruchtchips Erdbeere oder Waffel-Herzchen",
-          "price": "1.75",
-          "amount": ""
-        },
-        {
-          "name": "Jacobs Espresso Sticks",
-          "price": "1.80",
-          "amount": ""
-        },
-        {
-          "name": "Schloss Bockfliess Wein oder Secco",
-          "price": "4.49",
-          "amount": ""
-        },
-        {
-          "name": "Mars Mixed Minis",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Manner Neapolitaner",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "Clémence Brut Crémant de Bordeaux",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Cheez-It",
-          "price": "1.29",
-          "amount": ""
-        },
-        {
-          "name": "Pretzel Pete Peanut Butter Bites",
-          "price": "1.99",
-          "amount": ""
-        },
-        {
-          "name": "Monte Carbonero Blanco oder Rosado oder Tinto",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Zero Alkoholfrei Secco",
-          "price": "5.49",
-          "amount": ""
-        },
-        {
-          "name": "Coral Waschmittel Flüssig",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Carefree Cotton Feel Normal",
-          "price": "2.22",
-          "amount": ""
-        },
-        {
-          "name": "Multi-Gyn ActiGel",
-          "price": "10.99",
-          "amount": ""
-        },
-        {
-          "name": "WC Frisch Kraft Aktiv Duftspüler",
-          "price": "1.39",
-          "amount": ""
-        },
-        {
-          "name": "WC Frisch Premium Selbst-Aktiv",
-          "price": "1.79",
-          "amount": ""
-        },
-        {
-          "name": "Swiffer Staubmagnet",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Air Wick Fresh Matic Nachfüller Duo",
-          "price": "6.49",
-          "amount": ""
-        },
-        {
-          "name": "Finish Spülmaschinencaps oder -tabs",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Facelle Slipeinlagen Extra Lang",
-          "price": "1.11",
-          "amount": ""
-        },
-        {
-          "name": "Pril Spülmittel",
-          "price": "1.39",
-          "amount": ""
-        },
-        {
-          "name": "Ajax Allzweckreiniger",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "Perwoll Waschmittel",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Domol Perfume & Style Duftkerze Apple & Cinnamon",
-          "price": "1.89",
-          "amount": ""
-        },
-        {
-          "name": "Fit Spülmittel",
-          "price": "1.29",
-          "amount": ""
-        },
-        {
-          "name": "Air Wick Aroma Öl Nachfüller",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Febreze Duftstecker 3Volution Nachfüller",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Domol Perfume & Style Raumduft",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Persil Waschmittel Pulver, Gel oder Discs",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Domol WC-Gel Duftstempel Starter-Set",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "Facelle Tampons Normal",
-          "price": "1.99",
-          "amount": ""
-        },
-        {
-          "name": "Winston Katze Schleckerli",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "Ariel Waschmittel Flüssig",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Sheba Katze Nassfutter Multipack",
-          "price": "5.49",
-          "amount": ""
-        },
-        {
-          "name": "Rubin Müllbeutel mit Tragegriffen",
-          "price": "0.55",
-          "amount": ""
-        },
-        {
-          "name": "Winston Katze Feine Pastete",
-          "price": "0.25",
-          "amount": ""
-        },
-        {
-          "name": "Kuschelweich Weichspüler",
-          "price": "1.59",
-          "amount": ""
-        },
-        {
-          "name": "Domol Farb- & Schmutz-Fangtücher XL-Packung",
-          "price": "2.45",
-          "amount": ""
-        },
-        {
-          "name": "Domol Feinwaschmittel Black",
-          "price": "1.99",
-          "amount": ""
-        },
-        {
-          "name": "Purina Felix Katze Nassfutter Vorratspack",
-          "price": "7.29",
-          "amount": ""
-        },
-        {
-          "name": "Signature Farbiges Backpapier",
-          "price": "2.49",
-          "amount": ""
-        },
-        {
-          "name": "Zewa Toilettenpapier Smart 3-lagig",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Alouette Toilettenpapier 3-lagig bedruckt",
-          "price": "2.75",
-          "amount": ""
-        },
-        {
-          "name": "Vitakraft Hundesnacks",
-          "price": "1.79",
-          "amount": ""
-        },
-        {
-          "name": "Swirl Zugband-Müllbeutel",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "Rubin Licht Dauerbrenner",
-          "price": "0.80",
-          "amount": ""
-        },
-        {
-          "name": "Perfect Fit Katze Trockenfutter",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "Domol Wäscheparfüm",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "Rubin Wasserfilter-Kartuschen Multi Plus",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Alouette Servietten",
-          "price": "0.89",
-          "amount": ""
-        },
-        {
-          "name": "Zewa Wisch & Weg",
-          "price": "2.59",
           "amount": ""
         },
         {
@@ -6474,7 +4844,7 @@
           "amount": ""
         }
       ],
-      "revision": "8a1a8ba7-5494-4db0-9e16-94fa0ce3407d,b134310d-4dde-4dda-be04-470f677d27f9,c39b415a-30e8-4853-9198-456112765e21"
+      "revision": "b134310d-4dde-4dda-be04-470f677d27f9,c39b415a-30e8-4853-9198-456112765e21"
     }
   ],
   "unavailable": [
