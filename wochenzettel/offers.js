@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-19.
+/* Wochenzettel – Angebote, automatisch gelesen am 2026-12-21.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -7,10 +7,10 @@
   else root.WochenzettelOffers = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   return {
-  "weekKey": "2026-W51",
-  "validFrom": "2026-12-14",
-  "validUntil": "2026-12-19",
-  "extractedAt": "2026-12-19",
+  "weekKey": "2026-W52",
+  "validFrom": "2026-12-21",
+  "validUntil": "2026-12-26",
+  "extractedAt": "2026-12-21",
   "stores": [
     {
       "id": "prechtl",
@@ -344,28 +344,63 @@
       "otherCount": 0,
       "offers": [
         {
-          "name": "CHOCEUR Nussknacker Feinherb 100 g",
-          "price": "0.99",
+          "name": "ALMARE Räucherlachs 200 g",
+          "price": "3.59",
           "amount": ""
         },
         {
-          "name": "FARMER NATURALS Cashewkerne 200 g",
-          "price": "2.00",
+          "name": "STOLZENFELS Sekt Halbtrocken 0,6 l",
+          "price": "2.65",
           "amount": ""
         },
         {
-          "name": "ALL SEASONS Himbeeren 500 g",
-          "price": "4.00",
+          "name": "FERRERO Nutella 750 g",
+          "price": "2.99",
           "amount": ""
         },
         {
-          "name": "ALMARE SEAFOOD Thunfischstücke in Gemüse 185 g",
-          "price": "1.00",
+          "name": "Aperol 11 % 0,7 l",
+          "price": "9.39",
           "amount": ""
         },
         {
-          "name": "FERRERO Mon Cheri 157 g",
-          "price": "2.39",
+          "name": "ALDI Macadamia gesalzen 125 g",
+          "price": "2.19",
+          "amount": ""
+        },
+        {
+          "name": "MEINE BACKWELT Walnussbrötchen",
+          "price": "0.39",
+          "amount": ""
+        },
+        {
+          "name": "MEINE BACKWELT Laugenstange",
+          "price": "0.25",
+          "amount": ""
+        },
+        {
+          "name": "CONDITOREI COPPENRATH & WIESE Unsere Goldstücke 450 g, Weizenbrötchen",
+          "price": "1.11",
+          "amount": ""
+        },
+        {
+          "name": "CONDITOREI COPPENRATH & WIESE Unsere Goldstücke 420 g, Dinkelbrötchen",
+          "price": "1.79",
+          "amount": ""
+        },
+        {
+          "name": "GOLDEN SEAFOOD Riesengarnelen Provencale 250 g",
+          "price": "2.59",
+          "amount": ""
+        },
+        {
+          "name": "GOLDEN SEAFOOD Riesengarnelen Natur 225 g",
+          "price": "2.59",
+          "amount": ""
+        },
+        {
+          "name": "KING'S CROWN Sonnenmais 285 g",
+          "price": "0.69",
           "amount": ""
         },
         {
@@ -374,248 +409,293 @@
           "amount": ""
         },
         {
-          "name": "VOLVIC Natürliches Mineralwasser 1,5 l",
-          "price": "0.55",
+          "name": "WEIHENSTEPHAN H-Milch 3,5 % 1 l",
+          "price": "0.95",
           "amount": ""
         },
         {
-          "name": "MEINE METZGEREI Hähnchen-Schenkel mit Rückenstück XXL 2 kg",
+          "name": "ROI DE TREFLE Raclette Käse 400 g",
+          "price": "3.29",
+          "amount": ""
+        },
+        {
+          "name": "MEINE METZGEREI Hähnchen-Brustfilet 600 g",
           "price": "6.79",
           "amount": ""
         },
         {
-          "name": "MEINE METZGEREI Hähnchen-Innenfilet 400 g",
-          "price": "3.59",
+          "name": "NATUR LIEBLINGE Champignons braun 400 g",
+          "price": "1.59",
           "amount": ""
         },
         {
-          "name": "Bio Zucchini 500 g",
-          "price": "1.49",
+          "name": "NATUR LIEBLINGE Paprika rot 500 g",
+          "price": "1.19",
           "amount": ""
         },
         {
-          "name": "ALDI KLEINE SCHÄTZE Passionsfrüchte, Stück",
-          "price": "0.89",
+          "name": "NATUR LIEBLINGE Brokkoli 500 g",
+          "price": "0.95",
           "amount": ""
         },
         {
-          "name": "NATUR LIEBLINGE Trauben dunkel kernlos 500 g",
-          "price": "2.19",
-          "amount": ""
-        },
-        {
-          "name": "NATUR LIEBLINGE Knoblauch 200 g",
-          "price": "0.69",
-          "amount": ""
-        },
-        {
-          "name": "NATUR LIEBLINGE Datteltomaten 500 g",
-          "price": "1.39",
-          "amount": ""
-        },
-        {
-          "name": "Zespri Kiwi Sungold, Stück",
-          "price": "0.59",
-          "amount": ""
-        },
-        {
-          "name": "NATUR LIEBLINGE Orangen 2 kg",
-          "price": "1.88",
-          "amount": ""
-        },
-        {
-          "name": "2023 Finca del Tuerto DOP 0,75 l",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "MEINE METZGEREI Putenschnitzel Wiener Art 500 g",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "KING'S CROWN Tomatenmark 200 g",
-          "price": "0.89",
-          "amount": ""
-        },
-        {
-          "name": "CHOCEUR Nussknacker Vollmilch 100 g",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "Avocado, Stück",
-          "price": "0.75",
-          "amount": ""
-        },
-        {
-          "name": "GOURMET FINEST CUISINE Vitel Tonnè 160 g",
-          "price": "3.00",
-          "amount": ""
-        },
-        {
-          "name": "BIO NATURLAND Bio-Mandarinen 750 g",
-          "price": "2.39",
-          "amount": ""
-        },
-        {
-          "name": "APERINI Aperitivo Spritz alkoholfrei 3 x 200 ml",
-          "price": "1.89",
-          "amount": ""
-        },
-        {
-          "name": "BIO NATURLAND Bio Rote Bete vakuumiert 500 g",
+          "name": "Feldsalat 150 g",
           "price": "1.29",
           "amount": ""
         },
         {
-          "name": "NATUR LIEBLINGE Rosenkohl 750 g",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "NATUR LIEBLINGE Speisezwiebeln gelb 1,5 kg",
-          "price": "1.39",
-          "amount": ""
-        },
-        {
-          "name": "MEINE METZGEREI Rindergulasch 500 g",
-          "price": "6.69",
-          "amount": ""
-        },
-        {
-          "name": "PURINA Felix Original 48 x 85 g",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "ALL SEASONS Rahmspinat 450 g",
-          "price": "0.59",
-          "amount": ""
-        },
-        {
-          "name": "JACOBS Krönung 500 g",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "NUR NUR NATUR Bio Speisekartoffeln festkochend 1,5 kg",
+          "name": "ALDI KLEINE SCHÄTZE Drillinge 1 kg",
           "price": "1.69",
           "amount": ""
         },
         {
-          "name": "NUR NUR NATUR Bio Naturland Karotten 1 kg",
+          "name": "Rotkohl, lose",
+          "price": "0.88",
+          "amount": "1 kg"
+        },
+        {
+          "name": "Gurke, Stück",
+          "price": "0.59",
+          "amount": ""
+        },
+        {
+          "name": "Erdbeeren 250 g",
+          "price": "2.79",
+          "amount": ""
+        },
+        {
+          "name": "BESTES AUS DER REGION Karotten 2 kg",
           "price": "1.11",
           "amount": ""
         },
         {
-          "name": "Bio Naturland Pastinaken 400 g",
+          "name": "Kleine Schätze Zitronen, Stück",
+          "price": "0.49",
+          "amount": ""
+        },
+        {
+          "name": "Trauben hell/dunkel kernlos, lose",
+          "price": "4.49",
+          "amount": "1 kg"
+        },
+        {
+          "name": "NATUR LIEBLINGE Riesen-Orangen 4 kg",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "KING'S CROWN Passierte Tomaten 500 g",
+          "price": "0.49",
+          "amount": ""
+        },
+        {
+          "name": "FARMER NATURALS Walnusskerne 200 g",
+          "price": "1.99",
+          "amount": ""
+        },
+        {
+          "name": "KING'S CROWN Rote Bete 430 g",
+          "price": "0.85",
+          "amount": ""
+        },
+        {
+          "name": "VALENSINA Orangensaft 1 l",
+          "price": "1.29",
+          "amount": ""
+        },
+        {
+          "name": "NATUR LIEBLINGE Mandarinen kernlos 1 kg",
+          "price": "1.59",
+          "amount": ""
+        },
+        {
+          "name": "DE BEUKELAER Prinzen Rolle Schoko 450 g",
+          "price": "1.39",
+          "amount": ""
+        },
+        {
+          "name": "KING'S CROWN Weinsauerkraut 500 g",
+          "price": "0.69",
+          "amount": ""
+        },
+        {
+          "name": "BARISSIMO Caffè Gustoso Ganze Bohne 1 kg",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Mango, Stück",
+          "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "Kiwi grün 1 kg",
+          "price": "1.99",
+          "amount": ""
+        },
+        {
+          "name": "BARISSIMO Espresso Classico Ganze Bohne 1 kg",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Sonnentomaten, lose",
+          "price": "5.38",
+          "amount": "1 kg"
+        },
+        {
+          "name": "MILSANI Schlagsahne 200 g",
+          "price": "0.69",
+          "amount": ""
+        },
+        {
+          "name": "Granatapfelkerne 90 g",
+          "price": "1.79",
+          "amount": ""
+        },
+        {
+          "name": "FERRERO Nutella 750 + 75 g",
+          "price": "2.99",
+          "amount": ""
+        },
+        {
+          "name": "DE BEUKELAER Prinzen Rolle Schoko Vegan 400 g",
+          "price": "1.39",
+          "amount": ""
+        },
+        {
+          "name": "BASTEI Eierlikör Advocaat 0,7 l",
+          "price": "4.29",
+          "amount": ""
+        },
+        {
+          "name": "NATUR LIEBLINGE Speisezwiebeln rot 1 kg",
+          "price": "1.29",
+          "amount": ""
+        },
+        {
+          "name": "MEINE METZGEREI Schweine-Kasseler Minutensteak 400 g",
+          "price": "3.39",
+          "amount": ""
+        },
+        {
+          "name": "GUT DREI EICHEN Bacon 150 g",
+          "price": "1.39",
+          "amount": ""
+        },
+        {
+          "name": "MEINE METZGEREI Chicken Nuggets mit Dip XXL 1 kg",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "MEINE METZGEREI Puten-Rollbraten 900 g",
+          "price": "5.39",
+          "amount": ""
+        },
+        {
+          "name": "DR. OETKER Paradiescreme, Stracciatella 66 g",
+          "price": "0.65",
+          "amount": ""
+        },
+        {
+          "name": "DR. OETKER Paradiescreme, Schokolade 74 g",
+          "price": "0.65",
+          "amount": ""
+        },
+        {
+          "name": "DR. OETKER Paradiescreme, Vanille 60 g",
+          "price": "0.65",
+          "amount": ""
+        },
+        {
+          "name": "Bresso 150 g, Kräuter",
+          "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "Bresso 150 g, Kräuter der Provence",
+          "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "Bresso 150 g, Meersalz",
+          "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "Bresso 150 g, Grüner Pfeffer",
+          "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "Bresso 150 g, Feine Kräuter",
+          "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "Bresso 150 g, Kirschtomaten",
+          "price": "0.99",
+          "amount": ""
+        },
+        {
+          "name": "BERGADER Der kleine Runde 150 g, Cremig-Würzig",
+          "price": "1.44",
+          "amount": ""
+        },
+        {
+          "name": "BERGADER Bavaria blu 150 g",
+          "price": "1.44",
+          "amount": ""
+        },
+        {
+          "name": "BERGADER Almzeit 150 g, Pfeffer",
+          "price": "1.44",
+          "amount": ""
+        },
+        {
+          "name": "BERGADER Almzeit 150 g, Cremig-Mild",
+          "price": "1.44",
+          "amount": ""
+        },
+        {
+          "name": "CHOCEUR Schoko-Knusper-Riegel 180 g, Vollmilch",
+          "price": "1.79",
+          "amount": ""
+        },
+        {
+          "name": "MOSER ROTH Edelbitter-Schokolade 125 g, Zartbitter 85 % Kakao",
           "price": "1.69",
           "amount": ""
         },
         {
-          "name": "APERINI Aperitivo Spritz 0,6 l",
-          "price": "1.89",
+          "name": "MOSER ROTH Edelbitter-Schokolade 125 g, Edelbitter 90 %",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "· FAIR&GUT · Hähnchen-Brustfilet XXL 800 g",
-          "price": "8.29",
+          "name": "SUNSNACKS Flips, Classic 200 g",
+          "price": "0.59",
           "amount": ""
         },
         {
-          "name": "NATUR LIEBLINGE Radieschen 250 g Beutel",
+          "name": "SUNSNACKS Linsen Chips 90 g, Paprika",
           "price": "0.69",
           "amount": ""
         },
         {
-          "name": "DELIKATO Mayonnaise 500 ml",
-          "price": "1.29",
-          "amount": ""
-        },
-        {
-          "name": "MILSANI H-Schlagsahne 200 g",
+          "name": "SUNSNACKS Linsen Chips 90 g, Sour Cream",
           "price": "0.69",
           "amount": ""
         },
         {
-          "name": "Hot Aperitif 0,75 l",
-          "price": "1.49",
+          "name": "KING'S CROWN Oliven entsteint, Schwarze Hojiblanca 160 g",
+          "price": "0.89",
           "amount": ""
         },
         {
-          "name": "MEINE METZGEREI Schweine-Bratwurst 400 g",
-          "price": "2.29",
-          "amount": ""
-        },
-        {
-          "name": "SWEET LAND Vegetarischer Fruchtgummi 350 g, Elefant",
-          "price": "1.00",
-          "amount": ""
-        },
-        {
-          "name": "SWEET LAND Vegetarischer Fruchtgummi 350 g, Wunderstern",
-          "price": "1.00",
-          "amount": ""
-        },
-        {
-          "name": "SWEET LAND Vegetarischer Fruchtgummi 350 g, Joghurt",
-          "price": "1.00",
-          "amount": ""
-        },
-        {
-          "name": "SWEET LAND Vegetarisches Fruchtgummi 350 g, Girlpower",
-          "price": "1.00",
-          "amount": ""
-        },
-        {
-          "name": "STORCK Merci, Mousse au Chocolat 165 g",
-          "price": "2.79",
-          "amount": ""
-        },
-        {
-          "name": "STORCK Merci, Große Vielfalt 200 g",
-          "price": "2.79",
-          "amount": ""
-        },
-        {
-          "name": "STORCK Merci, Helle Vielfalt 200 g",
-          "price": "2.79",
-          "amount": ""
-        },
-        {
-          "name": "STORCK Merci, Herbe Vielfalt 200 g",
-          "price": "2.79",
-          "amount": ""
-        },
-        {
-          "name": "STORCK Merci, Knusper Vielfalt 200 g",
-          "price": "2.79",
-          "amount": ""
-        },
-        {
-          "name": "MIRACEL WHIP Salatcreme 500 ml, Original",
-          "price": "1.29",
-          "amount": ""
-        },
-        {
-          "name": "MIRACEL WHIP Salatcreme 500 ml, Balance",
-          "price": "1.29",
-          "amount": ""
-        },
-        {
-          "name": "CHOCEUR Mandelknacker 100 g, Weiße Schokolade Mandel",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "CHOCEUR Mandelknacker 100 g, Vollmilch Mandel",
-          "price": "0.99",
-          "amount": ""
-        },
-        {
-          "name": "CHOCEUR Mandelknacker 100 g, Zartbitter Mandel",
-          "price": "0.99",
+          "name": "KING'S CROWN Oliven entsteint, Grüne Hojiblanca 170 g",
+          "price": "0.89",
           "amount": ""
         },
         {
@@ -649,1289 +729,834 @@
           "amount": ""
         },
         {
-          "name": "MILSANI Creme a la Cuisine Kochsahne 250 ml, 15 %",
+          "name": "MILSANI Creme leicht 200 g, Kräuter",
           "price": "0.69",
           "amount": ""
         },
         {
-          "name": "MILSANI Creme a la Cuisine Kochsahne 250 ml, 7 %",
+          "name": "MILSANI Creme leicht 200 g, Pur",
           "price": "0.69",
           "amount": ""
         },
         {
-          "name": "GUT DREI EICHEN Lachsschinken-Aufschnitt 150 g, Klassik",
-          "price": "2.00",
+          "name": "WONNEMEYER Salatschale 1 kg, Kartoffelsalat Creme Fraiche",
+          "price": "1.79",
           "amount": ""
         },
         {
-          "name": "GOURMET FINEST CUISINE Raclette Variation 200 g, Pfeffer",
-          "price": "2.15",
+          "name": "WONNEMEYER Salatschale 1 kg, Krautsalat mit Paprika",
+          "price": "1.79",
           "amount": ""
         },
         {
-          "name": "GOURMET FINEST CUISINE Raclette Variation 200 g, Chili",
-          "price": "2.15",
+          "name": "WONNEMEYER Salatschale 1 kg, Kartoffelsalat mit Essig-Öl",
+          "price": "1.79",
           "amount": ""
         },
         {
-          "name": "GOURMET FINEST CUISINE Raclette Variation 200 g, Knoblauch",
-          "price": "2.15",
-          "amount": ""
-        },
-        {
-          "name": "Wintervogelfutter 2,5 kg, Meisenknödel",
-          "price": "4.00",
-          "amount": ""
-        },
-        {
-          "name": "CHOCEUR Star Rice 250 g, Schokolade-Puffreis Dunkel Choviva",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "CHOCEUR Star Rice 250 g, Schokolade-Puffreis Milch Choviva",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "LE GUSTO Pasta Sauce Basis Sugo 500 g, Bolognese",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "LE GUSTO Pasta Sauce Basis Sugo 500 g, Basilikum",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "LE GUSTO Pasta Sauce Basis Sugo 500 g, Arrabbiata",
-          "price": "1.69",
-          "amount": ""
-        },
-        {
-          "name": "· FAIR&GUT · Frischkäse-Fass 200 g, Kräuter",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "· FAIR&GUT · Frischkäse-Fass 200 g, Natur",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "· FAIR&GUT · Frischkäse-Fass 200 g, Meerrettich",
-          "price": "1.49",
-          "amount": ""
-        },
-        {
-          "name": "MOSER ROTH Delice Pralinen 140 g, Vollmilch",
-          "price": "2.00",
-          "amount": ""
-        },
-        {
-          "name": "MOSER ROTH Delice Pralinen 140 g, Weiß",
-          "price": "2.00",
-          "amount": ""
-        },
-        {
-          "name": "CHOCEUR Korn & Schoko 166,5 g, Joghurt & Waldbeeren",
+          "name": "GÜLDENHOF Buffet-Putenkochschinken 150 g",
           "price": "1.59",
           "amount": ""
         },
         {
-          "name": "CHOCEUR Korn & Schoko 166,5 g, Milchschokolade mit Cerealien",
+          "name": "GUT DREI EICHEN Buffet-Kochschinken 150 g",
           "price": "1.59",
           "amount": ""
         },
         {
-          "name": "CHOCEUR Korn & Schoko 166,5 g, Haselnuss & Korinthen",
-          "price": "1.59",
+          "name": "EHRMANN Almighurt 150 g, Erdbeere",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "Brunch Brotaufstrich 185 g, Paprika",
-          "price": "0.99",
+          "name": "EHRMANN Almighurt 150 g, Kirsche",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "Brunch Brotaufstrich 185 g, Original",
-          "price": "0.99",
+          "name": "EHRMANN Almighurt 150 g, Heidelbeere",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "Brunch Brotaufstrich 185 g, Kräuter",
-          "price": "0.99",
+          "name": "EHRMANN Almighurt 150 g, Ananas",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "Brunch Brotaufstrich 185 g, Tomate",
-          "price": "0.99",
+          "name": "EHRMANN Almighurt 150 g, Stracciatella",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "Brunch Brotaufstrich 185 g, Leicht",
-          "price": "0.99",
+          "name": "EHRMANN Almighurt 150 g, Pfirsich-Maracuja",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "LEERDAMMER Légere 140 g",
-          "price": "1.19",
+          "name": "EHRMANN Almighurt 150 g, Himbeere",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "LEERDAMMER Caractère 125 g",
-          "price": "1.19",
+          "name": "EHRMANN Almighurt 150 g, Zitrone",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "LEERDAMMER Original 140 g",
-          "price": "1.19",
+          "name": "EHRMANN Almighurt 150 g, Aprikose",
+          "price": "0.29",
           "amount": ""
         },
         {
-          "name": "LEERDAMMER Extra mild 130 g",
-          "price": "1.19",
+          "name": "WONNEMEYER Baguette 175 g, Kräuter",
+          "price": "0.69",
           "amount": ""
         },
         {
-          "name": "WILTMANN Genießer Teller, Geflügel 80 g",
-          "price": "0.99",
+          "name": "WONNEMEYER Baguette 175 g, Knoblauch",
+          "price": "0.69",
           "amount": ""
         },
         {
-          "name": "WILTMANN Genießer Teller, Pfeffer 80 g",
-          "price": "0.99",
+          "name": "PRIL Kraft-Gel Spülmittel 450 ml, Sensitive Aloe Vera",
+          "price": "1.29",
           "amount": ""
         },
         {
-          "name": "WILTMANN Genießer Teller, Feinschmecker 80 g",
-          "price": "0.99",
+          "name": "ALL SEASONS Gemüsesortiment 1 kg, Erbsen",
+          "price": "1.65",
           "amount": ""
         },
         {
-          "name": "WILTMANN Genießer Teller, Peperoni 80 g",
-          "price": "0.99",
+          "name": "ALL SEASONS Gemüsesortiment 1 kg, Kaisergemüse",
+          "price": "1.65",
           "amount": ""
         },
         {
-          "name": "NUR NUR NATUR Bio-Fruchtmus 360 g, Apfel-Aprikose",
-          "price": "0.89",
+          "name": "TASTE OF BRITISH ISLES Rinder-Steaks ca. 250 g, Rumpsteak",
+          "price": "29.99",
           "amount": ""
         },
         {
-          "name": "NUR NUR NATUR Bio-Fruchtmus 360 g, Apfel-Banane",
-          "price": "0.89",
+          "name": "TASTE OF BRITISH ISLES Rinder-Steaks ca. 250 g, Ribeyesteak",
+          "price": "29.99",
           "amount": ""
         },
         {
-          "name": "NUR NUR NATUR Bio-Fruchtmus 360 g, Apfel-Mango",
-          "price": "0.89",
+          "name": "MOSER ROTH Dunkle Schokolade 125 g, Zartbitter 70 % Kakao",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "MILSANI Kasländer 175 g, Mild & Nussig",
-          "price": "1.45",
+          "name": "MOSER ROTH Schokolade 125 g, Bourbon-Vanille",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "MILSANI Kasländer 175 g, Würzig",
-          "price": "1.45",
+          "name": "MOSER ROTH Schokolade 125 g, Vollmilch",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "MILSANI Kasländer 175 g, Leicht",
-          "price": "1.45",
+          "name": "MOSER ROTH Schokolade 125 g, Karamell-Meersalz",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "MILSANI Kasländer 175 g, Chili-Paprika",
-          "price": "1.45",
+          "name": "MOSER ROTH Schokolade 125 g, Zartbitter-Geröstete Haselnuss",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "Cremissimo, Solero 825 ml",
-          "price": "1.49",
+          "name": "MOSER ROTH Schokolade 125 g, Orange-Mandel",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "Cremissimo, Nogger Choc 825 ml",
-          "price": "1.49",
+          "name": "MOSER ROTH Schokolade 125 g, Ingwer-Limette",
+          "price": "1.69",
           "amount": ""
         },
         {
-          "name": "Cremissimo, Schokolade 825 ml",
-          "price": "1.49",
+          "name": "Pringles 185 g, Sour Cream",
+          "price": "1.33",
           "amount": ""
         },
         {
-          "name": "Cremissimo, Walnuss 825 ml",
-          "price": "1.49",
+          "name": "Pringles 185 g, Paprika",
+          "price": "1.33",
           "amount": ""
         },
         {
-          "name": "Cremissimo, Bourbonvanille 900 ml",
-          "price": "1.49",
+          "name": "Pringles 185 g, Hot and Spicy",
+          "price": "1.33",
           "amount": ""
         },
         {
-          "name": "KELLOGG'S Cerealien, Choco Krispies 420 g",
+          "name": "Pringles 185 g, Original",
+          "price": "1.33",
+          "amount": ""
+        },
+        {
+          "name": "Pringles 185 g, Sweet Paprika",
+          "price": "1.33",
+          "amount": ""
+        },
+        {
+          "name": "STORCK Merci Lovelies 185 g, Crunchy",
           "price": "2.49",
           "amount": ""
         },
         {
-          "name": "KELLOGG'S Cerealien, Frosties 400 g",
+          "name": "STORCK Merci Lovelies 185 g, Creamy",
           "price": "2.49",
           "amount": ""
         },
         {
-          "name": "KELLOGG'S Cerealien, Smacks 400 g",
+          "name": "STORCK Merci Lovelies 185 g, White",
           "price": "2.49",
           "amount": ""
         },
         {
-          "name": "RÜGENWALDER MÜHLE Veganes Pfannen Sortiment 180 g, Schnitzel",
-          "price": "2.22",
+          "name": "GOLDEN BRIDGE Premium Müsli 500 g, Früchte & Nüsse",
+          "price": "2.79",
           "amount": ""
         },
         {
-          "name": "RÜGENWALDER MÜHLE Veganes Pfannen Sortiment 180 g, Frikadellen",
-          "price": "2.22",
+          "name": "GOLDEN BRIDGE Premium Müsli 500 g, Honig Nuss",
+          "price": "2.79",
           "amount": ""
         },
         {
-          "name": "RÜGENWALDER MÜHLE Veganes Pfannen Sortiment 180 g, Hack",
-          "price": "2.22",
+          "name": "GOLDEN BRIDGE Premium Müsli 500 g, Triple Choc",
+          "price": "2.79",
           "amount": ""
         },
         {
-          "name": "RÜGENWALDER MÜHLE Veganes Pfannen Sortiment 180 g, Nuggets",
-          "price": "2.22",
+          "name": "Mini Babybel 120 g, Original",
+          "price": "1.79",
           "amount": ""
         },
         {
-          "name": "Bio-Granola 500 g, Kokos-Mandel",
-          "price": "3.45",
+          "name": "Mini Babybel 120 g, Leicht",
+          "price": "1.79",
           "amount": ""
         },
         {
-          "name": "Bio-Granola 500 g, Saaten & Kerne",
-          "price": "3.45",
+          "name": "KNOPPERS Goodies 180 g",
+          "price": "1.79",
           "amount": ""
         },
         {
-          "name": "FLYING GOOSE Sauce 455 ml, Sriracha Chili",
-          "price": "2.99",
+          "name": "KNOPPERS Minis 200 g",
+          "price": "1.79",
           "amount": ""
         },
         {
-          "name": "FLYING GOOSE Sauce 455 ml, Sweet Chili",
-          "price": "2.99",
+          "name": "CHIO Tortillas 110 g, Nacho Cheese",
+          "price": "0.89",
           "amount": ""
         },
         {
-          "name": "FLYING GOOSE Sauce 455 ml, Sriracha Mayo",
-          "price": "2.99",
+          "name": "CHIO Tortillas 110 g, Wild Paprika",
+          "price": "0.89",
           "amount": ""
         },
         {
-          "name": "BARISSIMO Aromatisierter Cappuccino 500 g, Wiener Melange",
-          "price": "3.49",
+          "name": "CHIO Tortillas 110 g, Hot Chili",
+          "price": "0.89",
           "amount": ""
         },
         {
-          "name": "BARISSIMO Aromatisierter Cappuccino 500 g, Schokolade",
-          "price": "3.49",
+          "name": "CHIO Tortillas 110 g, Scharfe Soße",
+          "price": "0.89",
           "amount": ""
         },
         {
-          "name": "BARISSIMO Aromatisierter Cappuccino 500 g, Vanille",
-          "price": "3.49",
+          "name": "Bio-Knusperriegel 75 g, Erdnuss",
+          "price": "1.19",
           "amount": ""
         },
         {
-          "name": "BARISSIMO Aromatisierter Cappuccino 500 g, Karamell",
-          "price": "3.49",
+          "name": "Bio-Knusperriegel 75 g, Kirsch-Mandel",
+          "price": "1.19",
           "amount": ""
         },
         {
-          "name": "CUCINA Bronze Spaghetti 500 g",
-          "price": "1.00",
+          "name": "Bio-Knusperriegel 75 g, Nussmix",
+          "price": "1.19",
           "amount": ""
         },
         {
-          "name": "CUCINA Bronze Linguine 500 g",
-          "price": "1.00",
+          "name": "Bio-Knusperriegel 75 g, Sesam",
+          "price": "1.19",
           "amount": ""
         },
         {
-          "name": "CUCINA Bronze Fusilli 500 g",
-          "price": "1.00",
+          "name": "MONDELEZ Cheesecake, Oreo 160 g",
+          "price": "2.39",
           "amount": ""
         },
         {
-          "name": "CUCINA Bronze Tortiglioni 500 g",
-          "price": "1.00",
+          "name": "KING'S CROWN Rotkohl-Mix 400 g, Rotkohl",
+          "price": "0.69",
           "amount": ""
         },
         {
-          "name": "LE GUSTO Curry Gemahlen 60 g",
-          "price": "0.59",
+          "name": "KING'S CROWN Rotkohl-Mix 400 g, Rotkohl mit Äpfeln",
+          "price": "0.69",
           "amount": ""
         },
         {
-          "name": "LE GUSTO Knoblauch Granuliert 90 g",
-          "price": "0.59",
-          "amount": ""
-        },
-        {
-          "name": "ORIGINAL WAGNER Piccolinis 270 g, Salami",
-          "price": "1.66",
-          "amount": ""
-        },
-        {
-          "name": "ORIGINAL WAGNER Piccolinis 270 g, Drei-Käse",
-          "price": "1.66",
-          "amount": ""
-        },
-        {
-          "name": "ORIGINAL WAGNER Steinofenpizza 350 g, Mozzarella",
+          "name": "Grünländer Plus Pack 156 g, Mild Nussig",
           "price": "1.49",
           "amount": ""
         },
         {
-          "name": "ORIGINAL WAGNER Steinofenpizza 350 g, Diavolo",
+          "name": "Grünländer Plus Pack 156 g, Würzig",
           "price": "1.49",
           "amount": ""
         },
         {
-          "name": "ORIGINAL WAGNER Steinofenpizza 320 g, Salami",
+          "name": "Grünländer Plus Pack 156 g, Chili Paprika",
           "price": "1.49",
           "amount": ""
         },
         {
-          "name": "ORIGINAL WAGNER Steinofenpizza 350 g, Speciale",
+          "name": "Grünländer Plus Pack 156 g, Bärlauch",
           "price": "1.49",
           "amount": ""
         },
         {
-          "name": "MULLER Joghurt mit der Ecke, Schoko Balls 150 g",
-          "price": "0.33",
+          "name": "Grünländer Plus Pack 156 g, Cremig",
+          "price": "1.49",
           "amount": ""
         },
         {
-          "name": "MULLER Joghurt mit der Ecke, Schoko Flakes 150 g",
-          "price": "0.33",
+          "name": "GOLDEN SEAFOOD Garnelen 200 g, Knoblauch-Kräuter",
+          "price": "2.89",
           "amount": ""
         },
         {
-          "name": "MULLER Joghurt mit der Ecke, Waffelwürfel 150 g",
-          "price": "0.33",
-          "amount": ""
-        },
-        {
-          "name": "MULLER Joghurt mit der Ecke, Mandel Crunch 113 g",
-          "price": "0.33",
-          "amount": ""
-        },
-        {
-          "name": "MULLER Joghurt mit der Ecke, Schoko Cookies 140 g",
-          "price": "0.33",
+          "name": "GOLDEN SEAFOOD Garnelen 200 g, Knoblauch-Chili",
+          "price": "2.89",
           "amount": ""
         }
       ],
-      "revision": "aldi-2026-51"
+      "revision": "aldi-2026-52"
     },
     {
       "id": "penny",
       "name": "Penny",
       "source": "https://www.penny.de/angebote",
-      "note": "Angebote der Woche 2026-51, automatisch gelesen.",
+      "note": "Angebote der Woche 2026-52, automatisch gelesen.",
       "otherCount": 0,
       "offers": [
         {
-          "name": "MELITTA Kaffee*",
-          "price": "4.77",
+          "name": "JACOBS Krönung*",
+          "price": "4.99",
           "amount": "je 500 g"
         },
         {
-          "name": "Chiquita Bananen*",
-          "price": "1.99",
-          "amount": "je kg"
-        },
-        {
-          "name": "LEERDAMMER Käsescheiben Original*",
-          "price": "1.49",
-          "amount": "je 140 g"
-        },
-        {
-          "name": "LEERDAMMER Käsescheiben Käse-Trio*",
-          "price": "1.49",
-          "amount": "je 125 g"
-        },
-        {
-          "name": "NUTELLA Nuss-Nugat-Creme*",
-          "price": "5.99",
-          "amount": "je 1.000 g"
-        },
-        {
-          "name": "FERRERO Mon Chéri*",
-          "price": "2.49",
-          "amount": "je 157 g"
-        },
-        {
-          "name": "FERRERO Küsschen*",
-          "price": "2.49",
-          "amount": "je 178 g"
-        },
-        {
-          "name": "RED BULL Energy-Drink*",
-          "price": "0.99",
-          "amount": "je 250 ml"
-        },
-        {
-          "name": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX*",
-          "price": "0.99",
-          "amount": "je 1,25 l"
-        },
-        {
-          "name": "Fairtrade Litschi*",
-          "price": "0.55",
-          "amount": "je 100 g"
-        },
-        {
-          "name": "Heidelbeeren*",
-          "price": "1.79",
-          "amount": "je 125 g"
-        },
-        {
-          "name": "Orangen*",
-          "price": "1.88",
-          "amount": "je 2-kg-Netz"
-        },
-        {
-          "name": "ZESPRI SunGold Kiwi*",
-          "price": "0.59",
-          "amount": "je Stück"
-        },
-        {
-          "name": "Blattspinat*",
-          "price": "1.99",
-          "amount": "je 500-g-Packung"
-        },
-        {
-          "name": "Brokkoli*",
-          "price": "0.99",
-          "amount": "je 500-g-Packung"
-        },
-        {
-          "name": "NATURGUT Bio-Rispentomaten*",
-          "price": "1.79",
-          "amount": "je 500-g-Schale"
-        },
-        {
-          "name": "Süßkartoffeln*",
-          "price": "1.49",
-          "amount": "je kg"
-        },
-        {
-          "name": "SIMPLY SUNNY Mandeln*",
-          "price": "2.79",
-          "amount": "je 250 g"
-        },
-        {
-          "name": "MEGGLE Feine Butter*",
+          "name": "KERRYGOLD Butter*",
           "price": "0.99",
           "amount": "je 250 g"
         },
         {
-          "name": "RAMA Mit Butter*",
-          "price": "1.99",
-          "amount": "je 400 g"
+          "name": "KERRYGOLD Extra*",
+          "price": "0.99",
+          "amount": "je 250 g"
         },
         {
-          "name": "EXQUISA Frischkäsezubereitung*",
-          "price": "1.11",
-          "amount": "je 200 g"
+          "name": "BERIDA Lachsfilet*",
+          "price": "4.49",
+          "amount": "je 300 g"
         },
         {
-          "name": "ROUGETTE Ofenkäse*",
-          "price": "3.99",
-          "amount": "je 320 g"
+          "name": "Cherry Romatomaten*",
+          "price": "0.75",
+          "amount": "je 250-g-Schale"
         },
         {
-          "name": "ZOTT Sahnejoghurt*",
-          "price": "0.44",
-          "amount": "je 140 g"
+          "name": "PHILADELPHIA Frischkäse­zubereitung*",
+          "price": "0.99",
+          "amount": "je 195 g"
         },
         {
-          "name": "DANONE Fruchtzwerge XXL*",
-          "price": "2.89",
-          "amount": "je 6 x 100 g"
-        },
-        {
-          "name": "KINDER Pingui*",
-          "price": "1.99",
-          "amount": "je 8 x 30 g"
-        },
-        {
-          "name": "DANONE Actimel Drink*",
-          "price": "2.79",
-          "amount": "je 12 x 100 g"
-        },
-        {
-          "name": "BÄRENMARKE Frischer Kakao*",
-          "price": "1.59",
-          "amount": "je 1 I"
-        },
-        {
-          "name": "POPP Brotaufstrich*",
-          "price": "1.19",
-          "amount": "je 150 g"
-        },
-        {
-          "name": "BURGIS Festtagsknödel*",
-          "price": "1.79",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "MC CAIN Airfryer Frites*",
-          "price": "1.49",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "MC CAIN 1-2-3 Frites*",
-          "price": "1.49",
-          "amount": "je 750 g"
-        },
-        {
-          "name": "FROSTA Fertiggericht*",
-          "price": "2.29",
-          "amount": "je 450 g"
-        },
-        {
-          "name": "COSTA Ofen Fisch*",
-          "price": "2.99",
-          "amount": "je 400 g"
-        },
-        {
-          "name": "BEN & JERRY’S Eisbecher*",
-          "price": "3.99",
-          "amount": "je 465 ml"
-        },
-        {
-          "name": "NATURGUT Bio Reibekäse*",
-          "price": "1.59",
-          "amount": "je 150 g"
-        },
-        {
-          "name": "NATURGUT Bio Naturjoghurt*",
-          "price": "1.15",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "NATURGUT Bio Blütenhonig*",
-          "price": "3.95",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "NATURGUT Bio Landbrötchen*",
-          "price": "1.29",
-          "amount": "je 280 g"
-        },
-        {
-          "name": "NATURGUT Bio Kräuter*",
-          "price": "0.89",
-          "amount": "je 50 g"
-        },
-        {
-          "name": "NATURGUT Bio Hafercookies*",
-          "price": "1.89",
-          "amount": "je 200 g"
-        },
-        {
-          "name": "FUNNY-FRISCH Chipsfrisch*",
-          "price": "1.19",
-          "amount": "je 150 g"
-        },
-        {
-          "name": "STORCK Knoppers Riegel*",
+          "name": "RITTER SPORT Nuss-/Kakaoklasse*",
           "price": "1.69",
-          "amount": "je 5 x 40 g"
-        },
-        {
-          "name": "STORCK Knoppers*",
-          "price": "1.69",
-          "amount": "je 8 x 25 g"
-        },
-        {
-          "name": "MORITZ Eiskonfekt*",
-          "price": "1.49",
-          "amount": "je 200 g"
-        },
-        {
-          "name": "ELEPHANT Pretzel*",
-          "price": "1.99",
-          "amount": "je 270 g"
-        },
-        {
-          "name": "NESTLÉ Mini Mix*",
-          "price": "3.99",
-          "amount": "je 321 g"
-        },
-        {
-          "name": "NESTLÉ Choclait Chips*",
-          "price": "1.99",
-          "amount": "je 115 g"
-        },
-        {
-          "name": "NESTLÉ Choco Crossies*",
-          "price": "1.99",
-          "amount": "je 150 g"
-        },
-        {
-          "name": "STORCK Toffifee*",
-          "price": "3.79",
-          "amount": "je 400 g"
-        },
-        {
-          "name": "HARIBO Fruchtgummi*",
-          "price": "0.89",
-          "amount": "je 160 g"
-        },
-        {
-          "name": "FERRERO Raffaello*",
-          "price": "3.33",
-          "amount": "je 260 g"
-        },
-        {
-          "name": "MERCI Tafelschokolade*",
-          "price": "1.49",
-          "amount": "je 100 g"
-        },
-        {
-          "name": "KITKAT Tafelschokolade*",
-          "price": "1.79",
-          "amount": "je 99 g"
-        },
-        {
-          "name": "MIKADO Sticks*",
-          "price": "1.29",
           "amount": "je 75 g"
         },
         {
-          "name": "LINDT Pralinés*",
-          "price": "4.99",
-          "amount": "je 125 g"
+          "name": "RITTER SPORT Bunte Vielfalt*",
+          "price": "0.99",
+          "amount": "je 100 g"
         },
         {
-          "name": "TRUMPF Edle Tropfen*",
+          "name": "LANGNESE Cremissimo*",
+          "price": "1.49",
+          "amount": "je 1.300 ml"
+        },
+        {
+          "name": "ROTKÄPPCHEN Sekt*",
           "price": "2.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "Avocado angereift*",
+          "price": "0.79",
+          "amount": "je Stück"
+        },
+        {
+          "name": "Kiwi Gold*",
+          "price": "0.99",
+          "amount": "je 3-Stück-Schale"
+        },
+        {
+          "name": "Clementinen mit Blatt*",
+          "price": "1.99",
+          "amount": "je 750-g-Packung"
+        },
+        {
+          "name": "Rosé Orangen*",
+          "price": "2.22",
+          "amount": "je 1-kg-Netz"
+        },
+        {
+          "name": "Zitronen*",
+          "price": "1.11",
+          "amount": "je 750-g-Netz"
+        },
+        {
+          "name": "BEST MOMENTS Rotschalige Kartoffeln*",
+          "price": "1.29",
+          "amount": "je 1-kg-Beutel"
+        },
+        {
+          "name": "Deutsche Möhren*",
+          "price": "1.11",
+          "amount": "je 2-kg-Beutel"
+        },
+        {
+          "name": "Romana Salatherzen*",
+          "price": "0.79",
+          "amount": "je 2-Stück-Packung"
+        },
+        {
+          "name": "SIMPLY SUNNY Cashewkerne*",
+          "price": "5.55",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "SIMPLY SUNNY Premium Nuss-Mix*",
+          "price": "5.55",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "GRÜNLÄNDER Käsescheiben*",
+          "price": "1.99",
+          "amount": "je 156 g"
+        },
+        {
+          "name": "BECEL Margarine*",
+          "price": "1.29",
+          "amount": "je 225 g"
+        },
+        {
+          "name": "LINDENHOF XXL Gouda*",
+          "price": "5.55",
+          "amount": "je 1.000 g"
+        },
+        {
+          "name": "GÉRAMONT Weichkäse*",
+          "price": "2.22",
           "amount": "je 200 g"
         },
         {
-          "name": "MÜHLENHOF Frisches Hackfleisch*",
-          "price": "4.99",
-          "amount": "je 800-g-Packung"
-        },
-        {
-          "name": "MÜHLENHOF Frische Schweine-Minutensteaks*",
-          "price": "2.29",
-          "amount": "je 400-g-Packung"
-        },
-        {
-          "name": "MÜHLENHOF Frisches Hähnchen-Geschnetzeltes*",
-          "price": "6.99",
-          "amount": "je 800-g-Packung"
-        },
-        {
-          "name": "Chicken Wings*",
-          "price": "4.99",
-          "amount": "je 850-g-Packung"
-        },
-        {
-          "name": "Ganzes Hähnchen*",
-          "price": "3.99",
-          "amount": "je kg"
-        },
-        {
-          "name": "MÜHLENHOF XXL Delikatess Hinterschinken*",
-          "price": "1.99",
-          "amount": "je 350 g"
-        },
-        {
-          "name": "BERLINKI Kabanos*",
-          "price": "1.79",
+          "name": "GÉRAMONT Käsescheiben*",
+          "price": "2.22",
           "amount": "je 150 g"
         },
         {
-          "name": "MÜHLENHOF XXL Delikatess Hähnchen-Wiener*",
-          "price": "3.99",
-          "amount": "je 600 g"
-        },
-        {
-          "name": "MEICA Wiener Würstchen*",
-          "price": "2.99",
-          "amount": "je 540 g"
-        },
-        {
-          "name": "WILTMANN Leberpastete*",
-          "price": "1.49",
-          "amount": "je 125 g"
-        },
-        {
-          "name": "BEST MOMENTS Lachs­rücken­filet*",
-          "price": "3.99",
-          "amount": "je 125 g"
-        },
-        {
-          "name": "BEST MOMENTS Lachsfilet gegrillt*",
-          "price": "2.49",
-          "amount": "je 110 g"
-        },
-        {
-          "name": "BEST MOMENTS Sockeye Wildlachs*",
-          "price": "4.79",
-          "amount": "je 115 g"
-        },
-        {
-          "name": "BEST MOMENTS Prager Schinken*",
-          "price": "6.99",
-          "amount": "je kg"
-        },
-        {
-          "name": "BEST MOMENTS Rinderbäckchen*",
-          "price": "7.77",
-          "amount": "z. B. 340 g"
-        },
-        {
-          "name": "BEST MOMENTS Hirschrollbraten*",
-          "price": "12.99",
-          "amount": "z. B. 770 g"
-        },
-        {
-          "name": "BEST MOMENTS Wildschweingulasch*",
-          "price": "3.99",
-          "amount": "je 400 g"
-        },
-        {
-          "name": "BEST MOMENTS Garnelenring*",
-          "price": "4.99",
-          "amount": "je 270 g"
-        },
-        {
-          "name": "BEST MOMENTS Schlemmerlachs*",
-          "price": "3.99",
-          "amount": "je 350 g"
-        },
-        {
-          "name": "BEST MOMENTS Rosenkohl oder Rahmgemüse*",
+          "name": "MILKANA Schmelzkäse*",
           "price": "1.99",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "BEST MOMENTS Fonduesaucenriegel*",
-          "price": "4.99",
-          "amount": "je 5 x 125 ml"
-        },
-        {
-          "name": "BEST MOMENTS Senf*",
-          "price": "0.99",
-          "amount": "je 170 ml"
-        },
-        {
-          "name": "BEST MOMENTS Crema*",
-          "price": "1.99",
-          "amount": "je 250 ml"
-        },
-        {
-          "name": "BEST MOMENTS Salzriegel*",
-          "price": "3.99",
-          "amount": "je 77 g"
-        },
-        {
-          "name": "BEST MOMENTS Hirschroulade*",
-          "price": "3.99",
-          "amount": "je 400 g"
-        },
-        {
-          "name": "BEST MOMENTS Mini-Cherry-Rispentomaten*",
-          "price": "2.49",
-          "amount": "je 200-g-Schale"
-        },
-        {
-          "name": "BEST MOMENTS Burrata*",
-          "price": "2.79",
-          "amount": "je 480 g"
-        },
-        {
-          "name": "BEST MOMENTS Französische Käsespezialitäten*",
-          "price": "5.99",
-          "amount": "je 300 g"
-        },
-        {
-          "name": "BEST MOMENTS Frischkäsegipfel*",
-          "price": "1.99",
-          "amount": "je 90 g"
-        },
-        {
-          "name": "BEST MOMENTS Meraner Schinken*",
-          "price": "2.29",
-          "amount": "je 100 g"
-        },
-        {
-          "name": "BEST MOMENTS Festtagsaufschnitt*",
-          "price": "1.99",
-          "amount": "je 120 g"
-        },
-        {
-          "name": "BEST MOMENTS Schinken*",
-          "price": "1.69",
-          "amount": "je 100 g"
-        },
-        {
-          "name": "BEST MOMENTS Salami-Trio*",
-          "price": "1.99",
-          "amount": "je 100 g"
-        },
-        {
-          "name": "BEST MOMENTS Fruchtaufstrich*",
-          "price": "1.69",
-          "amount": "je 250 g"
-        },
-        {
-          "name": "BEST MOMENTS Ciabatta*",
-          "price": "1.99",
-          "amount": "je 300 g"
-        },
-        {
-          "name": "BEST MOMENTS Butter­croissants*",
-          "price": "1.99",
-          "amount": "je 360 g"
-        },
-        {
-          "name": "BEST MOMENTS Soft Nougat*",
-          "price": "1.49",
-          "amount": "je 100 g"
-        },
-        {
-          "name": "BEST MOMENTSZimtschnecken*",
-          "price": "3.99",
-          "amount": "je 510 g"
-        },
-        {
-          "name": "BEST MOMENTS Crème brûlée*",
-          "price": "1.99",
-          "amount": "je 2 x 100 g"
-        },
-        {
-          "name": "BEST MOMENTS Lava Cakes*",
-          "price": "2.22",
-          "amount": "je 2 x 90 g"
-        },
-        {
-          "name": "BEST MOMENTS Trüffelstange*",
-          "price": "3.99",
-          "amount": "je 100 g"
-        },
-        {
-          "name": "BEST MOMENTS Meeresfrüchte*",
-          "price": "2.22",
-          "amount": "je 250 g"
-        },
-        {
-          "name": "BEST MOMENTS Wilde Hibiskusblüte*",
-          "price": "3.99",
-          "amount": "je 245 g"
-        },
-        {
-          "name": "MAGGI 5 Minuten Terrine*",
-          "price": "0.99",
-          "amount": "je 47 g"
-        },
-        {
-          "name": "MAGGI Suppe*",
-          "price": "0.59",
-          "amount": "je 1,2 I"
-        },
-        {
-          "name": "FUCHS Fond*",
-          "price": "1.99",
-          "amount": "je 400 ml"
-        },
-        {
-          "name": "MIRACEL WHIP Salatcreme*",
-          "price": "1.49",
-          "amount": "je 500 ml"
-        },
-        {
-          "name": "LINOLADA Bites*",
-          "price": "0.39",
-          "amount": "je Stück"
-        },
-        {
-          "name": "COVO Knusprige Waffelbecher*",
-          "price": "1.29",
-          "amount": "je 39 g"
-        },
-        {
-          "name": "LANGNESE Honig*",
-          "price": "7.99",
-          "amount": "je 1.000 g"
-        },
-        {
-          "name": "BONNE MAMAN Konfitüre*",
-          "price": "4.49",
-          "amount": "je 750 g"
-        },
-        {
-          "name": "MEßMER Wintertee*",
-          "price": "1.69",
-          "amount": "je 43 g"
-        },
-        {
-          "name": "JACOBS Instantkaffee*",
-          "price": "6.66",
-          "amount": "je 200 g"
-        },
-        {
-          "name": "LAVAZZA Caffè Crema*",
-          "price": "12.99",
-          "amount": "je 1.000 g"
-        },
-        {
-          "name": "JACOBS Tassimo Morning Café XL*",
-          "price": "3.99",
-          "amount": "je 163,8 g"
-        },
-        {
-          "name": "JACOBS Tassimo*",
-          "price": "3.99",
-          "amount": "je 144 g"
-        },
-        {
-          "name": "PERSIL Universal 4 in 1 Discs*",
-          "price": "16.99",
-          "amount": "je 1.254 g"
-        },
-        {
-          "name": "PERSIL Color Pulver*",
-          "price": "16.99",
-          "amount": "je 4,95 kg"
-        },
-        {
-          "name": "SENSODYNE Zahncreme*",
-          "price": "7.99",
-          "amount": "je 225 ml"
-        },
-        {
-          "name": "ODOL-MED3 All in one Mundspülung*",
-          "price": "2.79",
-          "amount": "je 500 ml"
-        },
-        {
-          "name": "POLY PALETTE Intensiv Creme Coloration*",
-          "price": "2.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "TAFT Haarspray*",
-          "price": "4.45",
-          "amount": "je 400 ml"
-        },
-        {
-          "name": "TAFT Good Hair*",
-          "price": "4.45",
-          "amount": "je 150 ml"
-        },
-        {
-          "name": "AXE Duschgel*",
-          "price": "2.99",
-          "amount": "je 400 ml"
-        },
-        {
-          "name": "AXE Bodyspray*",
-          "price": "4.49",
-          "amount": "je 250 ml"
-        },
-        {
-          "name": "PRIL Original*",
-          "price": "1.39",
-          "amount": "je 675 ml"
-        },
-        {
-          "name": "PRIL Kraftgel*",
-          "price": "1.39",
-          "amount": "je 450 ml"
-        },
-        {
-          "name": "KUSCHELWEICH*",
-          "price": "1.79",
-          "amount": "je 1 l"
-        },
-        {
-          "name": "HOHES C Saft*",
-          "price": "1.49",
-          "amount": "je 1 I"
-        },
-        {
-          "name": "FABER Sekt*",
-          "price": "2.79",
-          "amount": "je 0,75 I"
-        },
-        {
-          "name": "LIGHT LIVE 0,0% alkoholfrei*",
-          "price": "2.79",
-          "amount": "je 0,75 I"
-        },
-        {
-          "name": "CONSECCO Hugo*",
-          "price": "1.79",
-          "amount": "je 0,75 I"
-        },
-        {
-          "name": "CHLOÉ Spritz Wild Berry*",
-          "price": "1.99",
-          "amount": "je 0,75 I"
-        },
-        {
-          "name": "Pfalz Liebe¹ Weißburgunder Grauburgunder*",
-          "price": "3.99",
-          "amount": "je 0,75 I"
-        },
-        {
-          "name": "Bag in Box Wein*",
-          "price": "4.99",
-          "amount": "je 3 I"
-        },
-        {
-          "name": "Frankreich CHÂTEAU DAVID BEAULIEU Bordeaux Supérieur*",
-          "price": "3.99",
-          "amount": "je 0,75 I"
-        },
-        {
-          "name": "Frankreich CALVET Cremant de Bordeaux*",
-          "price": "5.99",
-          "amount": "je 0,75 l"
-        },
-        {
-          "name": "RAMAZZOTTI Crema Likör*",
-          "price": "9.99",
-          "amount": "je 0,7 I"
-        },
-        {
-          "name": "LILLET Rosé*",
-          "price": "10.99",
-          "amount": "je 0,75 l"
-        },
-        {
-          "name": "KAHLÚA Coffee Liqueur*",
-          "price": "10.99",
-          "amount": "je 0,7 l"
-        },
-        {
-          "name": "MALIBU Kokoslikör*",
-          "price": "9.99",
-          "amount": "je 0,7 I"
-        },
-        {
-          "name": "HAVANA CLUB Rum*",
-          "price": "10.99",
-          "amount": "je 0,7 I"
-        },
-        {
-          "name": "ABSOLUT Vodka Original*",
-          "price": "10.99",
-          "amount": "je 0,7 I"
-        },
-        {
-          "name": "JAMESON Irish Whiskey*",
-          "price": "14.99",
-          "amount": "je 0,7 I"
-        },
-        {
-          "name": "BULLEIT Bourbon Frontier Whiskey*",
-          "price": "14.99",
-          "amount": "je 0,7 I"
-        },
-        {
-          "name": "JIM BEAM Bourbon Whiskey*",
-          "price": "19.99",
-          "amount": "je 1,5 I"
-        },
-        {
-          "name": "CAPTAIN MORGAN Spiced Gold Barrel Bottle*",
-          "price": "19.99",
-          "amount": "je 1,5 l"
-        },
-        {
-          "name": "SMIRNOFF Vodka Red Label*",
-          "price": "19.99",
-          "amount": "je 1,5 I"
-        },
-        {
-          "name": "TALISKER Skye Single Malt Scotch Whisky*",
-          "price": "19.99",
-          "amount": "je 0,5 I"
-        },
-        {
-          "name": "Fairtrade-Rosen*",
-          "price": "2.99",
-          "amount": "je Bund"
-        },
-        {
-          "name": "Weihnachtsstern*",
-          "price": "3.79",
-          "amount": "je Stück"
-        },
-        {
-          "name": "Hyazinthe in einer Zinkdose*",
-          "price": "3.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "ORTO MIO Natives Olivenöl extra*",
-          "price": "3.99",
-          "amount": "je 500 ml"
-        },
-        {
-          "name": "ORTO MIO Bratöl Olive*",
-          "price": "3.99",
-          "amount": "je 500 ml"
-        },
-        {
-          "name": "MITAKOS Natives Olivenöl extra*",
-          "price": "4.99",
-          "amount": "je 500 ml"
-        },
-        {
-          "name": "ORTO MIO Olivenöl*",
-          "price": "5.49",
-          "amount": "je 750 ml"
-        },
-        {
-          "name": "NATURGUT Bio-Olivenöl*",
-          "price": "6.45",
-          "amount": "je 750 ml"
-        },
-        {
-          "name": "SAN FABIO Crema Balsamico*",
-          "price": "0.99",
-          "amount": "je 250 ml"
-        },
-        {
-          "name": "SAN FABIO Crema Himbeer*",
-          "price": "0.99",
-          "amount": "je 250 ml"
-        },
-        {
-          "name": "SAN FABIO Aceto Balsamico di Modena IGP*",
-          "price": "1.49",
-          "amount": "je 500 ml"
-        },
-        {
-          "name": "SAN FABIO Condimento Italiano Bianco*",
-          "price": "1.49",
-          "amount": "je 500 ml"
-        },
-        {
-          "name": "SAN FABIO Fusilli*",
-          "price": "0.59",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "SAN FABIO Penne*",
-          "price": "0.59",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "SAN FABIO Spaghetti*",
-          "price": "0.59",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "SAN FABIO Lasagne al Bronzo*",
-          "price": "0.99",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "WÜRZ & CO Tafelmeerrettich*",
-          "price": "0.99",
           "amount": "je 190 g"
         },
         {
-          "name": "WÜRZ & CO Sahnemeerrettich*",
+          "name": "MILRAM Gewürzquark*",
           "price": "0.99",
           "amount": "je 185 g"
         },
         {
-          "name": "WÜRZ & CO Senf*",
-          "price": "0.59",
-          "amount": "je 200 ml"
+          "name": "MILKANA Tolle Rolle*",
+          "price": "1.99",
+          "amount": "je 100 g"
         },
         {
-          "name": "WÜRZ & CO Delikatess Senf*",
+          "name": "BAUER Fruchtjoghurt*",
           "price": "0.49",
-          "amount": "je 250 ml"
-        },
-        {
-          "name": "MITAKOS Tzatziki*",
-          "price": "1.49",
-          "amount": "je 500 g"
-        },
-        {
-          "name": "Strauß Wochenende*",
-          "price": "9.99",
-          "amount": "je Bund"
-        },
-        {
-          "name": "Flammendes Käthchen mit Stecker*",
-          "price": "2.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "Christrose*",
-          "price": "3.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "ROUGETTE Raclette Scheibenkäse*",
-          "price": "2.79",
-          "amount": "je 200 g"
-        },
-        {
-          "name": "LE RUSTIQUE Camembert*",
-          "price": "2.79",
           "amount": "je 250 g"
         },
         {
-          "name": "MITAKOS Cremiger Hirtenkäse*",
-          "price": "2.99",
-          "amount": "je 480 g"
+          "name": "EHRMANN Grand Dessert*",
+          "price": "0.44",
+          "amount": "je 190 g"
         },
         {
-          "name": "MÜLLER Pudding mit Soße*",
+          "name": "MILRAM Buttermilch Quark High Protein*",
           "price": "0.99",
+          "amount": "je 250 g"
+        },
+        {
+          "name": "SAN FABIO Mascarpone*",
+          "price": "3.33",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "MÜLLER Müllermilch*",
+          "price": "0.79",
+          "amount": "je 400 ml"
+        },
+        {
+          "name": "MILPRIMA Kakao Drink*",
+          "price": "1.69",
+          "amount": "je 1 I"
+        },
+        {
+          "name": "BÄRENMARKE Frische Schlagsahne*",
+          "price": "1.99",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "RAMA Culinesse*",
+          "price": "1.99",
+          "amount": "je 700 ml"
+        },
+        {
+          "name": "BERIDA XXL Räucherlachs*",
+          "price": "4.29",
+          "amount": "je 220 g"
+        },
+        {
+          "name": "SEAFOOD 4YOU Norwegische Lachsseite*",
+          "price": "13.29",
+          "amount": "je kg"
+        },
+        {
+          "name": "COOKIE BROS. Keksteig zum Naschen*",
+          "price": "2.88",
+          "amount": "je 150 g"
+        },
+        {
+          "name": "LINDENHOF Mozzarella-Sticks*",
+          "price": "2.79",
+          "amount": "je 300 g"
+        },
+        {
+          "name": "COPPENRATH & WIESE Unsere Goldstücke*",
+          "price": "1.11",
           "amount": "je 450 g"
         },
         {
-          "name": "DR. OETKER Löffelglück Bourbon-Vanille Soße*",
-          "price": "1.89",
-          "amount": "je 500 ml"
+          "name": "DR. OETKER La Mia Grande*",
+          "price": "3.29",
+          "amount": "je 380 g"
         },
         {
-          "name": "BÄRENMARKE Kaffee-Milch*",
-          "price": "1.39",
-          "amount": "je 340 g"
+          "name": "DR. OETKER La Mia Familia*",
+          "price": "3.29",
+          "amount": "je 480 g"
         },
         {
-          "name": "BOBOLI Brotring mit Camembert*",
+          "name": "VOSSKO Köttbullar XXL*",
+          "price": "6.79",
+          "amount": "je 840 g"
+        },
+        {
+          "name": "SPREHE Hähnchen-Schenkel*",
+          "price": "3.29",
+          "amount": "je 1.000 g"
+        },
+        {
+          "name": "COPPENRATH & WIESE Bunte Sahne Platte*",
+          "price": "7.99",
+          "amount": "je 800 g"
+        },
+        {
+          "name": "COPPENRATH & WIESE Festtagstorte*",
+          "price": "7.99",
+          "amount": "je 780 g"
+        },
+        {
+          "name": "SNACC Fruit-Creation*",
           "price": "3.99",
-          "amount": "je 315 g"
+          "amount": "je 90 g"
         },
         {
-          "name": "TRÜFRÜ Früchte in Schokolade*",
-          "price": "4.99",
+          "name": "BEST MOMENTS Würziger Ziegenkäse im Speckmantel*",
+          "price": "3.99",
+          "amount": "je 150 g"
+        },
+        {
+          "name": "BEST MOMENTS Rindercarpaccio*",
+          "price": "3.49",
+          "amount": "je 120 g"
+        },
+        {
+          "name": "BEST MOMENTS Vitello tonnato*",
+          "price": "3.99",
+          "amount": "je 150 g"
+        },
+        {
+          "name": "BEST MOMENTS Lachs­carpaccio*",
+          "price": "3.99",
+          "amount": "je 124,5 g"
+        },
+        {
+          "name": "BEST MOMENTS Antipasto misto*",
+          "price": "2.49",
+          "amount": "je 120 g"
+        },
+        {
+          "name": "BEST MOMENTS Raclettespeck*",
+          "price": "1.99",
+          "amount": "je 120 g"
+        },
+        {
+          "name": "BEST MOMENTS Raclette-Käse*",
+          "price": "7.49",
+          "amount": "je 600 g"
+        },
+        {
+          "name": "BEST MOMENTS Flammlachs*",
+          "price": "3.99",
+          "amount": "je 125 g"
+        },
+        {
+          "name": "BEST MOMENTS Gourmetschinken*",
+          "price": "1.49",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "BEST MOMENTS Französischer Camembert*",
+          "price": "2.69",
+          "amount": "je 250 g"
+        },
+        {
+          "name": "BEST MOMENTS Frisches Maishähnchen-brustfilet*",
+          "price": "3.99",
+          "amount": "z. B. 300 g"
+        },
+        {
+          "name": "BEST MOMENTS Mousse au Chocolat oder Eierlikör Mousse*",
+          "price": "3.49",
+          "amount": "je 350 g"
+        },
+        {
+          "name": "NATURGUT Bio Frischkäse*",
+          "price": "1.39",
+          "amount": "je 175 g"
+        },
+        {
+          "name": "NATURGUT Bio Joghurt*",
+          "price": "1.39",
+          "amount": "je 400 g"
+        },
+        {
+          "name": "NATURGUT Bio passierte Tomaten*",
+          "price": "0.69",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "NATURGUT Bio Schweizer Edel-Bitter-Schokolade*",
+          "price": "1.65",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "NATURGUT Bio Edel-Vollmilch-Schokolade*",
+          "price": "1.65",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "NATURGUT Bio deutscher Blütenhonig*",
+          "price": "3.99",
+          "amount": "je 250 g"
+        },
+        {
+          "name": "NATURGUT Bio Hirtenkäse*",
+          "price": "2.19",
           "amount": "je 200 g"
+        },
+        {
+          "name": "NATURGUT Bio Apfelrotkohl*",
+          "price": "2.69",
+          "amount": "je 750 g"
+        },
+        {
+          "name": "NATURGUT Bio Buttergemüse*",
+          "price": "1.49",
+          "amount": "je 300 g"
+        },
+        {
+          "name": "NATURGUT Bio Gemüse­pfanne*",
+          "price": "2.49",
+          "amount": "je 600 g"
+        },
+        {
+          "name": "NATURGUT Bio Spaghetti*",
+          "price": "0.85",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "NATURGUT Bio Brühe*",
+          "price": "1.39",
+          "amount": "je 140 g"
+        },
+        {
+          "name": "NATURGUT Bio Sonnenmais*",
+          "price": "0.99",
+          "amount": "je 330 g"
+        },
+        {
+          "name": "DORITOS Tortillas*",
+          "price": "1.11",
+          "amount": "je 110 g"
+        },
+        {
+          "name": "LAY’S Chips*",
+          "price": "1.11",
+          "amount": "je 150 g"
+        },
+        {
+          "name": "FERRERO Riesen-Ü-Ei*",
+          "price": "9.99",
+          "amount": "je 220 g"
+        },
+        {
+          "name": "FERRERO Kinder Bueno*",
+          "price": "2.99",
+          "amount": "je 10 x 21,5 g"
+        },
+        {
+          "name": "STORCK Toffifee*",
+          "price": "0.99",
+          "amount": "je 125 g"
+        },
+        {
+          "name": "BAILEYS Irish Cream Cakes*",
+          "price": "1.99",
+          "amount": "je 195 g"
+        },
+        {
+          "name": "MAOAM Kracher*",
+          "price": "1.09",
+          "amount": "je 200 g"
+        },
+        {
+          "name": "HARIBO Fruchtgummi*",
+          "price": "3.49",
+          "amount": "je 875 g"
+        },
+        {
+          "name": "BALCONI Choco Dessert*",
+          "price": "2.22",
+          "amount": "je 400 g"
+        },
+        {
+          "name": "BALCONI Tiramisù*",
+          "price": "2.22",
+          "amount": "je 400 g"
+        },
+        {
+          "name": "RUGGERI Mini Croissant*",
+          "price": "1.49",
+          "amount": "je 200 g"
+        },
+        {
+          "name": "LOACKER Maxi Napolitaner*",
+          "price": "1.89",
+          "amount": "je 167,5 g"
+        },
+        {
+          "name": "ODENWÄLDER Edelmarzipanfigur*",
+          "price": "1.99",
+          "amount": "je 50 g"
+        },
+        {
+          "name": "GÜNTHART Glücksschwein*",
+          "price": "1.99",
+          "amount": "je 24 g"
+        },
+        {
+          "name": "GÜNTHART Glückspralinentaler*",
+          "price": "1.99",
+          "amount": "je 24 g"
+        },
+        {
+          "name": "TUC Cracker*",
+          "price": "0.99",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "LORENZ NicNac’s XL*",
+          "price": "1.99",
+          "amount": "je 170 g"
+        },
+        {
+          "name": "ÜLTJE Kessel Nüsse*",
+          "price": "1.69",
+          "amount": "je 150 g"
+        },
+        {
+          "name": "ÜLTJE Erdnüsse*",
+          "price": "1.69",
+          "amount": "je 180 g"
+        },
+        {
+          "name": "LORENZ Saltletts*",
+          "price": "1.49",
+          "amount": "je 150 g"
+        },
+        {
+          "name": "FUNNY-FRISCH Spezialität*",
+          "price": "1.11",
+          "amount": "je 90 g"
+        },
+        {
+          "name": "LORENZ Monster Munch*",
+          "price": "1.99",
+          "amount": "je 160 g"
+        },
+        {
+          "name": "LORENZ Pommels*",
+          "price": "1.99",
+          "amount": "je 160 g"
+        },
+        {
+          "name": "MÜHLENHOF Frische Hähnchen-Innenbrustfilets*",
+          "price": "6.99",
+          "amount": "je 800-g-Packung"
+        },
+        {
+          "name": "MÜHLENHOF Frische Hähnchen-Schenkel*",
+          "price": "6.99",
+          "amount": "je 2.000-g-Packung"
+        },
+        {
+          "name": "GRILLPARTY Frische Hähnchen-Minutenschnitzel*",
+          "price": "3.99",
+          "amount": "je 400-g-Packung"
+        },
+        {
+          "name": "TILLMAN’S Schweinefilet*",
+          "price": "3.99",
+          "amount": "z. B. 500 g"
+        },
+        {
+          "name": "MÜHLENHOF Frische deutsche Ente*",
+          "price": "5.55",
+          "amount": "je kg"
         },
         {
           "name": "BEST MOMENTS Frische Festtagspute*",
@@ -1939,1252 +1564,1227 @@
           "amount": "je kg"
         },
         {
-          "name": "MÜHLENHOF Frischer Puten-Rollbraten*",
-          "price": "4.99",
-          "amount": "je 800-g-Packung"
-        },
-        {
-          "name": "MÜHLENHOF Frische Schweine-Medaillons*",
-          "price": "2.99",
+          "name": "BEST MOMENTS Frisches Kalbsgeschnetzeltes*",
+          "price": "6.99",
           "amount": "je 400-g-Packung"
         },
         {
-          "name": "¡QUE VIVA ESPAÑA! XXL Serrano-Schinken*",
+          "name": "Frische Steakhüfte*",
+          "price": "14.99",
+          "amount": "z. B. 900 g"
+        },
+        {
+          "name": "MÜHLENHOF XXL Delikatess Bacon*",
+          "price": "2.49",
+          "amount": "je 250 g"
+        },
+        {
+          "name": "MÜHLENHOF XXL Delikatess Wiener Würstchen*",
+          "price": "4.99",
+          "amount": "je 1.000 g"
+        },
+        {
+          "name": "MÜHLENHOF XXL Delikatess Schinkenfleischwurst*",
           "price": "2.99",
-          "amount": "je 200 g"
+          "amount": "je 780 g"
         },
         {
-          "name": "Rote Paprika*",
-          "price": "1.99",
-          "amount": "je 500-g-Packung"
+          "name": "WIESBAUER Frühstücks Aufschnitt*",
+          "price": "1.49",
+          "amount": "je 150 g"
         },
         {
-          "name": "Mango*",
-          "price": "0.75",
-          "amount": "je Stück"
-        },
-        {
-          "name": "Clementinen*",
+          "name": "HERTA Finesse Aufschnitt*",
           "price": "1.29",
-          "amount": "je 1-kg-Netz"
+          "amount": "je 100 g"
         },
         {
-          "name": "DALLMAYR Home Barista*",
+          "name": "STOCKMEYER Aufschnitt*",
+          "price": "1.79",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "ABRAHAM Würfelschinken*",
+          "price": "1.29",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "EIFELER Fleischgericht*",
+          "price": "2.99",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "BIFI Original*",
+          "price": "1.99",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "MELITTA Bella Crema*",
           "price": "11.99",
           "amount": "je 1.000 g"
         },
         {
-          "name": "PFANNI Kartoffelfertiggericht*",
+          "name": "BARILLA Pasta Collezione*",
           "price": "1.49",
-          "amount": "je 400 g"
-        },
-        {
-          "name": "KNORR Hüttenschmaus*",
-          "price": "1.49",
-          "amount": "je 166 g"
-        },
-        {
-          "name": "MAGGI Creamy Mac & Cheese*",
-          "price": "1.19",
-          "amount": "je 119 g"
-        },
-        {
-          "name": "MAGGI Spicy Chili & Cheese*",
-          "price": "1.19",
-          "amount": "je 120 g"
-        },
-        {
-          "name": "KÜHNE Rotkohl*",
-          "price": "1.29",
-          "amount": "je 680 g"
-        },
-        {
-          "name": "THOMY Les Sauces Hollandaise*",
-          "price": "0.99",
-          "amount": "je 300 ml"
-        },
-        {
-          "name": "THOMY Öl*",
-          "price": "1.99",
-          "amount": "je 750 ml"
-        },
-        {
-          "name": "PUDA XXL Walnuss­kerne*",
-          "price": "4.99",
           "amount": "je 500 g"
         },
         {
-          "name": "KÖLLN Haferfleks*",
-          "price": "3.79",
-          "amount": "je 750 g"
+          "name": "3 GLOCKEN Genuss Pur Teigware*",
+          "price": "1.99",
+          "amount": "je 1.000 g"
         },
         {
-          "name": "KABA Das Original*",
-          "price": "1.99",
+          "name": "HENGSTENBERG Mildessa Mildes Sauerkraut*",
+          "price": "1.49",
           "amount": "je 400 g"
         },
         {
-          "name": "TEEKANNE Ländertee*",
-          "price": "1.59",
-          "amount": "je 50 g"
+          "name": "HENGSTENBERG Mildessa Genießer Rotkohl*",
+          "price": "1.49",
+          "amount": "je 400 g"
         },
         {
-          "name": "MELITTA Kaffeepads*",
-          "price": "3.33",
-          "amount": "je 210 g"
+          "name": "HENGSTENBERG Knax Die Riesen*",
+          "price": "2.99",
+          "amount": "je 1.550 g"
         },
         {
-          "name": "CHOCO’LA Glückskäfer*",
-          "price": "1.99",
-          "amount": "je 100 g"
+          "name": "MAGGI Fix & Frisch*",
+          "price": "0.39",
+          "amount": "je 46 g"
         },
         {
-          "name": "SWEET GRAFF Schokolierte Früchte mit Alkohol*",
-          "price": "3.49",
-          "amount": "je 100 g"
+          "name": "KNORR Hühner Brühe*",
+          "price": "2.99",
+          "amount": "je 13,2 l"
         },
         {
-          "name": "CORNY Proteinriegel*",
+          "name": "KNORR Brühe mit Rind*",
+          "price": "2.99",
+          "amount": "je 16,5 l"
+        },
+        {
+          "name": "MAGGI Delikatess Sauce*",
+          "price": "0.89",
+          "amount": "je 2 x 275 ml"
+        },
+        {
+          "name": "KNORR Sauce*",
+          "price": "2.50",
+          "amount": "je 3 x 250 ml"
+        },
+        {
+          "name": "HEINZ Snack Sauce*",
           "price": "1.79",
-          "amount": "je 4 x 25 g"
-        },
-        {
-          "name": "DR. OETKER Kleine Kuchen*",
-          "price": "1.99",
-          "amount": "je 140 g"
-        },
-        {
-          "name": "OREO Big Pack*",
-          "price": "1.99",
-          "amount": "je 264 g"
-        },
-        {
-          "name": "OREO Original*",
-          "price": "1.99",
-          "amount": "je 2 x 154 g"
-        },
-        {
-          "name": "MARLENKA Kugeln*",
-          "price": "4.49",
-          "amount": "je 235 g"
-        },
-        {
-          "name": "LORENZ Saltletts*",
-          "price": "3.99",
-          "amount": "je 600 g"
-        },
-        {
-          "name": "NIVEA Duschgel*",
-          "price": "1.69",
-          "amount": "je 250 ml"
-        },
-        {
-          "name": "NIVEA Bodycreme*",
-          "price": "4.99",
           "amount": "je 400 ml"
         },
         {
-          "name": "BEBE Reinigungstücher*",
+          "name": "HELA Gewürzketchup*",
+          "price": "1.89",
+          "amount": "je 800 ml"
+        },
+        {
+          "name": "MAZOLA Öl*",
           "price": "3.49",
-          "amount": "je 2 x 25 Blatt"
-        },
-        {
-          "name": "BEBE Lippenpflegestift*",
-          "price": "1.99",
-          "amount": "je 9,8 g"
-        },
-        {
-          "name": "SAGROTAN WC-Reiniger*",
-          "price": "2.79",
           "amount": "je 750 ml"
         },
         {
-          "name": "SAGROTAN Allzweck-Reiniger*",
-          "price": "2.79",
-          "amount": "je 750 ml"
-        },
-        {
-          "name": "PERFECT FIT Indoor*",
-          "price": "2.99",
-          "amount": "je 750 g"
-        },
-        {
-          "name": "FELIX Doppelt lecker vom Land in Gelee*",
-          "price": "17.79",
-          "amount": "je 60 x 85 g"
-        },
-        {
-          "name": "FELIX So gut wie es aussieht*",
-          "price": "17.79",
-          "amount": "je 60 x 85 g"
-        },
-        {
-          "name": "SAN PELLEGRINO Mineralwasser*",
-          "price": "0.99",
-          "amount": "je 1 l"
-        },
-        {
-          "name": "ACQUA PANNA*",
-          "price": "0.99",
-          "amount": "je 1 l"
-        },
-        {
-          "name": "LIPTON Ice Tea*",
-          "price": "0.79",
-          "amount": "je 0,33 l"
-        },
-        {
-          "name": "SCHWEPPES Bitter­getränk*",
-          "price": "1.49",
-          "amount": "je 1,25 l"
-        },
-        {
-          "name": "PEPSI oder SCHWIP SCHWAP*",
-          "price": "3.99",
-          "amount": "je 6 x 0,5 l"
-        },
-        {
-          "name": "THREE SIXTY Fusion*",
-          "price": "9.49",
-          "amount": "je 0,7 l"
-        },
-        {
-          "name": "THREE SIXTY Vodka*",
-          "price": "9.49",
-          "amount": "je 0,7 l"
-        },
-        {
-          "name": "WARSTEINER Winter-Edition*",
-          "price": "0.75",
-          "amount": "je 0,5 l"
-        },
-        {
-          "name": "GAZOZ Uludag*",
-          "price": "0.79",
-          "amount": "je 0,33 l"
-        },
-        {
-          "name": "BÜRGER Maultaschen*",
-          "price": "1.69",
-          "amount": "je 360 g"
-        },
-        {
-          "name": "MÜHLENHOF REGIONAL Frische Hähnchen-Brustfilets*",
+          "name": "BERTOLLI Olivenöl*",
           "price": "4.99",
-          "amount": "je 600 g"
+          "amount": "je 500 ml"
         },
         {
-          "name": "MÜLLER Milch Reis*",
-          "price": "0.44",
+          "name": "APPEL Zarte Filets vom Hering*",
+          "price": "0.99",
           "amount": "je 200 g"
         },
         {
-          "name": "DR. OETKER Die Ofen­frische Salami*",
-          "price": "1.99",
-          "amount": "je 390 g"
+          "name": "BÄCKERKRÖNUNG Buttercroissant*",
+          "price": "1.00",
+          "amount": "je 3 Stück"
         },
         {
-          "name": "DR. OETKER Die Ofen­frische Diavolo*",
-          "price": "1.99",
-          "amount": "je 405 g"
+          "name": "DR. OETKER Vitalis Müsli Klassisch Schoko*",
+          "price": "5.99",
+          "amount": "je 1.125 g"
         },
         {
-          "name": "MILKA Alpenmilch*",
-          "price": "2.77",
+          "name": "DR. OETKER Vitalis Müsli Klassisch Knusper*",
+          "price": "5.99",
+          "amount": "je 1.500 g"
+        },
+        {
+          "name": "NESTLÉ Cerealien*",
+          "price": "5.99",
+          "amount": "je 1.050 g"
+        },
+        {
+          "name": "SCHWARTAU Extra Maxi Konfitüre*",
+          "price": "2.99",
+          "amount": "je 600 g"
+        },
+        {
+          "name": "SCHWARTAU Samt Maxi Fruchtaufstrich*",
+          "price": "2.99",
+          "amount": "je 465 g"
+        },
+        {
+          "name": "CHIVERS Konfitüre*",
+          "price": "2.99",
+          "amount": "je 320 g"
+        },
+        {
+          "name": "MEßMER Ländertee*",
+          "price": "1.59",
+          "amount": "je 45 g"
+        },
+        {
+          "name": "SENSEO Kaffeepads*",
+          "price": "2.22",
+          "amount": "je 111 g"
+        },
+        {
+          "name": "KRÜGER Family Cappuccino*",
+          "price": "2.79",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "DALLMAYR Classic Kaffee*",
+          "price": "4.88",
+          "amount": "je 500 g"
+        },
+        {
+          "name": "NESCAFÉ Gold*",
+          "price": "6.66",
+          "amount": "je 200 g"
+        },
+        {
+          "name": "BLEND-A-MED Zahnpasta*",
+          "price": "1.59",
+          "amount": "je 2 x 75 ml"
+        },
+        {
+          "name": "LISTERINE Mund­spülung Duo*",
+          "price": "6.49",
+          "amount": "je 1.100 ml"
+        },
+        {
+          "name": "BRUNO BANANI Deospray*",
+          "price": "2.79",
+          "amount": "je 150 ml"
+        },
+        {
+          "name": "BRUNO BANANI EdT*",
+          "price": "9.99",
+          "amount": "je 30 ml"
+        },
+        {
+          "name": "TESORI D’ORIENTE Badekugel*",
+          "price": "1.99",
+          "amount": "je 100 g"
+        },
+        {
+          "name": "TESORI D’ORIENTE Cremedusche*",
+          "price": "5.99",
+          "amount": "je 3 x 75 ml"
+        },
+        {
+          "name": "WC FRISCH Selbst Aktiv*",
+          "price": "5.89",
+          "amount": "je 4 x 50 g"
+        },
+        {
+          "name": "WC FRISCH Kraft Aktiv*",
+          "price": "5.89",
           "amount": "je 250 g"
         },
         {
-          "name": "MILKA Biscoff*",
-          "price": "2.77",
-          "amount": "je 275 g"
+          "name": "SHEBA Delikatesse in Gelee*",
+          "price": "15.99",
+          "amount": "je 40 x 85 g"
         },
         {
-          "name": "CARAVAGGIO Grappa Barrique*",
+          "name": "WHISKAS Tasty Mix*",
+          "price": "15.99",
+          "amount": "je 60 x 85 g"
+        },
+        {
+          "name": "PEPSI oder SCHWIP SCHWAP*",
+          "price": "1.19",
+          "amount": "je 1,75 l"
+        },
+        {
+          "name": "RAUCH Happy Day*",
+          "price": "1.99",
+          "amount": "je 1 l"
+        },
+        {
+          "name": "ROBBY BUBBLE*",
+          "price": "2.49",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "Italien DOPPIO PASSO Prosecco DOC*",
+          "price": "4.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "FREIXENET Schaumwein*",
+          "price": "3.88",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "0,0 Sauvignon Blanc oder Rose*",
+          "price": "2.49",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "ROTWILD Rotwein*",
+          "price": "2.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "Pfalz MAYBACH Wein*",
+          "price": "2.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "Rheinhessen NACHTGOLD Auslese*",
+          "price": "3.99",
+          "amount": "je 375 ml"
+        },
+        {
+          "name": "Spanien FREIXENET Mederaño Vino de España*",
+          "price": "2.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "Spanien FREIXENET Mia*",
+          "price": "2.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "Italien Doppio Passo Primitivo IGT*",
+          "price": "4.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "Italien LUGANA DOC*",
           "price": "5.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "UNDERBERG Magenbitter*",
+          "price": "7.99",
+          "amount": "je 12 x 20 ml"
+        },
+        {
+          "name": "APEROL Aperitivo*",
+          "price": "9.99",
+          "amount": "je 0,7 l"
+        },
+        {
+          "name": "BAILEYS Irish Cream Liqueur Original*",
+          "price": "9.99",
+          "amount": "je 0,7 l"
+        },
+        {
+          "name": "BAILEYS Irish Cream Liqueur Chocolate*",
+          "price": "9.99",
           "amount": "je 0,5 l"
         },
         {
-          "name": "BESTWAY Luftmatratze QUEEN mit Pumpe*",
+          "name": "RAMAZZOTTI Likör*",
+          "price": "9.99",
+          "amount": "je 0,7 l"
+        },
+        {
+          "name": "PLOMARI Ouzo*",
+          "price": "8.99",
+          "amount": "je 0,7 l"
+        },
+        {
+          "name": "LILLET Blanc Weinaperitif*",
+          "price": "10.99",
+          "amount": "je 0,75 l"
+        },
+        {
+          "name": "MARTINI Bianco Vermouth*",
+          "price": "14.99",
+          "amount": "je 1,5 l"
+        },
+        {
+          "name": "BALLANTINE’S Blended Scotch Whisky*",
+          "price": "10.99",
+          "amount": "je 0,7 l"
+        },
+        {
+          "name": "GREY GOOSE Vodka*",
           "price": "29.99",
+          "amount": "je 0,7 l"
+        },
+        {
+          "name": "BECK’S XXL Pils*",
+          "price": "0.79",
+          "amount": "je 568 ml"
+        },
+        {
+          "name": "DESPERADOS Bier*",
+          "price": "1.44",
+          "amount": "je 0,5 l"
+        },
+        {
+          "name": "Amaryllis mit Grün*",
+          "price": "2.49",
+          "amount": "je Bund"
+        },
+        {
+          "name": "Weihnachtsstern mit Glitter*",
+          "price": "2.99",
           "amount": "je Stück"
         },
         {
-          "name": "HEDURA Edelstahl-Küchenregal*",
-          "price": "9.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "Regal für Mikrowellengerät*",
-          "price": "14.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "CHIEMSEE Fleece-Bekleidung*",
-          "price": "14.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "MAUI SPORTS Hausschuhe*",
-          "price": "9.99",
-          "amount": "je Paar"
-        },
-        {
-          "name": "UNOLD Kabellose elektrische Wärmflasche*",
-          "price": "17.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "TREKK STAR Outdoorstiefel oder -schuhe*",
-          "price": "17.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "Lederhandschuhe*",
-          "price": "12.99",
-          "amount": "je Paar"
-        },
-        {
-          "name": "SLOGGI Damen-Slip*",
+          "name": "Topfrose in Geschenktasche*",
           "price": "3.99",
           "amount": "je Stück"
         },
         {
-          "name": "PUMA Crew-Socken*",
-          "price": "5.99",
-          "amount": "je 3 Paar"
+          "name": "SWIRL Staubfilterbeutel-Jahrespackung*",
+          "price": "10.99",
+          "amount": "je 6er-Packung"
         },
         {
-          "name": "Sounds-of-Nature-Box*",
-          "price": "14.99",
-          "amount": "je Stück"
-        },
-        {
-          "name": "FUGGLER Plüschfigur „Fuggler Baby Fugg Screech Edition“*",
+          "name": "POLIBOY Feuchte Reinigungstücher im Vorteilspack*",
           "price": "4.99",
+          "amount": "je Packung"
+        },
+        {
+          "name": "PATTEX Luftentfeuchter AERO 360° Badgerät*",
+          "price": "11.99",
           "amount": "je Stück"
         },
         {
-          "name": "Hot Wheels Metall-Fahrzeug*",
-          "price": "1.49",
+          "name": "PATTEX Luftentfeuchter AERO 360° Nachfülltabs*",
+          "price": "6.99",
+          "amount": "je 2 x 450-g-Tab (1 kg = 7.77)"
+        },
+        {
+          "name": "HOME IDEAS Cooking Edelstahl-Einsatz für Heißluftfritteuse*",
+          "price": "3.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "Partyspiel MATCH MY BEAT ORIGINAL*",
+          "price": "19.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "KLUSTER – Magnetspiel*",
+          "price": "19.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "Partyspiel EXPLODING KITTENS, 10-Jahre-Jubiläums-Edition*",
+          "price": "19.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "PILI PILI – Das verrückte Zahlenspiel*",
+          "price": "12.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "Partyspiel FLIP 7*",
+          "price": "12.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "Partyspiel STADT LAND VOLLPFOSTEN Levels Party*",
+          "price": "12.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "PartyspielSTADT LAND VOLLPFOSTEN Music Edition*",
+          "price": "9.99",
+          "amount": "je Stück"
+        },
+        {
+          "name": "Passendes für die Silvester-Party*",
+          "price": "1.00",
+          "amount": "je Stück/Set/Packung"
+        },
+        {
+          "name": "ADE Funkwetterstation*",
+          "price": "9.99",
           "amount": "je Stück"
         }
       ],
-      "revision": "penny-2026-51"
+      "revision": "penny-2026-52"
     },
     {
       "id": "lidl",
       "name": "Lidl",
-      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-14-12-2026-19-12-2026-9921bf/ar/0?_ab=1&lf=HHZ",
-      "note": "Aktionsprospekt 14.12.–19.12.2026, automatisch gelesen.",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-21-12-2026-26-12-2026-f8a97e/ar/0?_ab=1&lf=HHZ",
+      "note": "Aktionsprospekt 21.12.–26.12.2026, automatisch gelesen.",
       "otherCount": 0,
       "offers": [
         {
-          "name": "SILVERCREST Monsieur Cuisine compact »SMCC 1100 A1«, schwarz",
-          "price": "199.00",
-          "amount": ""
-        },
-        {
-          "name": "JOHNNIE WALKER Gold Label Reserve Blended Scotch Whisky 40% Vol",
-          "price": "35.99",
-          "amount": "fruchtig & w&uuml;rzig Blended Scotch Whisky Schottland"
-        },
-        {
-          "name": "PARKSIDE Kapp- und Gehrungssäge »PKS 1500 C4«",
-          "price": "54.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Steckschlüssel-Set, 216-tlg.",
-          "price": "69.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE 20 V Akku-Schlagbohrschrauber »PSBSA 20-Li C3« mit Akku – mit Ladegerät",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Bohrerschärfgerät »PBSG 92 A1«",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE PERFORMANCE Waschsauger »PPWS 10 A2«",
-          "price": "169.00",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE PERFORMANCE 20 V Akku-Bohrschrauber »PABSP 20 Li C4«, mit Akku und",
-          "price": "69.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE PERFORMANCE 20 V Akku-Säbelsäge »PSSAP 20-Li E6« ohne Akku – ohne",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE PERFORMANCE 20 V Akku-LED-Strahler »PPLSA 20-Li A1«, ohne Akku und",
-          "price": "99.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE PERFORMANCE 20 V / 8 Ah Smart-Akku »PAPS 208 A1«",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "BAYER DESIGN Schminkkopf »Charlene Super Model«",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "BABY BORN Puppe »Pink Love«, mit Mütze",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "BAYER DESIGN Kombi-Puppenwagen-Set »Xeo«",
-          "price": "59.99",
-          "amount": ""
-        },
-        {
-          "name": "BAYER DESIGN Bayer Design Funktionspuppe Piccolina Magic Eyes",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "LUPILU Holz Motorikbaum / Motorikspieltisch",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "LUPILU 10-in-1 Holz-Spielesammlung",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "FILLIKID Winterfußsack »Cozy Big«",
-          "price": "22.99",
-          "amount": ""
-        },
-        {
-          "name": "CBX BY CYBEX Babyschale »Aton B2 i-Size«",
-          "price": "149.00",
-          "amount": ""
-        },
-        {
-          "name": "CBX BY CYBEX Babyschale »Base One«",
-          "price": "89.99",
-          "amount": ""
-        },
-        {
-          "name": "OSANN Kinderautositz »Boost Isofix«, 135 - 150 cm",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "SAFETY 1ST Türschutzgitter »Quick Close+« mit 4-Punkt-Druckverschluss",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "REER Reer EasyHeat Wickeltisch Wärmestrahler (Standgerät)",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "GLENALBA Blended Scotch Whisky 30 Jahre PX Cask Finish 41,4% Vol",
-          "price": "59.99",
-          "amount": ""
-        },
-        {
-          "name": "WEINGUT BALTHASAR RESS BIO Rheinkind Rheingau Riesling VDP.Gutswein feinherb",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "WEINGUT BALTHASAR RESS BIO Vom großen Fluss Rheingau Riesling VDP.Gutswein",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "DON PAPA Masskara Spirit Drink 40% Vol",
-          "price": "27.99",
-          "amount": "w&uuml;rzig & exotisch Rumspirituose Phillippinen"
-        },
-        {
-          "name": "3 x 0,75-l-Flasche Weinpaket Bordeaux mit Holzkiste",
-          "price": "12.99",
-          "amount": "elegant & kr&auml;ftig Frankreich, Bordeaux Cuv&eacute;e, trocken"
-        },
-        {
-          "name": "Gin 40% Vol",
-          "price": "7.99",
-          "amount": "klassisch & wacholderbetont Gin Deutschland"
-        },
-        {
-          "name": "Weißburgunder/Sauvignon Blanc Rheinhessen QbA trocken, Weißwein 2024",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "Vodka 40% Vol",
-          "price": "7.99",
-          "amount": "Vodka Deutschland"
-        },
-        {
-          "name": "Rum 40% Vol",
-          "price": "7.99",
-          "amount": "mild & harmonisch Rum Deutschland"
-        },
-        {
-          "name": "DELUXE Eierlikör 17% Vol",
-          "price": "6.99",
-          "amount": "cremig & weich Eierlik&ouml;r Deutschland"
-        },
-        {
-          "name": "JURA Single Malt Scotch Whisky 12 Jahre mit Geschenkbox 40 % vol",
-          "price": "23.99",
-          "amount": "fruchtig & harmonisch Single Malt Scotch Whisky Schottland"
-        },
-        {
-          "name": "BEN BRACKEN Speyside Single Malt Scotch Whisky 21 Jahre 41,9% Vol",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "BEN BRACKEN Speyside Single Malt Scotch Whisky 29 Jahre 40% Vol",
-          "price": "84.99",
-          "amount": ""
-        },
-        {
-          "name": "OLD ST. CROIX Non Plus Ultra Very Rare (Rum-Basis) mit Geschenkbox 42% Vol",
-          "price": "69.99",
-          "amount": "w&uuml;rzig & elegant Spirituose &Uuml;bersee"
-        },
-        {
-          "name": "Bitterol Spritz Paket",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "THREE SIXTY Vodka Original 1,5 l 37,5% Vol",
-          "price": "19.99",
-          "amount": "Vodka Deutschland"
-        },
-        {
-          "name": "Hopfen Gin 42% Vol",
-          "price": "10.99",
-          "amount": "w&uuml;rzig & wacholderbetont Dry Gin Deutschland"
-        },
-        {
-          "name": "BARON OTARD Cognac VSOP 40% Vol",
-          "price": "34.99",
-          "amount": "elegant & komplex Cognac VSOP Frankreich"
-        },
-        {
-          "name": "Brandy de Jerez Solera Reserva 36% Vol",
-          "price": "11.99",
-          "amount": "fruchtig & w&uuml;rzig Brandy de Jerez Spanien, Andalusien"
-        },
-        {
-          "name": "BELVEDERE BIO Organic Vodka 40% Vol",
-          "price": "29.99",
-          "amount": "Vodka Polen"
-        },
-        {
-          "name": "TOPANITO Tequila Reposado 40% Vol",
-          "price": "21.99",
-          "amount": "kr&auml;fitg & komplex Tequila Mexiko"
-        },
-        {
-          "name": "QUEEN MARGOT Blended Scotch Whisky 8 Jahre 40% Vol",
-          "price": "11.99",
-          "amount": "weich & vollmundig Blended Scotch Whisky Schottland"
-        },
-        {
-          "name": "SLYRS Bavarian Single Malt Whisky mit Geschenkbox und Glas 43% Vol",
-          "price": "44.99",
-          "amount": "harmonisch & malzbetont Single Malt Whisky Deutschland, Bayern"
-        },
-        {
-          "name": "SLYRS Malt Whisky mit Geschenkbox und Glas 40% Vol",
-          "price": "33.33",
-          "amount": "fruchtig & kernig Malt Whisky Deutschland"
-        },
-        {
-          "name": "DUVAL Pastis de Marseille 45% Vol",
-          "price": "9.99",
-          "amount": "w&uuml;rzig & weich Pastis Frankreich"
-        },
-        {
-          "name": "Gaudenzio Lagrein Trentino DOC trocken, Rotwein 2024",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "I MANENTI Barolo DOCG trocken, Rotwein 2022",
-          "price": "15.99",
-          "amount": ""
-        },
-        {
-          "name": "18 Gradi Primitivo Puglia IGT trocken, Rotwein 2025",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "6 x 0,75-l-Flasche Weinpaket Fortezza dei Colli Chianti Classico Riserva DOCG",
-          "price": "39.99",
-          "amount": "6 x Fortezza dei Colli Chianti Classico Riserva DOCG, Rotwein"
-        },
-        {
-          "name": "Rémy Febras Côtes du Rhône AOP trocken, Rotwein 2025",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Sauvignon Blanc Awatere Valley trocken, Weißwein 2023",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "SANSIBAR DELUXE Pinot Grigio delle Venezie DOC trocken, Weißwein 2025",
-          "price": "5.99",
-          "amount": "frisch & fruchtig Italien, Venetien Pinot Grigio, trocken"
-        },
-        {
-          "name": "CÀ DEI FRATI Pratto Vino Bianco trocken, Weißwein 2024",
-          "price": "14.90",
-          "amount": ""
-        },
-        {
-          "name": "SCAVI & RAY Ca' Scavi Lugana DOC trocken, Weißwein 2025",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "ARESTEL Cava brut nature, Schaumwein",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "SCAVI & RAY Prosecco Frizzante DOC trocken, Perlwein",
-          "price": "7.99",
-          "amount": "fruchtig & floral Italien, Venetien Glera, trocken"
-        },
-        {
-          "name": "HEIDSIECK & CO Monopole Bronze Top brut, Champagner",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "Henri Dubois Champagner brut, Champagner",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "POMMERY Brut Rosé Royal, Champagner",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "JAUME SERRA Vintage Cava brut nature, Schaumwein 2022",
-          "price": "7.90",
-          "amount": ""
-        },
-        {
-          "name": "SANSIBAR DELUXE Cuvée Prestige Crémant de Bourgogne AOC brut, Schaumwein",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "VEUVE CLICQUOT Rosé brut, Champagner",
-          "price": "49.99",
-          "amount": "fruchtig & elegant Frankreich, Champagne Cuv&eacute;e, brut"
-        },
-        {
-          "name": "DEIDESHEIMER WEINMANUFAKTUR Riesling Sekt b.A. brut, Schaumwein",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "ALLINI Bitter Orange Spritz",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "MOËT & CHANDON Brut Imperial, Champagner",
-          "price": "39.99",
-          "amount": "fruchtig & kr&auml;ftig Frankreich, Champagne Cuv&eacute;e, brut"
-        },
-        {
-          "name": "COMTE DE SENNEVAL Premium Rosé Champagne brut, Champagner",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "DIMPLE Golden Selection Blended Scotch Whisky 40% Vol",
-          "price": "19.99",
-          "amount": "weich & vollmundig Blended Scotch Whisky Schottland"
-        },
-        {
-          "name": "COINTREAU Orangenlikör 40% Vol",
-          "price": "14.99",
-          "amount": "frisch & bitter Orangenlik&ouml;r Frankreich"
-        },
-        {
-          "name": "TALISKER Talisker Skye Single Malt Scotch Whisky mit Geschenkbox 0,5-l-Flasche",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "STROH Stroh 80 Original Austria Inländer Rum 80% Vol",
-          "price": "12.99",
-          "amount": "kr&auml;ftig & w&uuml;rzig Spirituose &Ouml;sterreich"
-        },
-        {
-          "name": "RON ZACAPA Solera Gran Reserva Rum 40% Vol",
-          "price": "34.99",
-          "amount": "kr&auml;ftig & komplex Rum Guatemala"
-        },
-        {
-          "name": "SANSIBAR DELUXE Primitivo di Manduria Reserva DOC trocken, Rotwein 2021",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "SANSIBAR DELUXE Vodka 9-fach destilliert 42% vol",
-          "price": "9.99",
-          "amount": "Vodka Aserbaidschan"
-        },
-        {
-          "name": "SANSIBAR DELUXE Schickeria Vodkalikör mit Goldstückchen 40% Vol",
-          "price": "14.99",
-          "amount": "Vodkalik&ouml;r mit 22 Karat Gold aus der Sansibar Deluxe Reihe"
-        },
-        {
-          "name": "SANSIBAR DELUXE Prosecco Treviso DOC brut, Schaumwein 2024",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "SANSIBAR DELUXE Prickelndes Gold",
-          "price": "8.99",
-          "amount": "elegant & fruchtig Deutschland Cuv&eacute;e"
-        },
-        {
-          "name": "SILVERCREST Doppelzonen-Heißluftfritteuse, 9,5 l",
-          "price": "69.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Aroma Bräter mit Deckel emailliert",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Aluguss-Bräter",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Buffetwärmer/Warmhalteplatte »SBW 300 A2«",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Folienrollen für Vakuumierer XXL, 5-teilig",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Stabmixer-Set Kunststoff »SSMS 600 G7«, 4-teilig",
-          "price": "16.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Multizerkleinerer »SMZ 260 L5«",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Manueller Fleischwolf",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Brotkasten mit Sichtfenster",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Fondue-Raclettegrill-Kombination »SRGF 1400 B1«",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Damfgaraufsatz für Monsieur Cuisine compact",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO Premium-Jacquard-Tischdeckenset, 2-teilig",
-          "price": "9.99",
-          "amount": "Ma&szlig;e Tischdecke: 150 x 280 cm, Tischband: 20 x 280 cm"
-        },
-        {
-          "name": "SILVERCREST Doppelzonen-Heißluftfritteuse »Retro 1973 - SHFDDR 2600 C2«",
-          "price": "69.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Vierschlitz-Toaster »Retro 1973 - SVTR 1900 A1«",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Doppelschlitz-Toaster »Retro 1973 - STR 980 C4«",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Wasserkocher »Retro 1973 - SWKR 3100 C4«",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Brotkasten Retro 1973",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Zitruspresse »Chrom Retro 1973 - SZPC 85 B2«",
-          "price": "14.99",
-          "amount": "Nutzvolumen: 280 ml Leistung: 85 W"
-        },
-        {
-          "name": "SILVERCREST Stabmixer-Set »Retro 1973 - SSMSR 600 A1« 4-tlg.",
-          "price": "16.99",
-          "amount": "Leistung: 600 Watt Turbo-Taste: ja"
-        },
-        {
-          "name": "SILVERCREST Multizerkleinerer »Retro 1973 - SMZC 500 D1«",
-          "price": "14.99",
-          "amount": "Leistung: 500 W Anwendung: Zerkleinern Fassungsverm&ouml;gen: 1,2 l"
-        },
-        {
-          "name": "SILVERCREST Handmixer »Retro 1973 - SHM 400 H1«",
-          "price": "12.99",
-          "amount": "Leistung: 400 W Geschwindigkeitsstufen: 5 Turbo-Funktion: ja"
-        },
-        {
-          "name": "SILVERCREST Küchenmaschine »Retro 1973 - SKML 600 D2«",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "SILVERCREST Kaffeemaschine »Retro 1973 - SKMR 1080 B1«, schwarz",
-          "price": "19.99",
-          "amount": "Leistung: 1080 W Fassungsverm&ouml;gen Wassertank: 1,46 l"
-        },
-        {
-          "name": "SILVERCREST Kaffeemaschine »Retro 1973 - SKMR 1080 B1«, beige",
-          "price": "19.99",
-          "amount": "Leistung: 1080 W Fassungsverm&ouml;gen Wassertank: 1,46 l"
-        },
-        {
-          "name": "SILVERCREST Kaffeemaschine »Retro 1973 - SKMR 1080 B1«, rot",
-          "price": "19.99",
-          "amount": "Leistung: max. 1080 W Fassungsverm&ouml;gen Wassertank: max. 1,46 l"
-        },
-        {
-          "name": "SILVERCREST Espressomaschine »SEMR 1400 B1«",
-          "price": "49.99",
-          "amount": "Leistung: 1400 W Fassungsverm&ouml;gen Wassertank: 1,6 l"
-        },
-        {
-          "name": "SILVERCREST Espressomaschine »Chrom Retro 1973 - SEMR 1400 B1«",
-          "price": "49.99",
-          "amount": "Leistung: 1400 W Fassungsverm&ouml;gen Wassertank: max. 1,9 l"
-        },
-        {
-          "name": "PARKSIDE Waschsauger »PWS 20 F5«",
-          "price": "79.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Fliesen-Werkzeugkoffer",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE 4 V Akku-Stabschrauber »PARS 4 A1«, ohne Netzteil",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Nass-/Trockensauger »PWD 20 C3«",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE 20 V Akku-Kombigerät »PKGA 20-Li D2«, mit Akku – mit Ladegerät",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Bohr- und Meißelhammer »PBH 1050 D4«",
-          "price": "34.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Aschesauger »PAS 20 A1«",
-          "price": "29.99",
-          "amount": "Leistung: 1000 W Teleskoprohr: ja"
-        },
-        {
-          "name": "PARKSIDE Kreuzlinienlaser mit Stativ »PKLL 10 B4«",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Treppen-Sackkarre",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Cutter Set",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Transporthilfe mit Ziehgriff",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE LED-Handleuchte »PWLF 2200 C1«",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Herren Fleecejacke",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE LED-Arbeitsstrahler »PASL 32 A1«",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Klapptritt, 2-stufig",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Werkzeugtasche, befüllt, 23-teilig",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Steckschlüssel- und Bit-Satz, 38-tlg.",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Werkzeugkasten",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Maler Set",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Malervlies-Set, 1 x 2 m",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "PARKSIDE Malervlies, 1 x 10 m",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO LED-Außenstrahler mit Bewegungsmelder, 22 W",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "SMARTWARES Kohlenmonoxidmelder",
-          "price": "11.99",
-          "amount": "Produkttyp: Kohlenmonoxidmelder Alarmsignal: &gt; 85 auf 3 m"
-        },
-        {
-          "name": "Abschließbarer Fenstergriff",
-          "price": "4.99",
-          "amount": "Montageart: Schraubmontage Ma&szlig;e: 9,5 x 14,6 x 2,8 cm"
-        },
-        {
-          "name": "ABUS Abus Schlüsseltresor »KeyGarage«, mit Schiebemechanismus",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Strickkleid",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Thermostrumpfhose",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Wide-Leg-Hose",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA MEN Herren Merino-Mix-Premium-Pullover",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Soft-Shaping Slip / String",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Soft-Shaping-Panty",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Jeans, Wide Leg",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "CRELANDO Malkoffer mit Farben Premium",
-          "price": "39.99",
-          "amount": ""
-        },
-        {
-          "name": "CRELANDO Leinwand / Leinwand-Set",
-          "price": "3.49",
-          "amount": ""
-        },
-        {
-          "name": "CRELANDO Laubsägen-Bastelset",
-          "price": "9.99",
-          "amount": "Set: 22-teilig Zubeh&ouml;r: Anleitung mit Beispielen"
-        },
-        {
-          "name": "CRELANDO Window Color Set, 15-teilig",
-          "price": "6.99",
-          "amount": "Merkmal: Farbe auf Wasserbasis Altersempfehlung: 3+"
-        },
-        {
-          "name": "CRELANDO LED-Lightpad",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO LED-Badleuchte",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO Frottier-Duschtuch",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO Frottier-Handtücher",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO Unisex Bademantel",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO Nischenhochschrank",
-          "price": "24.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO Überkopfbrauseset",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "CIEN Multi Airstyler 7-in-1 CMA 1500 A1",
-          "price": "49.99",
-          "amount": ""
-        },
-        {
-          "name": "CIEN BEAUTY Akku-Maniküre-Pediküre-Set",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "CIEN LED-Kosmetikspiegel »CKLK 6 C1«",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "TRONIC Raumklimastation mit Schimmelwarner",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Frottee-Pyjama, lang",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA MEN Herren Pyjama",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Damen Oversize-Hoodie",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Thermo-Plüschleggings",
-          "price": "6.99",
-          "amount": "Farbe: schwarz Merkmal: Gummizugbund Besonderheit: w&auml;rmend"
-        },
-        {
-          "name": "ESMARA MEN Herren Hausschuhe",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Hausschuhe",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "ESMARA Damen Plüsch-Jumpsuit",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "LupiBlox, 180 Teile",
-          "price": "9.99",
-          "amount": "Altersempfehlung: 3+"
-        },
-        {
-          "name": "Kinder Sweatshirt",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Kinder Jogginghose",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Kleinkinder Supercooler Pyjama",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Kleinkinder Edel-Renforcé Bettwäsche, 135 x 200 cm",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "Kinder Hausschuhe",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Kinderrucksack",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "S.OLIVER Bettwäsche Mako Satin 155 x 220 cm",
-          "price": "19.99",
-          "amount": ""
-        },
-        {
-          "name": "S.OLIVER Bettwäsche Mako Satin, 135 x 200 cm",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "S.OLIVER Duschtuch, 70 x 140 cm",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "S.OLIVER Handtuch, 50 x 100 cm",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "S.OLIVER Bi-Elastic Jersey Spannbettlaken, 140-160 x 200 cm",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "S.OLIVER Bi-Elastic Jersey Spannbettlaken, 90-100 x 200 cm",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "S.OLIVER Bi-Elastic Jersey Spannbettlaken, 180-200 x 200 cm",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "LIVARNO Kaltschaummatratze ''Comfort Soft''",
+          "name": "FJÖDUR 4-Jahreszeiten Daunendecke",
           "price": "109.00",
           "amount": ""
         },
         {
-          "name": "LIVARNO 7-Zonen-1000er-Taschenfederkern-Matratze »Royal Support Visco«",
-          "price": "159.00",
+          "name": "FJÖDUR 3-Kammer-Kopfkissen mit 80% Daunen, 20% Federn",
+          "price": "24.99",
           "amount": ""
         },
         {
-          "name": "HN8 SCHLAFSYSTEME Hn8 Schlafsysteme 7-Zonen Taschenfederkern-Matratze Supreme",
-          "price": "199.00",
+          "name": "JOHN COTTON Kopfkissen Super Soft - Doppelpack",
+          "price": "19.99",
           "amount": ""
         },
         {
-          "name": "F.A.N. Topper „Gel-Feeling“, 7-Zonen-Gelschaumkern",
-          "price": "99.99",
+          "name": "DUNLOPILLO Premium Kopfkissen »Life«",
+          "price": "19.99",
           "amount": ""
         },
         {
-          "name": "IceQ Silikon-Eiswürfelform-Set",
-          "price": "7.99",
+          "name": "DUNLOPILLO Premium Winter-Bettdecke »Life«",
+          "price": "39.99",
           "amount": ""
         },
         {
-          "name": "MEHLMASTER Mehldose, mit Öffnungsfunktion",
+          "name": "DUNLOPILLO Premium Ganzjahres- Bettdecke Life",
+          "price": "34.99",
+          "amount": ""
+        },
+        {
+          "name": "DUNLOPILLO Premium 4-Jahreszeiten-Bettdecke Life",
+          "price": "58.49",
+          "amount": ""
+        },
+        {
+          "name": "BECO 7-Zonen-Kaltschaum-Matratze Marissa",
+          "price": "109.00",
+          "amount": ""
+        },
+        {
+          "name": "HN8 SCHLAFSYSTEME Hn8 Schlafsysteme 7-Zonen Taschenfederkern-Matratze »Sleep",
+          "price": "149.00",
+          "amount": ""
+        },
+        {
+          "name": "BRECKLE 7-Zonen Kaltschaum-Matratze »Pro Body S 592«, für alle Körpertypen",
+          "price": "189.00",
+          "amount": ""
+        },
+        {
+          "name": "F.A.N. 7-Zonen-Boxspring-Matratze, integrierte Thermogel-Auflage",
+          "price": "249.00",
+          "amount": ""
+        },
+        {
+          "name": "RAUCH BLUE Drehtürenschrank »Kemi«",
+          "price": "179.00",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Sitzbank",
+          "price": "19.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Sitzhocker",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Tagesdecke, 200 x 220 cm",
           "price": "5.99",
           "amount": ""
+        },
+        {
+          "name": "LIVARNO Kommode mit 2 Türen und 3 Schubladen",
+          "price": "79.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Kommode mit 2 Türen »Hamburg«",
+          "price": "49.99",
+          "amount": ""
+        },
+        {
+          "name": "CRIVIT Kinder Skijacke",
+          "price": "16.99",
+          "amount": ""
+        },
+        {
+          "name": "CRIVIT Kinder Skihose",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "CRIVIT Kinder Funktionsunterwäsche, 2-teiliges Set",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "CRIVIT Kinder Seamless Funktionsunterwäsche, 2-teilig",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "CRIVIT Premium Kinder Winter Funktionsstrümpfe, 1 Paar",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "CRIVIT Kinder Winterstiefel",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Elektrisches Fondue SFE 1500 E4",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Raclette-Grill »SRGM 1500 C1«",
+          "price": "29.99",
+          "amount": ""
+        },
+        {
+          "name": "Pastis 40% Vol",
+          "price": "9.99",
+          "amount": "weich & anisbetont Pastis Frankreich"
+        },
+        {
+          "name": "6 x 0,75-l-Flasche Weinpaket Weißburgunder/Sauvignon Blanc QbA Rheinhessen",
+          "price": "34.99",
+          "amount": ""
+        },
+        {
+          "name": "HAMPSTEAD London Dry Gin Cucumber 40% Vol",
+          "price": "9.99",
+          "amount": "klassisch & gurkenbetont London Dry Gin Deutschland"
+        },
+        {
+          "name": "HAMPSTEAD London Dry Gin Mandarin 40% Vol",
+          "price": "9.99",
+          "amount": "klassisch & mandarinenbetont London Dry Gin Deutschland"
+        },
+        {
+          "name": "HAMPSTEAD Gin Likör Sloe Berry 25% Vol",
+          "price": "9.99",
+          "amount": "fruchtig & harmonisch Ginlik&ouml;r Deutschland"
+        },
+        {
+          "name": "HAMPSTEAD Pink Gin 40% Vol",
+          "price": "6.99",
+          "amount": "frisch & beerig Pink Gin Deutschland"
+        },
+        {
+          "name": "Liquore Crema Pistacchio 17% Vol",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Liquore Crema Amaretto 17% Vol",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "BISSINGER Grande Réserve brut Magnum, Champagner",
+          "price": "51.99",
+          "amount": ""
+        },
+        {
+          "name": "Superb Doppelmagnum 5-fach destilliert 3,0-l-Flasche Vodka 37,5% Vol",
+          "price": "29.99",
+          "amount": "Vodka Deutschland"
+        },
+        {
+          "name": "QUEEN MARGOT Blended Scotch Whisky 3 Jahre 1,5-l-Flasche 40% Vol.",
+          "price": "15.99",
+          "amount": ""
+        },
+        {
+          "name": "Vodka mit Bisongras 37,5% Vol",
+          "price": "8.99",
+          "amount": "Vodka Polen"
+        },
+        {
+          "name": "RON RUMBERO Kubanischer Rum 7 Jahre 38% Vol",
+          "price": "12.99",
+          "amount": "elegant & w&uuml;rzig Rum Kuba"
+        },
+        {
+          "name": "FAUSTINO Faustino I Gran Reserva Rioja DOCa trocken, Rotwein 2016",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "ALMA MORA Select Reserve Malbec Argentinien trocken, Rotwein 2024",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "ALMA MORA Select Reserve Chardonnay Argentinien trocken, Weißwein 2024",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "VEUVE CLICQUOT Yellow Label brut, Champagner",
+          "price": "44.99",
+          "amount": "fruchtig & elegant Frankreich, Champagne Cuv&eacute;e, brut"
+        },
+        {
+          "name": "HEIDSIECK & CO Monopole Rose Top brut, Champagner",
+          "price": "31.95",
+          "amount": "fruchtig & mineralisch Frankreich, Champagne Cuv&eacute;e, brut"
+        },
+        {
+          "name": "HEIKO BLUME Sanddornlikör 15% Vol",
+          "price": "6.66",
+          "amount": "aromatisch & sanddornbetont Lik&ouml;r Deutschland"
+        },
+        {
+          "name": "LOCH LOMOND Single Malt Scotch Whisky Peated Rioja Cask 40% Vol",
+          "price": "19.90",
+          "amount": "torfig & fruchtig Single Malt Scotch Whisky Schottland, Highlands"
+        },
+        {
+          "name": "LOCH LOMOND Single Malt Scotch Whisky Oloroso Sherry Casks 40% Vol",
+          "price": "19.90",
+          "amount": ""
+        },
+        {
+          "name": "LOCH LOMOND Single Malt Scotch Whisky Original 40% Vol",
+          "price": "19.90",
+          "amount": ""
+        },
+        {
+          "name": "Old Pulteney Harbour Single Malt Whisky mit Geschenkbox 40% Vol",
+          "price": "23.99",
+          "amount": ""
+        },
+        {
+          "name": "LAPHROAIG Quarter Cask Islay Single Malt Scotch Whisky mit Geschenkbox 48% Vol",
+          "price": "39.99",
+          "amount": "elegant & torfig Single Malt Scotch Whisky Schottland, Islay"
+        },
+        {
+          "name": "HIGHLAND PARK Single Malt Scotch Whisky 12 Jahre mit Geschenkbox 40% Vol",
+          "price": "33.33",
+          "amount": "maritim & rauchig Single Malt Scotch Whisky Schottland, Islands"
+        },
+        {
+          "name": "6 x 0,75-l-Flasche Weinpaket Grillo Sicilia DOP trocken, Weißwein",
+          "price": "24.99",
+          "amount": ""
+        },
+        {
+          "name": "TUNEL Túnel de Mallorca Mezcladas 30% Vol",
+          "price": "9.99",
+          "amount": "mild & herbal Kr&auml;uterlik&ouml;r Spanien, Mallorca"
         },
         {
           "name": "Buch Shappulus (von Mark Keller & Elmar Schäfer)",
           "price": "9.99",
           "amount": "Anzahl Seiten: 160 Seiten Altersempfehlung: 8+"
+        },
+        {
+          "name": "Bettwäsche Set 2-tlg., Real Madrid / Arsenal / Manchester United / FC",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "JUMBO SPIELE Hitster »Bayern 1«",
+          "price": "8.99",
+          "amount": "Anzahl Spieler: 2 - 10 Spielzeit: 30 min Altersempfehlung: 16+"
+        },
+        {
+          "name": "HASBRO Avengers und Star Wars Spielfiguren",
+          "price": "5.99",
+          "amount": "Merkmal: Spielfiguren H&ouml;he in cm: 24 cm Altersempfehlung: 4+"
+        },
+        {
+          "name": "LUPILU Baby Bettschlange, 180 cm",
+          "price": "17.99",
+          "amount": ""
+        },
+        {
+          "name": "PAW PATROL Paw Patrol Movie Spiele Set Jungle Rock Slide",
+          "price": "17.99",
+          "amount": ""
+        },
+        {
+          "name": "TRONIC Laminiergerät",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "TRONIC Steckdosenleiste 6-fach einzeln schaltbar",
+          "price": "12.99",
+          "amount": "Belastung: 16 A, 3680 W Kabell&auml;nge: 1,4 m Steckdose: 6"
+        },
+        {
+          "name": "PARKSIDE 4V Akku-Schrauber »PAS 4 D7« , mit Akku",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "ROBOROCK Saug- und Wischroboter »Q7 M5« black",
+          "price": "129.00",
+          "amount": ""
+        },
+        {
+          "name": "PARKSIDE Steckschlüsselsatz 1/4 und 1/2 Zoll 94-tlg.",
+          "price": "39.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Doppelschlitz-Toaster",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Wasserkocher »SWKW 3000 A1«, mit Wabenstruktur",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "DELONGHI Kaffeevollautomat Magnifica Start Milk »ECAM 223.61.GB«",
+          "price": "299.00",
+          "amount": ""
+        },
+        {
+          "name": "PHILIPS Kaffeemaschine »Gaia HD7544/20«, mit Thermo-Kanne aus Edelstahl",
+          "price": "49.99",
+          "amount": ""
+        },
+        {
+          "name": "PHILIPS Entsafter »HR1832/00«",
+          "price": "44.99",
+          "amount": ""
+        },
+        {
+          "name": "PHILIPS Standmixer 3000 Series »HR2041/41«",
+          "price": "29.99",
+          "amount": ""
+        },
+        {
+          "name": "RITZENHOFF Aperitifglas / Champus-Duett, 2 Stück",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LEONARDO Trinkgläser »TAVOLINO«, 6 Stück",
+          "price": "14.99",
+          "amount": "Bestandteile: 6x Gl&auml;ser Nutzvolumen: 200 ml"
+        },
+        {
+          "name": "KAISER Bundform / Kastenform / Springform / Springform mit Flach-/Rohrboden",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "COSORI Heißluftfritteuse »CP158-AF«, inkl. Zubehör, 5,5 l",
+          "price": "89.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Aluguss-Pfanne, Ø 24 cm",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Aluguss-Pfanne, Ø 28 cm",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Aluguss-Pfanne, Ø 32 cm",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Aluguss-Kochtopf, Ø 24 cm",
+          "price": "15.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Etagere aus beschichtetem Stahl",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Premium Edelstahlbräter",
+          "price": "39.99",
+          "amount": "Geeignet f&uuml;r: Alle Herdarten &ndash; inkl. Induktion"
+        },
+        {
+          "name": "SILVERCREST Glasfrischhaltedosen-Set",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Frischhaltedosen-Sets mit Klickverschluss Silikon",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Dipschalen-Set",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Pizza-Backformen-Set, 3 Stk.",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Popcorn-Maker »2 in 1«",
+          "price": "24.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Raclette-Grill »SRGA 350 C1«",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "NIKE Herren Sweathoodie »Park 20«",
+          "price": "34.99",
+          "amount": ""
+        },
+        {
+          "name": "NIKE Herren Funktionsshorts",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "NIKE Damen Funktionsthight Pro",
+          "price": "24.99",
+          "amount": ""
+        },
+        {
+          "name": "NIKE Herren Sweathose »Park26«",
+          "price": "24.99",
+          "amount": ""
+        },
+        {
+          "name": "NIKE Sportsocken, 6 Stück",
+          "price": "16.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Premium-Topf mit Kupferschicht, Andre Agassi, Ø 20 cm",
+          "price": "49.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Premium-Pfanne mit Kupferschicht, Andre Agassi, Ø 24 cm",
+          "price": "39.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Premium-Topf mit Kupferschicht, Andre Agassi, Ø 24 cm",
+          "price": "59.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Premium-Stielkasserolle mit Kupferschicht, Andre Agassi, Ø 16 cm",
+          "price": "34.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Premium-Pfanne mit Kupferschicht, Andre Agassi, Ø 28 cm",
+          "price": "49.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Raclette-Grill »SRGK 1100 A1« klappbar",
+          "price": "19.99",
+          "amount": ""
+        },
+        {
+          "name": "KRUPS Essential Pisa Kaffeevollautomat, Milchdüse, individuelle Dosierung, LC",
+          "price": "229.00",
+          "amount": ""
+        },
+        {
+          "name": "PHILIPS Heißluftfritteuse »NA321/00« , 4,2 l",
+          "price": "89.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST 4-in-1-Eiscrememaschine »SEMK 100 A1«",
+          "price": "99.99",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Eiswürfelmaschine »SEMK 250 A1«",
+          "price": "149.00",
+          "amount": ""
+        },
+        {
+          "name": "SILVERCREST Premium-Hochleistungsstandmixer »SHSM 1400 A1«, Andre Agassi, 1400 W",
+          "price": "79.99",
+          "amount": "Leistung: 1400 W Nutzvolumen: 1,8 l Geschwindigkeitsstufen: 10"
+        },
+        {
+          "name": "SILVERCREST KITCHEN TOOLS Induktions-Milchaufschäumer SIMA 550 A1, mit 4",
+          "price": "39.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Taillierte Mikrofaser-Satin-Wendebettwäsche, 155 x 220 cm",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Taillierte Mikrofaser-Satin-Wendebettwäsche, 135 x 200 cm",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Jersey-Spannbettlaken, 140-160 x 200 cm",
+          "price": "3.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Jersey-Spannbettlaken, 90-100 x 200 cm",
+          "price": "2.49",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Jersey-Spannbettlaken, 180-200 x 200 cm",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Sitzpouf mit Staufach",
+          "price": "24.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Faltbarer Premium-Teppich, 80 x 150 cm",
+          "price": "14.99",
+          "amount": "Merkmal: f&uuml;r den Wohn- und Schlafbereich Ma&szlig;e: 80 x 150 cm"
+        },
+        {
+          "name": "LIVARNO Faltbarer Premium-Teppich, 120 x 180 cm",
+          "price": "24.99",
+          "amount": "Merkmal: f&uuml;r den Wohn- und Schlafbereich Ma&szlig;e: 120 x 180 cm"
+        },
+        {
+          "name": "LIVARNO Schmutzfangmatte",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Wandregal, Holz Dekor Eiche",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "CHIQ UHD QLED Mini LED Google Smart TV »55M79N«, 138 cm (55 Zoll )",
+          "price": "299.00",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO LED-Tischleuchte",
+          "price": "9.99",
+          "amount": "Lichtfarbe: Warmwei&szlig; Lichtstrom: 470 lm"
+        },
+        {
+          "name": "LIVARNO Spiegelfliesen-Set",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO LED-Kerze im Metallkorb",
+          "price": "7.99",
+          "amount": "Farbtemperatur: warmwei&szlig; Batteriebetrieben: ja, 2 inkl."
+        },
+        {
+          "name": "LIVARNO Blumenregal",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Beistelltisch",
+          "price": "34.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Frottier-Handtücher, 50 x 100 cm",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Duftkerze",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Frottier-Duschtuch, 70 x 140 cm",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Aufbewahrungskorb-Set",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Badematte, 60 x 90 cm",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Duroplast-WC-Sitz",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO LED-Leuchtpanel mit Farbtonsteuerung",
+          "price": "19.99",
+          "amount": ""
+        },
+        {
+          "name": "CIEN BEAUTY Akku-Zahnbürste",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "CIEN Air Intelligence-Ionen-Haartrockner mit KI-Funktion »CHTAI 1600 A1«",
+          "price": "49.99",
+          "amount": ""
+        },
+        {
+          "name": "BYLIVING KIRA Tischgruppe, Tisch 140 oder 160 cm, 4 Stühle",
+          "price": "279.00",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Teppich, 160 x 230 cm",
+          "price": "29.99",
+          "amount": "Merkmal: mit Antirutsch-Unterseite Ma&szlig;e: 160 x 230 cm"
+        },
+        {
+          "name": "LIVARNO Esszimmertisch, 115 x 80 x 75 cm",
+          "price": "79.99",
+          "amount": ""
+        },
+        {
+          "name": "EMMA Kopfkissen Aloe Vera, 40 x 80 cm",
+          "price": "9.99",
+          "amount": "Merkmal: 3D-Hohlfaser-Aufsteppung Gr&ouml;&szlig;e: 40 x 80 cm"
+        },
+        {
+          "name": "EMMA Kopfkissen Aloe Vera, 80 x 80 cm",
+          "price": "19.99",
+          "amount": "Merkmal: 3D-Hohlfaser-Aufsteppung Gr&ouml;&szlig;e: 80 x 80 cm"
+        },
+        {
+          "name": "EMMA Ganzjahres-Steppbettdecke Aloe Vera, 155 x 220 cm",
+          "price": "29.99",
+          "amount": "F&uuml;llung: 100 % Polyester Gr&ouml;&szlig;e: 155 x 220 cm"
+        },
+        {
+          "name": "EMMA Ganzjahres-Steppbettdecke Aloe Vera, 135 x 200 cm",
+          "price": "24.99",
+          "amount": "F&uuml;llung: 100 % Polyester Gr&ouml;&szlig;e: 135 x 200 cm"
+        },
+        {
+          "name": "EMMA Ganzjahres-Steppbettdecke »Aloe Vera«, 200 x 220 cm",
+          "price": "34.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Seitenschrank Corfu mit 1 Tür und 2 Schubkästen Eiche Artisan/anthrazit",
+          "price": "34.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Bad-Seitenschrank »Corfu«",
+          "price": "49.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Bad-Hochschrank »Corfu«",
+          "price": "49.99",
+          "amount": ""
+        },
+        {
+          "name": "LIVARNO Waschbecken-Unterschrank »Corfu«",
+          "price": "29.99",
+          "amount": "Merkmal: mit Siphonausschnitt Ma&szlig;e: L 60 x B 28 x H 55 cm"
+        },
+        {
+          "name": "DIE MILLIONENIDEE Happy Hotty Wärmflasche mit Aroma-Stein",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE Rollfix Farbrolle mit Wechselbezügen",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE Bottle Stack Flaschen- Organizer, 2er Set",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE EVOLOXX Wandfarbe, 4,5l, weiß",
+          "price": "129.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE Kalkbuster Wasserhahn-Entkalker",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE STAR-BOX Kühlschrankfrischebox, 7-teilig",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE Verschlussfix Bohrlochfüller",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE Smellshield Geruchsstopp, für Mülleimer",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE FLEXXGRIP Hundehalsband",
+          "price": "17.99",
+          "amount": ""
+        },
+        {
+          "name": "DIE MILLIONENIDEE TurboTwister Shaker",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "IceQ Silikon-Eiswürfelform-Set",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "MEHLMASTER Mehldose, mit Öffnungsfunktion",
+          "price": "12.99",
+          "amount": ""
         }
       ],
-      "revision": "aktionsprospekt-14-12-2026-19-12-2026-9921bf"
+      "revision": "aktionsprospekt-21-12-2026-26-12-2026-f8a97e"
     },
     {
       "id": "dm",
@@ -3864,11 +3464,6 @@
           "amount": ""
         },
         {
-          "name": "Topps Flagship Bundesliga 2026–27 Eco Pack",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
           "name": "Nici Glubschis",
           "price": "4.99",
           "amount": ""
@@ -3889,8 +3484,8 @@
           "amount": ""
         },
         {
-          "name": "Miniverse Make It Mini Plush Burger",
-          "price": "9.99",
+          "name": "Topps Flagship Bundesliga 2026–27 Eco Pack",
+          "price": "7.99",
           "amount": ""
         },
         {
@@ -3904,22 +3499,22 @@
           "amount": ""
         },
         {
+          "name": "Miniverse Make It Mini Plush Burger",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
           "name": "Gui Gui Single Pack KPop Demon Hunters",
           "price": "11.99",
           "amount": ""
         },
         {
-          "name": "LEGO Parfümflasche mit Blumen",
-          "price": "21.99",
+          "name": "LEGO Der Mandalorianer und Grogu auf ihrem Speed-Bike",
+          "price": "6.99",
           "amount": ""
         },
         {
-          "name": "LEGO Klonsoldaten des 327. Sternenkorps Battle Pack",
-          "price": "29.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Kais Drachen-Mech Battle Set",
+          "name": "LEGO Magisches Einhorn",
           "price": "6.99",
           "amount": ""
         },
@@ -3934,6 +3529,31 @@
           "amount": ""
         },
         {
+          "name": "LEGO Mächtige Maschinen",
+          "price": "2.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Klonsoldaten des 327. Sternenkorps Battle Pack",
+          "price": "29.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Kais Drachen-Mech Battle Set",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO 75449 Belagerung von Mandalore Battle Pack",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Parfümflasche mit Blumen",
+          "price": "21.99",
+          "amount": ""
+        },
+        {
           "name": "LEGO Wildtier-Familien: Pinguine & Löwen",
           "price": "6.99",
           "amount": ""
@@ -3944,27 +3564,32 @@
           "amount": ""
         },
         {
-          "name": "LEGO 75449 Belagerung von Mandalore Battle Pack",
+          "name": "LEGO Hagrids und Harrys Flucht aus dem Ligusterweg",
           "price": "14.99",
           "amount": ""
         },
         {
-          "name": "LEGO Der Mandalorianer und Grogu auf ihrem Speed-Bike",
-          "price": "6.99",
+          "name": "LEGO Smart Play: Drohnensuche nach einem Mysteriösen Mew",
+          "price": "39.99",
           "amount": ""
         },
         {
-          "name": "LEGO Magisches Einhorn",
-          "price": "6.99",
+          "name": "LEGO Pokémon Smart Play: Pummeluff-Konzert",
+          "price": "10.99",
           "amount": ""
         },
         {
-          "name": "LEGO Mächtige Maschinen",
-          "price": "2.99",
+          "name": "Beerenfete mit Bisasam und Bidiza oder Smart Play: Glumandas und Kleinsteins",
+          "price": "14.99",
           "amount": ""
         },
         {
-          "name": "LEGO Hagrids und Harrys Flucht aus dem Ligusterweg",
+          "name": "LEGO Pommes-Truck",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "LEGO Hühnerfarm",
           "price": "14.99",
           "amount": ""
         },
@@ -3974,8 +3599,8 @@
           "amount": ""
         },
         {
-          "name": "LEGO Smart Play: Drohnensuche nach einem Mysteriösen Mew",
-          "price": "39.99",
+          "name": "LEGO Smart Play: Trainer-Buggyabenteuer mit Schiggy",
+          "price": "21.99",
           "amount": ""
         },
         {
@@ -3999,18 +3624,13 @@
           "amount": ""
         },
         {
-          "name": "LEGO Pokémon Smart Play: Pummeluff-Konzert",
-          "price": "10.99",
-          "amount": ""
-        },
-        {
           "name": "LEGO Das Lava-Duell im Nether",
           "price": "6.99",
           "amount": ""
         },
         {
-          "name": "LEGO Hühnerfarm",
-          "price": "14.99",
+          "name": "LEGO McLaren W1",
+          "price": "19.99",
           "amount": ""
         },
         {
@@ -4034,23 +3654,8 @@
           "amount": ""
         },
         {
-          "name": "LEGO Smart Play: Trainer-Buggyabenteuer mit Schiggy",
-          "price": "21.99",
-          "amount": ""
-        },
-        {
-          "name": "Beerenfete mit Bisasam und Bidiza oder Smart Play: Glumandas und Kleinsteins",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO Pommes-Truck",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "LEGO McLaren W1",
-          "price": "19.99",
+          "name": "Jada Fahrzeug",
+          "price": "12.99",
           "amount": ""
         },
         {
@@ -4069,13 +3674,38 @@
           "amount": ""
         },
         {
-          "name": "Jada Fahrzeug",
-          "price": "12.99",
+          "name": "Automotive Sortiment",
+          "price": "3.99",
           "amount": ""
         },
         {
-          "name": "Automotive Sortiment",
-          "price": "3.99",
+          "name": "siku Fahrzeuge 3er-Set",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Hot Wheels Monster Truck Big Rigs",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "SOS Station",
+          "price": "19.99",
+          "amount": ""
+        },
+        {
+          "name": "Hot Wheels Rückzucgauto",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Hot Wheels Modellfahrzeug",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Hot Wheels Premium Car Boulevard",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -4089,33 +3719,8 @@
           "amount": ""
         },
         {
-          "name": "Hot Wheels Modellfahrzeug",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "Hot Wheels Monster Truck Big Rigs",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Hot Wheels Rückzucgauto",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Hot Wheels Premium Car Boulevard",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
           "name": "RC Fire 'n Frost Flippy",
           "price": "13.99",
-          "amount": ""
-        },
-        {
-          "name": "siku Fahrzeuge 3er-Set",
-          "price": "7.99",
           "amount": ""
         },
         {
@@ -4129,28 +3734,13 @@
           "amount": ""
         },
         {
-          "name": "SOS Station",
-          "price": "19.99",
+          "name": "POP! Mystery Mini One Piece",
+          "price": "5.99",
           "amount": ""
         },
         {
           "name": "Fuggler Sammelfigur oder Schlüsselanhänger",
           "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "Sammelfigur",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Play-Doh Mini Klassiker",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Jada Sammelfigur",
-          "price": "2.49",
           "amount": ""
         },
         {
@@ -4169,12 +3759,7 @@
           "amount": ""
         },
         {
-          "name": "POP! Mystery Mini One Piece",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Dickie Toys Walkie Talkie",
+          "name": "J'adore Magnetbau-Set oder Reise-Magnetbau-Set",
           "price": "9.99",
           "amount": ""
         },
@@ -4184,8 +3769,28 @@
           "amount": ""
         },
         {
+          "name": "Dickie Toys Walkie Talkie",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Sammelfigur",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "Play-Doh Mini Klassiker",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
           "name": "Play-Doh Knet-Set",
           "price": "3.99",
+          "amount": ""
+        },
+        {
+          "name": "Jada Sammelfigur",
+          "price": "2.49",
           "amount": ""
         },
         {
@@ -4209,8 +3814,23 @@
           "amount": ""
         },
         {
-          "name": "J'adore Magnetbau-Set oder Reise-Magnetbau-Set",
+          "name": "One Piece Sammelkarten",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "Stadt Land Vollpfosten Levels",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "Ravensburger Puzzle",
           "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Play Hit",
+          "price": "14.99",
           "amount": ""
         },
         {
@@ -4234,43 +3854,18 @@
           "amount": ""
         },
         {
-          "name": "Play Hit",
-          "price": "14.99",
-          "amount": ""
-        },
-        {
           "name": "Rummikub Original",
           "price": "21.99",
           "amount": ""
         },
         {
-          "name": "Stadt Land Vollpfosten Levels",
-          "price": "4.99",
+          "name": "Impostor",
+          "price": "11.99",
           "amount": ""
         },
         {
           "name": "Stadt Land Vollpfosten Classic",
           "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "ANZEN LOL Family Lachen \"verboten\"",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Ravensburger Puzzle",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "One Piece Sammelkarten",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Impostor",
-          "price": "11.99",
           "amount": ""
         },
         {
@@ -4284,6 +3879,11 @@
           "amount": ""
         },
         {
+          "name": "ANZEN LOL Family Lachen \"verboten\"",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
           "name": "Mattel Games Phase 10",
           "price": "7.99",
           "amount": ""
@@ -4294,23 +3894,8 @@
           "amount": ""
         },
         {
-          "name": "Uno",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Activity Pocket",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
           "name": "Match my Beat",
           "price": "14.99",
-          "amount": ""
-        },
-        {
-          "name": "Hitster Celebration",
-          "price": "19.99",
           "amount": ""
         },
         {
@@ -4319,13 +3904,13 @@
           "amount": ""
         },
         {
-          "name": "Dobble",
-          "price": "12.99",
+          "name": "Uno Junior",
+          "price": "6.99",
           "amount": ""
         },
         {
-          "name": "Uno Junior",
-          "price": "6.99",
+          "name": "Uno No Mercy",
+          "price": "11.99",
           "amount": ""
         },
         {
@@ -4339,7 +3924,17 @@
           "amount": ""
         },
         {
-          "name": "Brettspiel",
+          "name": "Hitster Celebration",
+          "price": "19.99",
+          "amount": ""
+        },
+        {
+          "name": "Uno",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Activity Pocket",
           "price": "6.99",
           "amount": ""
         },
@@ -4349,8 +3944,8 @@
           "amount": ""
         },
         {
-          "name": "Uno No Mercy",
-          "price": "11.99",
+          "name": "Dobble",
+          "price": "12.99",
           "amount": ""
         },
         {
@@ -4374,32 +3969,12 @@
           "amount": ""
         },
         {
-          "name": "ASS Spiele Stadt Name Land",
-          "price": "3.99",
+          "name": "Brettspiel",
+          "price": "6.99",
           "amount": ""
         },
         {
           "name": "Ravensburger Elfer raus!",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Arsch Mallows",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Ravensburger Echoes",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Casino Poker",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
-          "name": "noris Spielsammlung",
           "price": "7.99",
           "amount": ""
         },
@@ -4409,13 +3984,68 @@
           "amount": ""
         },
         {
+          "name": "noris Spielsammlung",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Ravensburger Echoes",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "ASS Spiele Stadt Name Land",
+          "price": "3.99",
+          "amount": ""
+        },
+        {
+          "name": "Arsch Mallows",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
           "name": "Klattschen",
           "price": "7.99",
           "amount": ""
         },
         {
+          "name": "Casino Poker",
+          "price": "3.99",
+          "amount": ""
+        },
+        {
           "name": "LOL Surprise Plush Surprise",
           "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Taschenhänger",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Core Bears Taschenanhänger",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "Hello Kitty Plüschanhänger",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "O.M.G. Hello Kitty",
+          "price": "21.99",
+          "amount": ""
+        },
+        {
+          "name": "Sammelkarten",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "KPop Demon Hunters",
+          "price": "11.99",
           "amount": ""
         },
         {
@@ -4434,13 +4064,13 @@
           "amount": ""
         },
         {
-          "name": "Mystery Minis Disney Prinzessin",
-          "price": "5.99",
+          "name": "Funko Bitty Pop!",
+          "price": "2.99",
           "amount": ""
         },
         {
-          "name": "Core Bears Taschenanhänger",
-          "price": "11.99",
+          "name": "Mystery Minis Disney Prinzessin",
+          "price": "5.99",
           "amount": ""
         },
         {
@@ -4454,63 +4084,18 @@
           "amount": ""
         },
         {
-          "name": "Netflix Mini-Plüschfigur",
-          "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "Hello Kitty Plüschanhänger",
-          "price": "12.99",
-          "amount": ""
-        },
-        {
-          "name": "O.M.G. Hello Kitty",
-          "price": "21.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Taschenhänger",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Sammelkarten",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "KPop Demon Hunters",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Funko Bitty Pop!",
-          "price": "2.99",
-          "amount": ""
-        },
-        {
           "name": "Bunny Collector",
           "price": "8.99",
           "amount": ""
         },
         {
-          "name": "ZURU Mommy Cappy & Baby Surprise",
-          "price": "14.99",
+          "name": "Netflix Mini-Plüschfigur",
+          "price": "8.99",
           "amount": ""
         },
         {
           "name": "Pets Alive Smitten Kittens",
           "price": "11.99",
-          "amount": ""
-        },
-        {
-          "name": "Little Live Pets Vogel",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
-          "name": "Cookeez Makery Yum Yumz Mini-Plüschtier",
-          "price": "9.99",
           "amount": ""
         },
         {
@@ -4529,6 +4114,41 @@
           "amount": ""
         },
         {
+          "name": "TATABA Squishy Sammelfigur",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Little Live Pets Vogel",
+          "price": "17.99",
+          "amount": ""
+        },
+        {
+          "name": "Cookeez Makery Yum Yumz Mini-Plüschtier",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Polly der magische Vogel",
+          "price": "17.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Puppycorn Surprise",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Hamster",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Mommy Cappy & Baby Surprise",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
           "name": "Zuru Sparkle Girlz Fee",
           "price": "3.99",
           "amount": ""
@@ -4544,28 +4164,18 @@
           "amount": ""
         },
         {
-          "name": "TATABA Squishy Sammelfigur",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Polly der magische Vogel",
-          "price": "17.99",
-          "amount": ""
-        },
-        {
           "name": "Steffi LOVE Baby Walk",
           "price": "6.99",
           "amount": ""
         },
         {
-          "name": "ZURU Puppycorn Surprise",
+          "name": "Bluey Pferd oder Fahrzeug",
           "price": "7.99",
           "amount": ""
         },
         {
-          "name": "Hamster",
-          "price": "6.99",
+          "name": "PAW Patrol Walkie Talkies",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -4589,38 +4199,18 @@
           "amount": ""
         },
         {
-          "name": "Sortierspielbox",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Stapelturm Tiere",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Maltafel",
-          "price": "6.99",
-          "amount": ""
-        },
-        {
-          "name": "PAW Patrol Walkie Talkies",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
           "name": "tonies Hörspielfigur",
           "price": "13.99",
           "amount": ""
         },
         {
-          "name": "Bluey Pferd oder Fahrzeug",
-          "price": "7.99",
+          "name": "Super Wings Transformations-flugzeug",
+          "price": "11.99",
           "amount": ""
         },
         {
-          "name": "Super Wings Transformations-flugzeug",
-          "price": "11.99",
+          "name": "Sortierspielbox",
+          "price": "5.99",
           "amount": ""
         },
         {
@@ -4634,13 +4224,43 @@
           "amount": ""
         },
         {
-          "name": "Bluey Greifautomat",
-          "price": "14.99",
+          "name": "Stapelturm Tiere",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "Maltafel",
+          "price": "6.99",
           "amount": ""
         },
         {
           "name": "Smartphone mit Sound",
           "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Bluey Greifautomat",
+          "price": "14.99",
+          "amount": ""
+        },
+        {
+          "name": "Motorik-Würfel",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Steckpuzzle",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "Regenmacher",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "Mundharmonika",
+          "price": "3.99",
           "amount": ""
         },
         {
@@ -4659,33 +4279,48 @@
           "amount": ""
         },
         {
-          "name": "Regenmacher",
-          "price": "4.99",
-          "amount": ""
-        },
-        {
-          "name": "Mundharmonika",
-          "price": "3.99",
-          "amount": ""
-        },
-        {
           "name": "Lernuhr",
           "price": "6.99",
           "amount": ""
         },
         {
-          "name": "Motorik-Würfel",
+          "name": "Stitch Figur",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Plüschfigur",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Nachtlicht Stitch oder Angel",
           "price": "9.99",
           "amount": ""
         },
         {
-          "name": "Steckpuzzle",
-          "price": "4.99",
+          "name": "Plüschfigur",
+          "price": "7.99",
           "amount": ""
         },
         {
-          "name": "Stitch Figur",
-          "price": "6.99",
+          "name": "Sammelfigur",
+          "price": "2.49",
+          "amount": ""
+        },
+        {
+          "name": "Disney Pixar Mini Racers Fahrzeug",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Elsa Puppe",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "ZURU Snackles Disney",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -4696,11 +4331,6 @@
         {
           "name": "Squishmallows Plüschfigur",
           "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Plüschfigur",
-          "price": "7.99",
           "amount": ""
         },
         {
@@ -4719,28 +4349,8 @@
           "amount": ""
         },
         {
-          "name": "Plüschfigur",
-          "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "Nachtlicht Stitch oder Angel",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
           "name": "MiniJu Plüschfigur",
           "price": "5.99",
-          "amount": ""
-        },
-        {
-          "name": "ZURU Snackles Disney",
-          "price": "9.99",
-          "amount": ""
-        },
-        {
-          "name": "Disney Pixar Mini Racers Fahrzeug",
-          "price": "7.99",
           "amount": ""
         },
         {
@@ -4749,28 +4359,13 @@
           "amount": ""
         },
         {
-          "name": "Sammelfigur",
-          "price": "2.49",
-          "amount": ""
-        },
-        {
-          "name": "Elsa Puppe",
-          "price": "11.99",
-          "amount": ""
-        },
-        {
           "name": "FOTOWELT Kindertasse",
           "price": "7.99",
           "amount": ""
         },
         {
-          "name": "Schneekugel",
-          "price": "7.99",
-          "amount": ""
-        },
-        {
-          "name": "Puzzle",
-          "price": "5.99",
+          "name": "ZURU Disney Mini Brands Create",
+          "price": "9.99",
           "amount": ""
         },
         {
@@ -4784,8 +4379,13 @@
           "amount": ""
         },
         {
-          "name": "ZURU Disney Mini Brands Create",
-          "price": "9.99",
+          "name": "Schneekugel",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Puzzle",
+          "price": "5.99",
           "amount": ""
         },
         {
@@ -4809,18 +4409,8 @@
           "amount": ""
         },
         {
-          "name": "Totum Stitch Diamond-Painting-Magnete",
-          "price": "4.49",
-          "amount": ""
-        },
-        {
           "name": "Folia DIY Gieß Set",
           "price": "6.49",
-          "amount": ""
-        },
-        {
-          "name": "Folia Motivperlen Mix",
-          "price": "3.49",
           "amount": ""
         },
         {
@@ -4829,8 +4419,213 @@
           "amount": ""
         },
         {
+          "name": "Folia Motivperlen Mix",
+          "price": "3.49",
+          "amount": ""
+        },
+        {
           "name": "Folia Mini Häkelset",
           "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "Totum Stitch Diamond-Painting-Magnete",
+          "price": "4.49",
+          "amount": ""
+        },
+        {
+          "name": "Neon-Dartscheibe",
+          "price": "12.99",
+          "amount": ""
+        },
+        {
+          "name": "Raclette-Schälchen",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "LED-Partyleuchte",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Knicklichter-Partymix",
+          "price": "2.99",
+          "amount": ""
+        },
+        {
+          "name": "Raclette-Zubehör",
+          "price": "3.99",
+          "amount": ""
+        },
+        {
+          "name": "Bier- oder Champagner-Pong",
+          "price": "4.99",
+          "amount": ""
+        },
+        {
+          "name": "Denkriesen Stadt Land Vollpfosten",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Hai-Schnapp-Spiel",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "Raclette-Grill",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Silvesterplüsch",
+          "price": "2.99",
+          "amount": ""
+        },
+        {
+          "name": "Stimmenverzerrer",
+          "price": "6.99",
+          "amount": ""
+        },
+        {
+          "name": "Mattel Party-Kartenspiel",
+          "price": "7.99",
+          "amount": ""
+        },
+        {
+          "name": "Deko-Glücksschwein",
+          "price": "1.99",
+          "amount": ""
+        },
+        {
+          "name": "Tatortset",
+          "price": "5.99",
+          "amount": ""
+        },
+        {
+          "name": "LED-Stimmungsleuchte",
+          "price": "8.99",
+          "amount": ""
+        },
+        {
+          "name": "Sekt-Popper",
+          "price": "2.49",
+          "amount": ""
+        },
+        {
+          "name": "RGB-LED-Leuchtband",
+          "price": "9.99",
+          "amount": ""
+        },
+        {
+          "name": "Comet Wunderkerzen Superlang",
+          "price": "0.79",
+          "amount": ""
+        },
+        {
+          "name": "Comet Goldene Wunderkerzen XL",
+          "price": "1.59",
+          "amount": ""
+        },
+        {
+          "name": "Comet Gold Vulkane",
+          "price": "4.39",
+          "amount": ""
+        },
+        {
+          "name": "Comet Young Stars",
+          "price": "11.99",
+          "amount": ""
+        },
+        {
+          "name": "Comet Elven Glow",
+          "price": "2.39",
+          "amount": ""
+        },
+        {
+          "name": "Comet Kids Power",
+          "price": "5.59",
+          "amount": ""
+        },
+        {
+          "name": "Comet Wizzlers Handfontänen",
+          "price": "2.39",
+          "amount": ""
+        },
+        {
+          "name": "Comet Prismara Handfontänen",
+          "price": "2.39",
+          "amount": ""
+        },
+        {
+          "name": "Comet Knallerbsen Multipack",
+          "price": "1.99",
+          "amount": ""
+        },
+        {
+          "name": "Comet Wachsgießen",
+          "price": "1.59",
+          "amount": ""
+        },
+        {
+          "name": "Comet Hero Pack",
+          "price": "10.39",
+          "amount": ""
+        },
+        {
+          "name": "Comet Silber Vulkane",
+          "price": "4.39",
+          "amount": ""
+        },
+        {
+          "name": "Comet Party Bag",
+          "price": "8.79",
+          "amount": ""
+        },
+        {
+          "name": "Comet Sternwunderkerze",
+          "price": "1.99",
+          "amount": ""
+        },
+        {
+          "name": "Laura Biagiotti Roma Uomo Eau de Toilette",
+          "price": "18.00",
+          "amount": ""
+        },
+        {
+          "name": "David Beckham Eau de Parfum",
+          "price": "14.40",
+          "amount": ""
+        },
+        {
+          "name": "Guess Seductive Her oder Him Eau de Toilette",
+          "price": "9.09",
+          "amount": ""
+        },
+        {
+          "name": "Otto Kern Royal Addiction Eau de Parfum",
+          "price": "11.70",
+          "amount": ""
+        },
+        {
+          "name": "Jaguar Era Eau de Toilette oder Era Reloaded Eau de Parfum",
+          "price": "12.60",
+          "amount": ""
+        },
+        {
+          "name": "LeGer Eau de Parfum",
+          "price": "10.80",
+          "amount": ""
+        },
+        {
+          "name": "Shirin Beauty Bodymist",
+          "price": "8.10",
+          "amount": ""
+        },
+        {
+          "name": "Cacharel Noa oder Anais Anais Eau de Toilette",
+          "price": "19.80",
           "amount": ""
         },
         {
@@ -4844,7 +4639,7 @@
           "amount": ""
         }
       ],
-      "revision": "b134310d-4dde-4dda-be04-470f677d27f9,c39b415a-30e8-4853-9198-456112765e21"
+      "revision": "4da086b3-ac15-462a-b09e-ca12f1173cfa,b134310d-4dde-4dda-be04-470f677d27f9,c39b415a-30e8-4853-9198-456112765e21"
     }
   ],
   "unavailable": [
