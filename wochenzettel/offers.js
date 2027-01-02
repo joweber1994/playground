@@ -1,4 +1,4 @@
-/* Wochenzettel – Angebote, automatisch gelesen am 2027-01-01.
+/* Wochenzettel – Angebote, automatisch gelesen am 2027-01-02.
    node wochenzettel/refresh-offers.js --write schreibt diese Datei neu.
    Die Seite liest dieselben Quellen beim Öffnen noch einmal nach. */
 (function (root, factory) {
@@ -10,7 +10,7 @@
   "weekKey": "2026-W53",
   "validFrom": "2026-12-28",
   "validUntil": "2027-01-02",
-  "extractedAt": "2027-01-01",
+  "extractedAt": "2027-01-02",
   "stores": [
     {
       "id": "prechtl",
@@ -2109,7 +2109,7 @@
     {
       "id": "lidl",
       "name": "Lidl",
-      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-831cf5/ar/0?_ab=1&lf=HHZ",
+      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-28-12-2026-02-01-2027-d436b1/ar/0?_ab=1&lf=HHZ",
       "note": "Aktionsprospekt 28.12.–2.1.2027, automatisch gelesen.",
       "otherCount": 0,
       "offers": [
@@ -2220,7 +2220,7 @@
         },
         {
           "name": "CRIVIT Damen Funktionsshirt",
-          "price": "3.49",
+          "price": "4.99",
           "amount": ""
         },
         {
@@ -2301,11 +2301,6 @@
         {
           "name": "POGGIO MARU Primitivo di Manduria DOP, Rotwein 2025",
           "price": "8.99",
-          "amount": ""
-        },
-        {
-          "name": "BONOT PÈRE & FILS Bourgogne Chardonnay AOP trocken, Weißwein 2023",
-          "price": "7.99",
           "amount": ""
         },
         {
@@ -2684,7 +2679,7 @@
           "amount": ""
         }
       ],
-      "revision": "aktionsprospekt-28-12-2026-02-01-2027-831cf5"
+      "revision": "aktionsprospekt-28-12-2026-02-01-2027-d436b1"
     },
     {
       "id": "dm",
